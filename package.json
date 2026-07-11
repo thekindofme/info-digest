@@ -1,0 +1,25 @@
+{
+  "name": "info-digest",
+  "version": "0.1.0",
+  "description": "Personal daily information digest — deterministic pipeline + Claude skill",
+  "type": "module",
+  "private": true,
+  "bin": { "digest": "./bin/cli.js" },
+  "scripts": {
+    "fetch": "node bin/cli.js fetch",
+    "build": "node bin/cli.js build",
+    "validate": "node bin/cli.js validate",
+    "sync-vault": "node bin/cli.js sync-vault",
+    "resolve-feeds": "node bin/cli.js resolve-feeds",
+    "transcript": "node bin/cli.js transcript",
+    "tts": "bash scripts/tts.sh",
+    "test": "node --test test/*.test.js",
+    "serve": "npx -y serve site",
+    "deploy": "npx -y wrangler pages deploy site --project-name info-digest"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.5.0",
+    "yaml": "^2.6.0"
+  },
+  "engines": { "node": ">=20" }
+}

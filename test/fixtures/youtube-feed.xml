@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <title>Dwarkesh Patel</title>
+ <entry>
+  <id>yt:video:abc123XYZ_1</id>
+  <yt:videoId>abc123XYZ_1</yt:videoId>
+  <title>Boris Cherny — How Claude Code Was Built</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=abc123XYZ_1"/>
+  <published>2026-07-10T14:00:00+00:00</published>
+  <media:group>
+   <media:description>Boris Cherny joins to discuss the origins of Claude Code &amp; what comes next.</media:description>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:def456UVW_2</id>
+  <yt:videoId>def456UVW_2</yt:videoId>
+  <title>Scaling Laws in 2026</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=def456UVW_2"/>
+  <published>2026-07-08T09:30:00+00:00</published>
+  <media:group>
+   <media:description>A deep dive into where scaling is headed.</media:description>
+  </media:group>
+ </entry>
+</feed>

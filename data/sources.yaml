@@ -1,0 +1,187 @@
+# Source registry — hand-editable. `npm run sync-vault` proposes additions from the
+# Obsidian "Information Consumption" folder; it never deletes entries here.
+# `feed:` is filled/cached by `npm run resolve-feeds` — safe to leave blank.
+
+vault_path: "~/vault/AI/Information Consumption"
+
+sources:
+  # --- YouTube channels ---
+  - id: yt-dwarkesh
+    type: youtube
+    name: Dwarkesh Patel
+    url: https://www.youtube.com/@DwarkeshPatel
+  - id: yt-wes-roth
+    type: youtube
+    name: Wes Roth
+    url: https://www.youtube.com/@WesRoth
+  - id: yt-theo
+    type: youtube
+    name: Theo (t3.gg)
+    url: https://www.youtube.com/@t3dotgg
+  - id: yt-primeagen
+    type: youtube
+    name: ThePrimeTimeagen
+    url: https://www.youtube.com/@ThePrimeTimeagen
+  - id: yt-ai-explained
+    type: youtube
+    name: AI Explained
+    url: https://www.youtube.com/@aiexplained-official
+  - id: yt-ai-engineer
+    type: youtube
+    name: AI Engineer
+    url: https://www.youtube.com/@aiDotEngineer
+  - id: yt-no-priors
+    type: youtube
+    name: No Priors
+    url: https://www.youtube.com/@NoPriorsPod
+  - id: yt-pragmatic-engineer
+    type: youtube
+    name: The Pragmatic Engineer
+    url: https://www.youtube.com/@pragmaticengineer
+  - id: yt-how-i-ai
+    type: youtube
+    name: How I AI (Claire Vo)
+    url: https://www.youtube.com/@howiaipodcast
+  - id: yt-lennys-podcast
+    type: youtube
+    name: Lenny's Podcast
+    url: https://www.youtube.com/@LennysPodcast
+  - id: yt-data-driven-nyc
+    type: youtube
+    name: Data Driven NYC
+    url: https://www.youtube.com/c/DataDrivenNYC
+  - id: yt-sequoia
+    type: youtube
+    name: Sequoia Capital
+    url: https://www.youtube.com/@sequoiacapital
+  - id: yt-nate-b-jones
+    type: youtube
+    name: Nate B Jones
+    url: https://www.youtube.com/@NateBJones
+  - id: yt-r-amjad
+    type: youtube
+    name: Amjad Masad (channel)
+    url: https://www.youtube.com/@RAmjad
+  - id: yt-matt-pocock
+    type: youtube
+    name: Matt Pocock
+    url: https://www.youtube.com/@mattpocockuk
+
+  # --- Blogs & newsletters ---
+  - id: blog-simon-willison
+    type: blog
+    name: Simon Willison
+    url: https://simonwillison.net/
+    feed: https://simonwillison.net/atom/everything/
+  - id: blog-sean-goedecke
+    type: blog
+    name: Sean Goedecke
+    url: https://www.seangoedecke.com
+  - id: blog-latent-space
+    type: blog
+    name: Latent Space
+    url: https://www.latent.space/
+  - id: blog-anthropic-engineering
+    type: blog
+    name: Anthropic Engineering
+    url: https://www.anthropic.com/engineering
+  - id: blog-openai-engineering
+    type: blog
+    name: OpenAI Engineering
+    url: https://openai.com/news/engineering/
+  - id: blog-manus
+    type: blog
+    name: Manus Blog
+    url: https://manus.im/blog
+  - id: blog-langchain
+    type: blog
+    name: LangChain Blog
+    url: https://blog.langchain.com
+  - id: blog-chamath
+    type: blog
+    name: Chamath Substack
+    url: https://chamath.substack.com/
+    feed: https://chamath.substack.com/feed
+  - id: blog-hacker-newsletter
+    type: blog
+    name: Hacker Newsletter
+    url: https://buttondown.com/hacker-newsletter/archive/
+    feed: https://buttondown.com/hacker-newsletter/rss
+  - id: blog-pragmatic-engineer
+    type: blog
+    name: Pragmatic Engineer Newsletter
+    url: https://newsletter.pragmaticengineer.com/
+    feed: https://newsletter.pragmaticengineer.com/feed
+  - id: blog-ai-hero
+    type: blog
+    name: AI Hero (Matt Pocock)
+    url: https://www.aihero.dev/
+
+entities:
+  - id: person-boris-cherny
+    type: person
+    name: Boris Cherny
+    aliases: [bcherny]
+    affiliation: Anthropic
+  - id: person-andrej-karpathy
+    type: person
+    name: Andrej Karpathy
+    aliases: [karpathy]
+  - id: person-simon-willison
+    type: person
+    name: Simon Willison
+    aliases: [simonw]
+  - id: person-mario-zechner
+    type: person
+    name: Mario Zechner
+    aliases: [badlogicgames]
+    note: Pi coding agent
+  - id: person-peter-steinberger
+    type: person
+    name: Peter Steinberger
+    aliases: [steipete]
+  - id: person-dhh
+    type: person
+    name: DHH
+    aliases: [David Heinemeier Hansson]
+  - id: person-lucas-meijer
+    type: person
+    name: Lucas Meijer
+  - id: person-matt-pocock
+    type: person
+    name: Matt Pocock
+  - id: person-marc-andreessen
+    type: person
+    name: Marc Andreessen
+    aliases: [pmarca]
+    affiliation: a16z
+  - id: person-amjad-masad
+    type: person
+    name: Amjad Masad
+    aliases: [amasad]
+    affiliation: Replit
+  - id: person-dylan-patel
+    type: person
+    name: Dylan Patel
+    affiliation: SemiAnalysis
+  - id: person-nicholas-carlini
+    type: person
+    name: Nicholas Carlini
+  - id: person-thariq
+    type: person
+    name: Thariq Shihipar
+    aliases: [trq212]
+    affiliation: Anthropic (Claude Code)
+  - id: company-anthropic
+    type: company
+    name: Anthropic
+  - id: company-openai
+    type: company
+    name: OpenAI
+  - id: company-replit
+    type: company
+    name: Replit
+  - id: company-artificial-analysis
+    type: company
+    name: Artificial Analysis
+    aliases: [ArtificialAnlys]

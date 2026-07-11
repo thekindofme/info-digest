@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+ <title>Simon Willison's Weblog</title>
+ <entry>
+  <title>Prompt injection in 2026</title>
+  <link rel="alternate" type="text/html" href="https://simonwillison.net/2026/Jul/10/prompt-injection/"/>
+  <id>tag:simonwillison.net,2026:prompt-injection</id>
+  <published>2026-07-10T08:00:00Z</published>
+  <summary>Where we are with prompt injection, five years in.</summary>
+ </entry>
+</feed>
