@@ -10,15 +10,16 @@
   "description": "Full post with the One Minute Test:\nhttps://natesnewsletter.substack.com/p/agent-shaped-work?r=1z4sm5&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true\n\nMost people bought AI agents and never figured out what to point them at. This is the one-minute test that tells you whether a task belongs in a chat, a single agent, a team of agents, or nowhere near AI.\n\nMy Links 🔗\n👉🏻 Newsletter: https://natesnewsletter.substack.com/\n👉🏻 X: https://x.com/natebjones\n👉🏻 TikTok: https://www.tiktok.com/@nate.b.jones\n👉🏻 Instagram: https://www.instagram.com/nate.b.jones\n\nWhat's really happening inside the AI agent economy?\n\nThe common story is that you need more agents. The real question is which tasks are worth any agents at all.\n\nIn this video, I share the inside scoop on how to spot agent-shaped work:\n\n - Why buying more thinking now beats hiring or waiting\n - How four estimates sort any task in about a minute\n - What a 40-tool audit surfaced and what it cost to run\n - Where human judgment still beats every frontier model\n\nThe agents already work. The scarce skill now is knowing which tasks to hand them and which to keep for yourself.\n\nChapters:\n00:00 Why 1.6 million agents did nothing\n01:51 Three tasks on every desk\n05:30 What 250 attempts proved\n11:24 The two limits that create teams\n16:13 Auditing 40 tools with agents\n21:30 Which piles are worth automating\n23:03 The judgment calls to keep\n25:03 The one-minute agent test tool\n\nListen to this video as a podcast.\n\nSpotify: https://open.spotify.com/show/0gkFdjd1wptEKJKLu9LbZ4\nApple Podcasts: https://podcasts.apple.com/us/podcast/ai-news-strategy-daily-with-nate-b-jones/id1877109372",
   "discoveredVia": "feed",
   "status": "summarized",
-  "summary": "Jones argues the 1.6M agents registered on OpenClaw mostly sit idle because owners never identified agent-shaped work. He presents a \"one-minute test\" — four quick estimates that sort any task into chat, single agent, team of agents, or no AI — and walks through a worked example of auditing 40 tools with agents, including what it cost to run. No transcript available; summary based on the video description.",
+  "summary": "Jones says 1.6M agents registered on OpenClaw at its peak and most never ran a task — owners couldn't recognize agent-shaped work. His one-minute test estimates four properties: size (fits one context window?), independence of parts, separation of concerns, and checkability. He grounds it in a Stanford 2024 study (cheap model: 15.9% of bugs fixed in one attempt, 56% at 250 attempts) and demos a 40-tool contract/usage audit via his Ringer harness, cutting Fable 5 costs ~10x by farming work to cheap agents.",
   "keyPoints": [
-    "1.6M agents registered on OpenClaw reportedly did nothing — the failure mode is buying agents without knowing what to point them at",
-    "One-minute test: four estimates sort any task into chat, single agent, agent team, or nowhere near AI",
-    "Worked example: a 40-tool audit run with agents, with the cost of running it",
-    "The agents already work; the scarce skill is choosing which tasks to hand them and which to keep for human judgment"
+    "Four estimates sort any task into chat, single agent, agent team, or no AI: size vs one context window, independence of parts, separation of concerns, and whether checking is far cheaper than producing",
+    "Stanford 2024: 250 attempts took a cheap model from 15.9% to 56% of bugs fixed (SOTA single-shot was 43%); at 10,000 attempts 95%+ of runs contain a correct answer — but without a mechanical checker, selection stalls around 100 attempts",
+    "Anthropic's multi-agent research found token spend explained 80% of run-quality variance; a team beat a single frontier agent by 90.2%",
+    "His Ringer setup: strongest model (Fable 5) writes the spec and judges, cheap workers burn the tokens — ~10x cheaper; every task gets a mechanical check with sources attached",
+    "Judgment calls (hiring, naming, product direction) stay human: frontier models are a wall to bounce ideas off, not expert instinct"
   ],
-  "whyItMatters": "A concrete triage heuristic for when to spawn agents vs. do work directly — the same routing problem your model-routing skill addresses.",
-  "topics": ["agents"],
+  "whyItMatters": "Same routing problem as your model-routing skill: expensive model plans and judges, cheap agents execute, and checkability decides how many attempts pay off.",
+  "topics": ["agents", "skills-and-harnesses"],
   "people": ["Nate B Jones"],
   "companies": ["OpenClaw"],
   "digestDate": "2026-07-11",

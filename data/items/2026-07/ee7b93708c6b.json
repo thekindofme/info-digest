@@ -12,14 +12,16 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.697Z",
-  "summary": "Wes Roth runs xAI's newly released Grok 4.5 through informal hands-on tests: building a 3D sailing game, an Elder Scrolls-style RPG, SVG generation, and an unspecified 'ultimate test', plus a segment on Cursor's role in Grok. The title claims it beats Claude and OpenAI, but only the chapter list is available — no transcript — so the actual results and any benchmark numbers are not captured here.",
+  "summary": "Wes Roth tests Grok 4.5, xAI's first model trained jointly with newly acquired Cursor, via their Grok Build CLI. Benchmarks and his vibe tests put it in Opus/GPT-5.5 class — clearly below Fable 5 (est. 1.5T params for Grok) — though his 3D sailing game test actually favored Grok. His 'ultimate test': Fable 5 wrote a spec and reviewed outputs while Grok built ~50 detailed 3D city districts one API call each — 1.35M tokens for about $8, versus an estimated $70-80 if Fable had built it directly.",
   "keyPoints": [
-    "Hands-on Grok 4.5 tests: a 3D sailing game, a TES-style RPG, and SVG generation, ending with an 'ultimate test'",
-    "Includes a segment on Cursor's role in Grok, suggesting coding-agent integration is part of the story",
-    "Title claims Grok 4.5 'cooked' Claude and OpenAI; the video is vibe-testing, not formal benchmarks"
+    "First xAI model trained with Cursor's data post-acquisition; Cursor cofounder Michael Truell calls it 'an Opus-class model that's fast and low cost' and their team's daily driver",
+    "On Deep SWE 1.0 it lands between GPT 5.5 extra-high and Opus 4.8 Max, and is roughly at parity on Terminal Bench and SWE-Bench Pro",
+    "The architect/construction-crew pattern: Fable 5 writes the spec and checks outputs, Grok 4.5 grinds through the build — a whole 3D city for ~$8 in tokens",
+    "Roth argues Grok 4.5 'kills Opus and Sonnet' on the intelligence-per-cost curve for delegated grunt work",
+    "Cursor's advantage is stepwise RL reward on real end-to-end dev sessions, now paired with xAI's compute"
   ],
-  "whyItMatters": "Grok 4.5's coding showing (and a Cursor tie-in) is competitive intel for where xAI stands against the Claude models you build on.",
-  "topics": ["model-releases", "evals"],
-  "people": ["Wes Roth"],
-  "companies": ["xAI"]
+  "whyItMatters": "Direct evidence for the cheap-executor/expensive-planner routing pattern: Opus-class output at ~10x lower cost when a frontier model writes the spec.",
+  "topics": ["model-releases", "evals", "agentic-coding"],
+  "people": ["Wes Roth", "Michael Truell", "Elon Musk"],
+  "companies": ["xAI", "Cursor", "Anthropic", "OpenAI"]
 }

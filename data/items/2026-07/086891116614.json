@@ -12,10 +12,11 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.113Z",
-  "summary": "A one-minute short giving task-by-task model picks for builders: GPT-5.5 for PRDs, Sonnet 4.6 for prototypes and conversational work, and Opus 4.8 or Sonnet 5 for codebase navigation. The claim is that Opus 4.8 only earns its price premium on complex, dense UI work — Sonnet 4.6 holds up for everything simpler. Based on the description; no transcript available.",
+  "summary": "Claire Vo's task-by-task picks from her benchmark: GPT-5.5 for PRDs because 'it will give you something comprehensive and clear,' and Sonnet 4.6 for prototyping and for chit-chat ('good vibes'). For working through a codebase she didn't score models herself, but her LLM judge rated Opus 4.8 and Sonnet 5 well. On prototypes she splits by difficulty: Opus 4.8 'does really good at really dense, complicated UIs' and consumer work, while Sonnet handles simpler executions.",
   "keyPoints": [
-    "GPT-5.5 for PRDs; Sonnet 4.6 for prototypes and chitchat; Opus 4.8 or Sonnet 5 for codebase navigation",
-    "Opus 4.8 earns its price premium only on complex, dense UI work; Sonnet 4.6 suffices for simpler tasks"
+    "GPT-5.5 for PRDs ('comprehensive and clear'); Sonnet 4.6 for prototyping and chit-chat ('good vibes')",
+    "Codebase work: unscored by her, but the LLM judge rates Opus 4.8 and Sonnet 5 as strong",
+    "Opus 4.8 earns its premium on dense, complicated UIs and consumer designs; use Sonnet for simpler builds"
   ],
   "whyItMatters": "Independent per-task model routing heuristics to compare against your own cheapest-capable-model routing skill.",
   "topics": ["agentic-coding", "model-releases"],

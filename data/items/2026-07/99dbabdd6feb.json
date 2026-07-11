@@ -12,11 +12,11 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.338Z",
-  "summary": "Jones' thesis in 46 seconds: prompting was the 2023 skill, delegation was 2025, and the 2026 skill is maintenance — once an agent does real work, keeping it honest is your job. His ownership test: if an agent reads important context, produces work people act on, or touches a workflow others depend on, it needs one named owner; if nobody will own it, it shouldn't be doing anything important and should probably be shut off. Based on the clip description.",
+  "summary": "Jones' thesis in 46 seconds: prompting was the 2023 skill (learning to ask better questions), delegation the 2025 skill (handing over real work), and maintenance is the 2026 skill because \"useful agents become our responsibility.\" His decision rule: if a system reads important context, produces work you or your team act on, or touches a workflow other people depend on, it needs a named owner now — one person, even for team-owned agents. \"If nobody's willing to own it, it probably shouldn't be doing important work, and you should think about decommissioning it.\"",
   "keyPoints": [
-    "Prompting (2023) to delegation (2025) to maintenance (2026): once agents do real work, keeping them honest is the job",
-    "Ownership test: reads important context, output gets acted on, or touches shared workflows — then it needs one person's name on it",
-    "If nobody is willing to own an agent, shut it off"
+    "Skill progression: prompting (2023) → delegation (2025) → maintenance (2026), because \"useful agents become our responsibility\"",
+    "Ownership test: reads important context, produces work people act on, or touches a shared workflow — then it needs an owner now",
+    "Team agents still need exactly one named owner; \"if nobody's willing to own it... you should think about decommissioning it\""
   ],
   "whyItMatters": "A crisp governance test for the agents you ship — every scheduled digest or routing agent should have a named owner.",
   "topics": [

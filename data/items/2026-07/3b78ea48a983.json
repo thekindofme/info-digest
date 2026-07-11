@@ -10,12 +10,15 @@
   "description": "Daily chess puzzle explanations on YouTube: Our agent analyzes and describes chess puzzles in an accessible way - arrows included!",
   "discoveredVia": "feed",
   "status": "summarized",
-  "summary": "17-minute AI Engineer talk by Stephan Steinfurt of TNG on a YouTube chess channel run entirely by AI: an agent analyzes daily chess puzzles and produces accessible video explanations, including drawn board arrows. Only a one-line description is available and no transcript, so pipeline specifics (models, rendering, publishing cadence) are not captured here.",
+  "summary": "17-minute AI Engineer talk on TNG's fully automated chess YouTube channel: every night the pipeline downloads Lichess games, an agent analyzes them, emits an intermediate format, renders a video with ElevenLabs V3 narration, and uploads to YouTube. The core problem — engines play chess but can't explain it, LLMs explain but can't play — is solved by giving Gemini 3.1 Pro (\"the best model I've seen so far on chess\") tools: legal moves, a playable board, an engine, a checks/captures/threats tool, the Maya human-move model, and web search. The agent itself decides which squares to highlight, which arrows to draw, and what counts as brilliant.",
   "keyPoints": [
-    "An agent produces daily chess-puzzle explanation videos end to end, including arrows drawn on the board",
-    "Presented by Stephan Steinfurt (TNG) at AI Engineer; description is one line and no transcript is available"
+    "Architecture inverted when reasoning models arrived: instead of Python scripts assembling analysis for the LLM to narrate, the agent now does the thinking and calls tools itself",
+    "Deliberately feeds the agent conflicting signals — engine-best moves plus Maya-model \"human\" moves — so explanations cover moves a human would actually consider, not just engine lines",
+    "Error rate is roughly 1 in 20 videos with a bad description; the speaker has moved from reviewing every video to \"I don't care anymore, I'll take it down afterwards maybe\"",
+    "Cost is about 20-30 cents per video; the channel has ~500k views and 4,000+ subscribers, most gained in the last month, not yet monetized",
+    "ElevenLabs V3 audio tags (e.g. [excited]) drive the narration's tone"
   ],
-  "whyItMatters": "An existence proof of a fully agent-run content channel — the same shape as your automated daily-digest and audio-briefing pipeline.",
+  "whyItMatters": "A worked example of a nightly, agent-run content pipeline — same shape as the digest's fetch-analyze-render-publish loop, with real cost and error-rate numbers.",
   "topics": ["agents"],
   "people": ["Stephan Steinfurt"],
   "companies": ["TNG"],

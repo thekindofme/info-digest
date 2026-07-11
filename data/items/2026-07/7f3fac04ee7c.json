@@ -12,11 +12,13 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.729Z",
-  "summary": "Theo argues the economics of self-hosting frontier open-weight models don't add up: GLM 5.2 may be the best open-weight model ever released, but running it locally requires roughly 400GB of VRAM, a $75,000 GPU box, and about $2,000 a year in electricity — hidden costs people ignore when chasing a 'free' model for personal work. A ~28-minute rant; summary is based on the description, no transcript available.",
+  "summary": "Theo's rant separates open-weight (essential, great) from local (delusional): GLM-5.2 is ~400GB quantized and 1.5TB at BF16, so 'run it yourself' means a $75k tinybox and ~$2k/yr in electricity per 5090 — and still can't serve the 1-40 parallel agents his real workflows fluctuate between. Open weights' actual value is provider competition on OpenRouter-style markets, though token inefficiency erodes the sticker discount: GLM-5.2 at $3/M vs Opus 4.8 at $25/M comes out $4 vs $8 per DeepSWE run.",
   "keyPoints": [
-    "GLM 5.2 is framed as possibly the best open-weight model released so far",
-    "Self-hosting it means ~400GB VRAM, a ~$75,000 GPU box, and ~$2,000/year in electricity",
-    "The 'free local model' framing ignores capital and operating costs that dwarf API pricing for personal use"
+    "Open weight does not mean runnable at home: full GLM-5.2 is ~400GB, BF16 is 1.5TB, and even pruned quants are ~200GB",
+    "Every consumer path fails: 128GB Macs now cost ~$3k extra, DGX Spark 'kind of just sits there' at ~12 TPS, a 5090 has only 32GB VRAM, RTX Pro 6000 is $13k, tinybox $75k",
+    "Agentic work means 1-40 parallel inference streams; local rigs can't scale up and idle GPUs are wasted money — plus a 24/7 5090 in SF burns ~$5/day (~$2k/yr) in electricity",
+    "Open weights' real win is hosting competition — many providers at different price/speed points — versus near-identical pricing for closed models",
+    "Cheap tokens mislead: open models burn ~3x more tokens, so GLM-5.2's 10x-cheaper rate shrinks to a 2x-cheaper run ($4 vs $8 on DeepSWE vs Opus 4.8)"
   ],
   "whyItMatters": "Useful cost math for your model-routing skill: hosted APIs usually beat self-hosted open weights for individual workloads.",
   "topics": ["ai-infra", "model-releases"],

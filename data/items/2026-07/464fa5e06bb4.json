@@ -12,12 +12,14 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.728Z",
-  "summary": "A 33-second short in which Theo sketches the 'eras' of agentic coding, delimited by Anthropic model releases. Transcript unavailable, so this is title/description-based; beyond the framing that major Claude releases each defined a new era of agent capability, no specifics could be extracted from so short a clip.",
+  "summary": "A 33-second short in which Theo periodizes agentic coding by Anthropic releases. Sonnet 3.5 was the 'tool call era' — not the first model with tool calls, but the first reliable enough for day-to-day coding. Opus 4.5 brought much longer-running tasks without losing track. The newest jump is orchestration: a model that understands not just your codebase but itself, and will spawn additional models, split work for reliability, and verify it afterwards if you just tell it to.",
   "keyPoints": [
-    "Theo frames agentic coding history as eras marked by successive Anthropic model releases",
-    "Transcript unavailable; only the description's framing is known — content is thin"
+    "Sonnet 3.5 = the tool-call era: first model that did tool calls consistently enough for daily coding work",
+    "Opus 4.5 = long-running tasks without losing track of what it's working on",
+    "The current era is orchestration: the model 'doesn't just understand your code base, it understands itself'",
+    "It knows how to spawn additional models, break up work for reliability, and verify afterwards — 'if you tell the model to do that, it will just do it'"
   ],
-  "whyItMatters": "Background signal on how the dev community periodizes agent capability jumps by Claude releases; no actionable detail.",
+  "whyItMatters": "Frames subagent orchestration and post-hoc verification as the current capability frontier — the pattern to design agent harnesses around.",
   "topics": [
     "agentic-coding"
   ],

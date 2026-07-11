@@ -12,14 +12,15 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.666Z",
-  "summary": "Adam Brown, who leads Blueshift (Google DeepMind's science-and-reasoning team), distills general relativity's core: the exact equality of inertial and gravitational mass, and Einstein's 'happiest thought' that followed. He then lectures on black holes — why even special relativity would permit a perpetual motion machine if black holes weren't truly black, and why infalling and distant observers see radically different things — closing on whether AI could rediscover GR from scratch. Transcript unavailable; based on the episode description.",
+  "summary": "Adam Brown (Blueshift lead at Google DeepMind, ex-Stanford physicist) gives a blackboard lecture deriving general relativity from the exact equality of inertial and gravitational mass — Einstein's clue that gravity is an inertial force from curved spacetime. He then builds black-hole intuition via a brick-on-a-pulley paradox: Newtonian gravity lets you extract more than mc² of energy, and GR resolves it with the event horizon, where lowering a brick to the horizon extracts exactly 100% of its rest mass. Closes on whether fleets of LLM 'Einsteins' could rediscover GR from thin empirical input.",
   "keyPoints": [
-    "GR starts from a coincidence: the mass that resists acceleration and the mass gravity pulls on are exactly the same — Einstein's 'happiest thought'",
-    "If black holes weren't truly black, even special relativity would allow a perpetual motion machine",
-    "An infalling observer and a distant bystander give radically different accounts of the same black hole",
-    "Brown leads Blueshift at Google DeepMind; the episode closes on how close AIs are to rediscovering general relativity from scratch"
+    "Gravitational mass equals inertial mass to 1 part in 10^15 — Newton saw coincidence, Einstein saw that gravity, like centrifugal force, must be an inertial force",
+    "A black hole is the most efficient possible power plant: lowering mass to the event horizon extracts ~100% of mc², versus 10^-10 for chemical fuel and ~10^-2 for fusion",
+    "A distant observer never sees you cross the horizon — you redshift and fade to black — while you sail through unharmed, doomed but not dead until the singularity",
+    "Brown argues GR needed only two empirical facts (finite light speed, the equivalence principle), so massed LLMs could plausibly explore the small tree of consistent theories",
+    "Against Tao's 'indigestion' fear, he expects LLMs to be superhuman explainers, citing the Erdős-problem proof whose human-readable ideas mathematicians reused for new theorems"
   ],
-  "whyItMatters": "Brown runs DeepMind's reasoning team — his take on AI rediscovering physics is a useful barometer for frontier-model science claims.",
+  "whyItMatters": "Brown runs DeepMind's science-reasoning team; his 'small tree of consistent theories' framing is a concrete model for what AI scientific discovery would need.",
   "topics": [
     "ai-research",
     "physics"

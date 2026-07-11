@@ -12,12 +12,13 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.954Z",
-  "summary": "A 41-second clip from the Pragmatic Engineer podcast in which Kent Beck — creator of Extreme Programming and TDD and Agile Manifesto co-author — explains why he chose the name 'Extreme Programming.' No transcript is available and the description adds nothing beyond that framing, so the actual explanation isn't captured here; content available for this clip is thin, with the substance in the full episode.",
+  "summary": "A 41-second clip in which Kent Beck explains both halves of the name 'Extreme Programming.' 'Extreme' came from extreme sports: you don't hop on a snowboard atop an avalanche the first time — you have to be supremely prepared. 'Programming' elevates the moment fingers hit the keyboard, because that's where you can no longer fool yourself that you understand: either you compute the correct value or you don't. He wanted the name to honor 'that moment of reality meets program.'",
   "keyPoints": [
-    "Teaser for Kent Beck's account of naming Extreme Programming; the actual reasoning is only in the full podcast episode",
-    "Beck created XP and TDD and co-authored the Agile Manifesto, so the full interview is likely worth the time"
+    "'Extreme' = extreme sports: the discipline is supreme preparation, not recklessness",
+    "'Programming' is where learning happens — 'that's where you can no longer fool yourself that you actually understand'",
+    "'Either you compute the correct value or you don't' — the name elevates the moment reality meets program"
   ],
-  "whyItMatters": "Only a teaser — flag the full Kent Beck episode on The Pragmatic Engineer if XP's origins interest you.",
+  "whyItMatters": "Beck's 'reality meets program' framing is the argument for verification-first agent workflows: running code, not plans, is the truth test.",
   "topics": [
     "engineering-practice"
   ],

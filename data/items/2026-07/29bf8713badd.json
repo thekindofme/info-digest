@@ -12,10 +12,12 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.113Z",
-  "summary": "A 56-second clip on Codex arbitraging collectibles: finding underpriced PSA-graded Pokemon cards at $10,000+ price points used to require more time, people, and domain expertise than competitors; Codex with browser access plus a custom pricing skill collapses that advantage into a single well-written prompt. Based on the clip description; transcript unavailable.",
+  "summary": "A 56-second How I AI clip where a guest demos his 'power buyer' Pokemon-card inventory tracker, built after his nine-year-old asked for it. He uses Codex two ways: with browser access it looks up and fills in the PSA certificate number for every card worth over $1,000 — browsing pages, downloading images, and extracting the numbers, since that data can't simply be downloaded — and then an 'eBay PSA premium hunt' surfaces underpriced graded cards to buy.",
   "keyPoints": [
-    "Codex with browser access and a custom pricing skill can hunt underpriced $10k+ PSA-graded cards from one prompt",
-    "Agents collapse advantages that used to come from time, headcount, and domain expertise into a well-written prompt plus a skill"
+    "Codex with browser access fills in PSA certificate numbers for every card over $1,000 by browsing, downloading images, and extracting the numbers",
+    "'There's obviously no way to just download that' — the browser agent replaces manual certificate lookup",
+    "Step two is an eBay 'PSA premium hunt' to find underpriced graded cards against the tracked inventory",
+    "'There are way more Pokémon cards than there are ever going to be startups to follow'"
   ],
   "whyItMatters": "Concrete example of a browser agent plus a domain skill eating an information-asymmetry edge — the skill is the moat.",
   "topics": [

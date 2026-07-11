@@ -12,15 +12,15 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.227Z",
-  "summary": "(Title/description-based; no transcript available.) Instagram head Adam Mosseri tells Lenny Rachitsky the canonical product team is shifting in 2026 from baker's-dozen specialist teams to lean pods of 4-6 generalists, with a new \"product staff\" role blending PM, design, data science, and research. He is bullish on designers even as functional boundaries dissolve, argues AI-generated content is a tailwind for Instagram (now 3B+ users), and discusses creator identity in a synthetic-content world. He also revisits his two biggest failures: Facebook Home and the first version of Reels.",
+  "summary": "Mosseri says Meta replaced the canonical ~13-person specialist team this year with 4-6 person pods anchored by a generalist 'product staff' role that absorbs PM, design, and data-science work. Engineering has flipped from writing code to mostly planning and reviewing it; Meta killed its token-spend leaderboard and has no caps yet, but he expects an engineer's token burn to approach their salary. He's long on designers (taste is hard to automate), and calls AI content a tailwind: people will seek out humans.",
   "keyPoints": [
-    "Product teams shrinking from ~13 specialists to pods of 4-6 generalists; \"product staff\" role merges PM/design/data/research",
-    "Mosseri sees designers as most durable as boundaries dissolve; other specialist roles more at risk",
-    "The Instagram algorithm is only now catching up to what users assumed it knew about them years ago",
-    "AI-generated content framed as a tailwind for Instagram, not a threat; creator identity is the open question",
-    "Named failures: Facebook Home and Reels v1"
+    "Pods of 4-6 generalists plus a 'product staff' role replaced the baker's-dozen specialist team at Instagram this year",
+    "Engineering went from 40-60% writing code to mostly planning and reviewing; who succeeds now depends on whose strengths match the tools",
+    "'No leaderboards for token spend' — no caps yet, but he expects a strong engineer's burn rate to rival their salary, with caps proportional to trust",
+    "LLMs can now describe previously illegible recommender embeddings in plain language — the basis of Instagram's 'your algorithm' feature",
+    "Long term he'd rather label camera-captured (non-AI) content than AI content, and judge content by its point of view, not the tool that made it"
   ],
-  "whyItMatters": "The 4-6 generalist pod with AI leverage is the org shape your agent tooling serves — one person now covers what a specialist team did.",
+  "whyItMatters": "The 4-6 generalist pod and salary-scale token budgets are the org shape your agent tooling and model routing serve.",
   "topics": [
     "ai-products",
     "engineering-practice"

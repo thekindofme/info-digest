@@ -12,10 +12,11 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.339Z",
-  "summary": "A 31-second clip: people who got burned asking AI for big things in 2023–24 (lost threads, invented sources, confident wrong numbers) trained themselves to ask small and never updated, so they underuse Fable 5. Bigger now means the model can pick up and carry a whole job — think a full consulting engagement — with you reviewing at the end. The task is imagining something large enough; the description adds a few hours assembling data and defining done can save weeks, and notes Fable 5's free window before it moves to paid credits.",
+  "summary": "A 31-second short on scoping work for Fable 5: 'bigger means it can pick up and carry the job and I can trust it to do that,' with you only reviewing when it's done. The real task is imagining something large enough — Jones suggests a whole consulting engagement as the right scale. He contrasts this with 2023–24, when asking big got you burned: models lost the thread by step six, invented sources, and returned confident wrong numbers. The description adds that a few hours of prep (data, done-criteria) can save weeks.",
   "keyPoints": [
-    "The ask-small habit is a 2023 scar, not a current constraint — most people are quietly underusing frontier models",
-    "Give Fable 5 a consulting-engagement-scale job: assemble the data, write down what done looks like, hand the whole thing over, review at the end"
+    "'Bigger means it can pick up and carry the job and I can trust it to do that' — review at the end, not each step",
+    "'The task then is to imagine something large enough' — a whole consulting engagement is the right scale",
+    "The ask-small habit is a 2023–24 scar (lost threads by step six, invented sources, confident wrong numbers), not a current constraint"
   ],
   "whyItMatters": "Echoes how you already work: scope whole jobs with defined done-criteria for Fable rather than incremental prompts.",
   "topics": [

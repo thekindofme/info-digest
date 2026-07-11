@@ -12,19 +12,25 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.697Z",
-  "summary": "Wes Roth news coverage of OpenAI's GPT-5.6 release (~12 min). Transcript unavailable and the video description is generic channel boilerplate, so this summary is title-based only — no specifics about the model's capabilities, benchmarks, or availability could be extracted.",
+  "summary": "Wes Roth covers OpenAI's GPT-5.6 launch: a three-model family (Soul flagship, Terra mid-tier, Luna cheap) where OpenAI says Soul autonomously post-trained Luna from a short, underspecified Codex prompt — recursive-self-improvement territory. Benchmark story is better-cheaper-faster: Soul scored 53.6% on Agent Exam at $763 vs Fable 5's 40.5% at $2,300, and hit a state-of-the-art 80 on the Artificial Analysis Coding Agent Index, 2.8 points above Fable 5 at about a third of the cost. Also new: an 'ultra' reasoning mode, the ChatGPT Work desktop app (Codex for non-developers), and a visible jump in design and computer-use ability.",
   "keyPoints": [
-    "OpenAI shipped GPT-5.6; this is a news reaction/coverage video",
-    "No transcript available; the video's specific claims and benchmarks are unknown"
+    "OpenAI claims Soul autonomously post-trained Luna — a researcher's short Codex prompt found training configs, picked GPUs, and launched the job",
+    "Agent Exam: Soul 53.6% at $763 vs Claude Fable 5 40.5% at $2,300; SOTA 80 on the AA Coding Agent Index at ~1/3 Fable's cost and under half the tokens",
+    "OpenAI's charts now sell the intelligence-vs-cost curve, not just scores — wins repeated on Terminal Bench 2.1, BrowseComp, and Deep Sweep 1.1",
+    "ChatGPT Work desktop app is Codex for everyone (Anthropic co-work analogue); Roth's tests show a big step in design taste plus computer-use self-verification",
+    "New 'ultra' reasoning mode above max; Cerebras chips reportedly run GPT-5.6 ~10x faster"
   ],
-  "whyItMatters": "Signals a new OpenAI flagship release — worth verifying via primary sources if you're re-benchmarking models for routing.",
+  "whyItMatters": "If Soul really beats Fable on agentic benchmarks at a third of the cost, your model-routing cost tables need re-benchmarking now.",
   "topics": [
-    "model-releases"
+    "model-releases",
+    "evals"
   ],
   "people": [
     "Wes Roth"
   ],
   "companies": [
-    "OpenAI"
+    "OpenAI",
+    "Anthropic",
+    "Cerebras"
   ]
 }

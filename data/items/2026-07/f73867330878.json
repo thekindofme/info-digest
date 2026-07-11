@@ -12,10 +12,11 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.112Z",
-  "summary": "A 45-second clip arguing 'context offloading' is undervalued: guest Alessio's email-monitoring agent gave him certainty that nothing important was slipping through, which removed a low-grade background anxiety. The same logic applies to personal finance, inventory, and any domain where staying on top of information consumes cognitive bandwidth. Based on the clip description; transcript unavailable.",
+  "summary": "Asked what underrated AI use he's excited about, Alessio names 'context offloading': using AI as a safety net for personal finances and email so he stops carrying the worry himself. He used to check Gmail every five minutes fearing he was missing something; now an AI watches the inbox and he knows with certainty he'll be told when something important arrives. The value isn't AI adding work output — it's removing the stress of monitoring.",
   "keyPoints": [
-    "The payoff of monitoring agents is certainty, not just saved time — it removes low-grade background anxiety",
-    "Any domain where staying current eats cognitive bandwidth (email, finance, inventory) is a candidate for offloading to an agent"
+    "'It's not like I'm actually adding a lot to it. I'm just stressed I'm going to mess it up' — AI as safety net, not producer",
+    "Email monitoring replaced checking Gmail every 5 minutes: 'Now I know 100% that if something important comes in, I'll know about it'",
+    "Personal finance is his next context-offload target — any domain where you're only watching for mistakes qualifies"
   ],
   "whyItMatters": "Your info-digest is exactly this pattern — the anxiety-removal framing is a good way to pitch monitoring agents.",
   "topics": [

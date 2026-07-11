@@ -12,13 +12,15 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.851Z",
-  "summary": "(Title/description-based; no transcript available.) In this ~12-minute AI Engineer talk, Victoria Melnikova of Evil Martians distills go-to-market tactics for developer tools and AI startups from her interviews with founders including Sam Lambert (PlanetScale), David Cramer (Sentry), Paul Copplestone (Supabase), Ivan Burazin (Daytona), Zeno Rocha (Resend), and Jason Bosco (Typesense). The core thesis, per the title: for devtools, the founder's personal brand is the go-to-market motion.",
+  "summary": "Melnikova opens with PlanetScale's Sam Lambert crediting a surprising share of customers to his personal Twitter account, then argues the 2026 devtools bottleneck has moved from building to distribution — and the founder's personal brand is the moat, since AI slop has made inboxes and feeds unfilterable. Evil Martians' 37-company 'product-market-fit compass' finds 9 of 10 early devtools have product signal outstripping revenue, i.e. a distribution problem. Tactics: six GTM hygiene steps, move to SF ('SF is unfair. Just do it' — Cramer), billboards as credibility proxy (Typesense), events, and public fail stories.",
   "keyPoints": [
-    "Thesis: in devtools GTM, the founder's personal brand does the selling — \"GTM is you\"",
-    "Tactics derived from interviews with founders of PlanetScale, Sentry, Supabase, Daytona, Resend, and Typesense",
-    "Melnikova runs new business at Evil Martians and hosts the Dev Propulsion Labs podcast"
+    "Sam Lambert on founder-led Twitter: 'You would be shocked if I told you how many customers we get from my own account' — and he'd never delegate it",
+    "9 of 10 early devtools have product signal stronger than revenue: technical founders hate marketing, so distribution is the gap to fix",
+    "GTM hygiene: validate value with paying customers, know your 'shelf space' in a developer's life, befriend the ecosystem, and distribute before the product is ready",
+    "David Cramer (Sentry): 'SF is unfair. Just do it' — proximity to customers and VCs compounds; Typesense used SF billboards as a credibility proxy for funding milestones",
+    "AI can't replace a founder's quirks but amplifies them — as generated content floods channels, artisanal personal brand becomes the differentiator"
   ],
-  "whyItMatters": "If you ship devtools like the model-routing skill publicly, founder-brand-as-GTM is the distribution playbook these founders converged on.",
+  "whyItMatters": "If you ship devtools publicly, this is the concrete playbook: founder-brand distribution beats marketing spend, and AI slop makes it more true.",
   "topics": [
     "ai-business",
     "ai-products"

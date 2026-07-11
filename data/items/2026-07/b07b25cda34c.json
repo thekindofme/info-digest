@@ -12,11 +12,13 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.850Z",
-  "summary": "AI Engineer talk by Sachin Kumar (LexisNexis): sleeper-agent backdoors written in by fine-tuning evade behavioral evals and monitors, and crosscoder (joint cross-model) features dilute the signal to the noise floor. His fix trains a sparse autoencoder on the activation difference between base and fine-tuned models — a 'delta monitor'. On a SQL-injection backdoor it gets 40x the signal of joint features, perfect precision, zero false positives from one cheap layer; proposed as a CI gate. Based on an IJCNN-accepted paper. (Description-based.)",
+  "summary": "Kumar shows why sleeper-agent backdoors beat both behavioral testing (you'd need the exact trigger in advance) and crosscoders (the backdoor drowns in joint semantics, scoring ~0.01 — essentially random). His fix: subtract base-model activations from the fine-tuned model's and train a sparse autoencoder on the difference. On a year-triggered SQL-injection backdoor planted in SmolLM2-360M, the diff-SAE's best feature scores ~0.4 — a 40x gap — with perfect precision and zero false positives from one middle layer.",
   "keyPoints": [
-    "A backdoor is a directional activation shift written by fine-tuning — visible in the base-vs-fine-tuned delta, not in behavior",
-    "SAE trained on the activation difference: 40x the signal of crosscoders, perfect precision, zero false positives on a SQL-injection backdoor",
-    "Cheap enough to wire into fine-tuning pipelines as a quiet CI gate — a single layer suffices"
+    "A backdoor is a directional shift fine-tuning writes into activations — the base-vs-fine-tuned delta is where it lives, not in behavior",
+    "Crosscoders score ~0.01 (near random); the diff-SAE scores ~0.4 with precision 1.0 and zero false positives — 'it never once cried wolf'",
+    "A single feature catches only ~25% of triggers, so ensemble a few; any middle layer works, under both LoRA and full-rank fine-tuning",
+    "Wire it in as a CI gate: one cheap forward pass per checkpoint over a fixed probe set — no need to know the trigger in advance",
+    "Limitations: you need the base checkpoint to diff against, and adaptive attackers who know the defense are untested"
   ],
   "whyItMatters": "If you ever fine-tune models for products, this is a cheap CI-stage check against poisoned training data.",
   "topics": [

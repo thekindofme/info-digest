@@ -12,11 +12,11 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.337Z",
-  "summary": "A 50-second short on AI job risk. Jones' test: if the honest answer to his one uncomfortable question is no, most of your job is coordination — the first thing cut as agents and internal tooling make orgs leaner. Prescription: migrate to work that directly creates value, get closer to revenue and the data steering the business, and adopt an engineering mindset — precise, testable, falsifiable. (No transcript; summary based on title/description.)",
+  "summary": "Jones' 50-second career risk test: ask 'if my company were half or a quarter of its current size, would my role exist?' If no, your value is mostly coordination — the first casualty in leaner organizations. His prescription is to migrate toward work that creates direct value: build customer-facing, revenue-generating product, get closer to the data that drives the business, and adopt an engineering mindset that knowledge work has resisted for decades.",
   "keyPoints": [
-    "Coordination work is the first thing absorbed when agents and better internal tooling make orgs leaner",
-    "Move toward direct value: build what customers touch, get closer to revenue and steering data",
-    "The engineering mindset — precise, testable, falsifiable — is now the bar in every knowledge-work function"
+    "The test: 'If my company were half or a quarter of its current size, would my role exist?' — a no means your value is coordination",
+    "Coordination is the first casualty in leaner organizations; the move is to 'ring the cash register' with customer-facing, revenue-generating work",
+    "'We all need to be testable... falsifiable... to understand our tools well enough to know when they're wrong' — the engineering bar now applies to all knowledge work"
   ],
   "whyItMatters": "Useful lens on where agent tooling cuts first — coordination — and why builder roles closest to revenue hold up.",
   "topics": [

@@ -12,14 +12,15 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.846Z",
-  "summary": "AI Engineer talk (20 min) by Geoffrey Litt of Notion. Per the abstract, most agentic tasks still require human judgment, and verifying correctness isn't enough — you need to actually understand the work agents are doing to guide them well. He combines ideas from education and cognitive science with agent capabilities into practical techniques for staying in the loop. Transcript unavailable; summary is based on the talk description.",
+  "summary": "Litt argues you understand agent-written code to participate, not just verify: correctness checking is increasingly the agent's job, but each review loop builds the understanding that powers your next idea, and skipping it accrues 'cognitive debt.' He demos three education-inspired techniques: explainer docs from his explain-diff skill (background first, interactive figures, literate diffs, ending in a quiz he must pass before requesting review), agent-built 'microworlds,' and shared Notion spaces where humans and agents discuss work together.",
   "keyPoints": [
-    "Autonomous loops are hot, but most agentic tasks still require human judgment",
-    "Verifying correctness isn't enough — you need to understand the work your agents are doing",
-    "Borrows techniques from education and cognitive science to build understanding efficiently",
-    "Thesis: move faster with agents by understanding more, not less"
+    "Understand to participate, not just verify — agents are taking over correctness checks, but understanding is the foundation for having the next creative idea",
+    "'Cognitive debt' (analogous to tech debt): vibe coding works until you realize you can no longer participate in your own project",
+    "His explain-diff skill generates explainer docs — background before the change, intuition before details, literate code diffs — with a 5-question quiz he must pass before sending a PR for review",
+    "Microworlds: agents write throwaway debuggers and simulations (e.g., a timeline visualizer for his Prolog interpreter) whose purpose is your intuition, not shippable code",
+    "Shared spaces: multiplayer chat threads and commentable plans mixing humans and agents in Notion, which now hosts coding agents like Claude and Cursor"
   ],
-  "whyItMatters": "Directly addresses your workflow: how to stay oriented while delegating heavily to Claude Code agents.",
+  "whyItMatters": "Concrete techniques for staying oriented while delegating heavily to Claude Code — quizzes, explainer docs, and microworlds beat raw diff review.",
   "topics": [
     "agentic-coding",
     "agents"

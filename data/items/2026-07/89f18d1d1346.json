@@ -12,13 +12,15 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.728Z",
-  "summary": "Theo reports on six weeks of early access to GPT-5.6 (received before Anthropic's Fable launch), during which he says he burned $180K-$240K of inference across 67 projects. Projects include a full Rust rewrite of the TypeScript Go compiler and two native SwiftUI rewrites of T3 Code; he frames this video as a preview of what the model built, not the full review. Summary is based on the title and description; no transcript was available.",
+  "summary": "Theo walks through ~6 weeks of pre-release GPT-5.6 use — $180K-$240K of inference across 67 projects, explicitly not a review (that and a Fable comparison come later). Standouts: tasks running 20+ hours unattended without /goal, a Rust port of the TypeScript-Go transpiler up to 18x faster than the Go version (though Fable judged the 195K-line codebase only 15-20% of a usable tool), two working native mobile rewrites of T3 Code in 2-4 hours each, and computer use good enough to fix a broken GRUB boot over a remote KVM autonomously.",
   "keyPoints": [
-    "Theo had early GPT-5.6 access before Fable dropped and spent an estimated $180K-$240K on inference in six weeks",
-    "Tested across 67 projects, including a Rust rewrite of the TypeScript Go compiler and two native SwiftUI rewrites of T3 Code",
-    "Explicitly not the full review yet — this is a first look at what the model actually built"
+    "5.6's headline trait vs 5.5: it grabs a task and doesn't let go — 20+ hour runs in one thread with no context management; one goal run burned 71.2B tokens (~$91K at fast-mode prices) and autonomously registered for PlanetScale",
+    "TS-Go-to-Rust port: a genuinely working (narrow) transpiler up to 18x faster than Go, but Fable's audit called the 195K lines across 29 crates 'a broad prototype with a tiny verified slice', ~5% of a real TS-Go replacement",
+    "Two from-scratch native mobile rewrites of T3 Code (AppKit/Swift and SwiftUI) came out fully functional in 2-4 hours each, verified via simulator + computer use",
+    "Computer use was the 'we're really there' moment: 5.6 recovered a machine stuck in broken GRUB through a remote KVM — reboot timing, shell, fixing boot partitions — autonomously",
+    "Still weak at frontend: 'much more steerable, less bad taste by default', but he rebuilt one UI with Opus 4.8; sub-agent orchestration was far better than 5.5"
   ],
-  "whyItMatters": "A large-scale real-world stress test of GPT-5.6 on agentic coding — direct signal on how OpenAI's latest compares to the Claude models you build on.",
+  "whyItMatters": "The most detailed public stress test of GPT-5.6's long-horizon agentic coding so far — concrete signal on where it beats and trails the Claude models you build on.",
   "topics": ["model-releases", "agentic-coding"],
   "people": ["Theo Browne"],
   "companies": ["OpenAI"]

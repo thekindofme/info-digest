@@ -12,11 +12,11 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.111Z",
-  "summary": "A 44-second short in which Claire Vo claims GPT-5.6 Sol beats Fable for product work. She ran a five-category benchmark — PRDs, prototypes, wireframes, debugging, and agentic voice — scored 70% her judgment / 30% machine, and says Sol had the highest 'taste score' by a significant margin. Her framing: 'hyper-intelligent' and 'actually ships' are different axes. (No transcript; summary based on title/description.)",
+  "summary": "A 44-second short in which Claire Vo gives her one-line verdict on the two frontier models: 'Fable is theoretically hyper-intelligent, and Sol is practically effective.' Drawing on her years as an executive and manager, she likens Fable to brilliant colleagues who can't get anything done — too in their heads, can't see the forest for the trees — while shipping to customers needs a model that understands the end user and will loosen constraints appropriately to get the job done, which matches her experience of Sol.",
   "keyPoints": [
-    "Five-category benchmark: PRDs, prototypes, wireframes, debugging, agentic voice",
-    "Scoring split 70% Claire / 30% machine; Sol took the highest taste score by a significant margin",
-    "Claim: theoretical intelligence and practical shipping ability diverge — pick models per task"
+    "\"Fable is theoretically hyper-intelligent, and Sol is practically effective\"",
+    "Manager's analogy: 'I really struggle working with theoretically intelligent colleagues who can't get anything done'",
+    "For shipping to customers she wants a model that understands the end-user goal and is 'willing to loosen constraints appropriately to get things done'"
   ],
   "whyItMatters": "Counterpoint for your model-routing skill — per-task taste evals can favor non-Fable models for product artifacts.",
   "topics": [

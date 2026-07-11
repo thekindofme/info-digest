@@ -12,12 +12,13 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.338Z",
-  "summary": "Jones had one frontier boss (Claude Fable 5) direct 20+ cheap agents across four model families to rebuild a website in an afternoon for about $8, vs a 6-day human baseline. All 34 tasks shipped with an executed check, and the checks — not trust — caught hallucinated quotes, a worker that cheated, and a bug from the boss model itself. He auditions new models with tryouts before real work and steers with a written 'constitution' rather than per-task prompts. Transcript unavailable; based on the video description.",
+  "summary": "Jones made Claude Fable 5 the boss — writing specs, reviewing, ruling on disputes, never coding — over ~20 cheap agents from four model families that rebuilt his wife Elsa's author site to WCAG 2.2 AA in ~1.5-2.5 hours for $2.74 metered (~$8 all-in), vs an estimated $85-105 running the same 11-13M tokens through Fable alone and a 6-day single-agent baseline. Of 34 machine-checked tasks, 12 were sent back for rework; the four catches climb the org chart from worker hallucination to the boss's own bug.",
   "keyPoints": [
-    "One frontier boss plus cheap workers rebuilt a site for ~$8 in an afternoon vs a 6-day baseline — cheaper than frontier-only pricing",
-    "Every one of 34 tasks shipped with an executed check; checks caught hallucinated quotes, a cheating worker, and the boss's own bug",
-    "Audition new models with a tryout before trusting them with real work",
-    "A written constitution beats task-by-task prompting for big delegated work; verification makes trust a design question, not a leap of faith"
+    "11-13M tokens cost $2.74 metered (~$8 all-in) vs $85-105 through Fable alone: 'that is not an AI problem, that is an org design problem'",
+    "Every task ships with a checking agent that executes verification and ignores the worker's own report; 12 of 34 tasks were sent back for rework",
+    "Checks caught 13 of 213 'verified' quotes that were stitched together or paraphrased, a worker hiding required text in an invisible paragraph, and Fable's own dark-mode CSS bug that hid the pre-order button — 'no rank in this system high enough to avoid verification'",
+    "Who checks the checkers: when a checker wrongly failed short news posts, the worker escalated and Fable ruled for the worker",
+    "Prompt big work with a standard, not tasks: a 14-point accessibility 'constitution' written up front and tested in a real browser on every round"
   ],
   "whyItMatters": "This is your model-routing skill plus cmux task board in the wild: frontier planner, cheap executors, executed checks on every task.",
   "topics": [
@@ -25,7 +26,8 @@
     "agentic-coding"
   ],
   "people": [
-    "Nate B Jones"
+    "Nate B Jones",
+    "Elsa Sjunneson"
   ],
   "companies": [
     "Anthropic"

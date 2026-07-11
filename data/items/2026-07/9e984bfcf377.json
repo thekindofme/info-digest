@@ -12,14 +12,16 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.728Z",
-  "summary": "Theo reacts to OpenAI retiring Codex as a standalone brand: it has been renamed ChatGPT Codex and folded, together with ChatGPT Work, into a single unified app announced on openai.com/chatgpt-work. He gives his takes on the rebrand and consolidation over a ~27-minute video. Summary is based on the title and description; no transcript was available.",
+  "summary": "Theo walks through OpenAI's ChatGPT Work overhaul, which folds the Codex desktop app into a unified ChatGPT app where Codex is a mode, chat becomes a popup, and the Atlas browser is sunset. He credits real improvements (unified plugins, faster multi-tab computer use, pro-mode-to-Codex context handoffs, better performance) but argues the rebrand kills a developer brand that was growing ~5x monthly and had become a genuine Claude Code competitor.",
   "keyPoints": [
-    "OpenAI has renamed Codex to ChatGPT Codex and merged it with ChatGPT Work into one unified app",
-    "The announcement came via openai.com/chatgpt-work and OpenAI's official X account",
-    "Theo frames the move as the 'death' of Codex as a standalone coding-agent product"
+    "Codex is now a toggle inside ChatGPT: the app installs over the Codex desktop app, chat is a popup, and the only remnant of the brand is an optional dock icon",
+    "Theo argues Codex succeeded precisely because it was NOT ChatGPT — a dev-focused surface people wore merch for and organized meetups around",
+    "The end was foreshadowed when OpenAI stopped training separate Codex models and folded agentic coding behavior into the mainline models",
+    "Co-work-style modes (files, browser, PowerPoint) show labs racing to expose coding-harness power to non-developers, mirroring Claude's app",
+    "He built the open-source T3 Code as a hedge, and notes ~a quarter of its users run forks or patched versions"
   ],
-  "whyItMatters": "OpenAI consolidating Codex into ChatGPT reshapes the coding-agent landscape you compete in and compare Claude Code against.",
+  "whyItMatters": "OpenAI just traded its strongest dev brand for a unified consumer app, signaling labs now see the agent harness, not the coding tool, as the product.",
   "topics": ["agentic-coding", "ai-products"],
-  "people": ["Theo Browne"],
-  "companies": ["OpenAI"]
+  "people": ["Theo Browne", "Fiji Simo"],
+  "companies": ["OpenAI", "Anthropic"]
 }

@@ -10,13 +10,15 @@
   "description": "With the recent development of AI, either you or your friend probably vibe coded a game using Gemini, on Three.js. But that is old news now. If everyone can do that, what is next? The next massive hit, the one that millions of people across the world will play, is just about to be born. Wanna know more? Come see this talk!",
   "discoveredVia": "feed",
   "status": "summarized",
-  "summary": "18-minute AI Engineer talk by Danielle An and David Hoe of Meta on building games with AI beyond the now-commonplace vibe-coded Three.js demo. The listing is a teaser only — it claims vibe-coded games are \"old news\" and hints at what makes an AI-built game a genuine hit, but gives no concrete methods or results. No transcript available, so the talk's actual content is thin here; summary is title/description-based.",
+  "summary": "Two leads of Meta's AI game-creation effort (a year in) argue vibe-coded games are commoditized, so differentiation is aesthetics, cohesion, playtesting, and taste — e.g. anchoring all asset generation on a single key-art image to keep a game coherent. The bigger shift is runtime LLMs: they demo a multiplayer game, built in days and run as the talk's interactive slides, where every NPC is an unscripted LLM making decisions live. AI also collapses waterfall game dev into parallel iteration measured in hours, but non-determinism across the agentic stack, token economics, and content safety remain open problems.",
   "keyPoints": [
-    "Premise: anyone can vibe-code a Three.js game with AI now, so that baseline is no longer interesting",
-    "Speakers are Danielle An and David Hoe from Meta; the description promises but does not state what comes next",
-    "Description is promotional with no concrete claims; no transcript available"
+    "Anyone can prompt a Mario clone now; what separates games is taste — aesthetics, UI/story/art cohesion, and real playtesting",
+    "Practical workflow: one key-art image anchors art style and even gameplay across model sessions for cohesion",
+    "Runtime LLMs are the new genre: LLM-driven NPCs with personalities make unscripted decisions (stealing, blocking) — playable only now that inference is fast and cheap enough",
+    "AI turns the waterfall pipeline (design→art→modeling→code) into parallel iteration in hours, meaning far more playtests per game",
+    "Open problems at platform scale: non-determinism when models/prompts change under you, token economics for creators, and content safety for runtime-generated content"
   ],
-  "whyItMatters": "Marks where the bar has moved for AI-built products: shipping a vibe-coded demo is table stakes, differentiation is the open question.",
+  "whyItMatters": "Runtime LLMs as game logic and non-determinism across an agentic stack are the same reliability problems agent builders hit outside gaming.",
   "topics": ["agentic-coding", "ai-products"],
   "people": ["Danielle An", "David Hoe"],
   "companies": ["Meta"],

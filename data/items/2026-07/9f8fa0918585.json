@@ -6,18 +6,18 @@
   "title": "Stop Being Scared of Deleting Code",
   "url": "https://www.youtube.com/shorts/v85waTtzdm0",
   "published": "2026-07-08T18:30:14.000Z",
-  "durationSec": 847,
+  "durationSec": 20,
   "description": "Why are we so scared of deleting code? It's time to start having those conversations because we need to rethink how we treat code as sacred when it's one of the most important things we do as Software Engineers.\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏\n\n#ai #programming #coding",
   "discoveredVia": "feed",
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.729Z",
-  "summary": "14-minute Theo video arguing engineers should stop treating existing code as sacred and get comfortable deleting it, framing deletion as one of the most important things software engineers do. Transcript unavailable; based on the video description, so no specific arguments or examples are captured.",
+  "summary": "A 20-second clip in which Theo asks who has 'guilt merged' a PR — approving work you know isn't quite right because somebody put a lot of effort in and the alternative was a conversation you didn't want to have. His diagnosis: engineers care too much about the wrong things — 'the things we care about are not necessarily the things that matter anymore' — and it's time to challenge the habit of treating code as sacred.",
   "keyPoints": [
-    "Thesis: fear of deleting code is a cultural problem engineers need to confront",
-    "Deleting code is framed as among the most important activities in software engineering"
+    "'Guilt merging': approving a PR that isn't right because someone worked hard on it and you're avoiding the conversation",
+    "'The things we care about are not necessarily the things that matter anymore'"
   ],
-  "whyItMatters": "Supports aggressive pruning in agent-heavy codebases where the cost of regenerating code keeps falling.",
+  "whyItMatters": "When agents make code cheap to regenerate, guilt-merging and code-preciousness are habits worth dropping.",
   "topics": [
     "engineering-practice"
   ],

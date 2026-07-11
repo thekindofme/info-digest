@@ -12,11 +12,13 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.113Z",
-  "summary": "51-second short making one claim: the productivity unlock most people miss is shifting from 'agent prompter' — hand-crafting each request — to 'agent manager', treating agents like reports you delegate to and supervise. Content is thin; only the one-line description was available, no transcript.",
+  "summary": "51-second short on moving from \"agent prompter\" to \"agent manager.\" The guest notes that despite all the talk about orchestrating many agents autonomously, most people are still prompting with a human in the loop. His unlock: a Kanban board made kicking off tasks easy but intervening across 2-4 turns hard, and local runtime didn't work — so he moved agents to a VPS in the cloud with multiple channels to reach them (text message, Linear, or direct shell prompts).",
   "keyPoints": [
-    "The unlock is moving from 'agent prompter' to 'agent manager' — delegation and supervision over per-task prompting"
+    "\"We have heard a lot of people talk about orchestrating many agents autonomously... we actually haven't seen many people do it\" — most usage is still prompting, human in the loop",
+    "Kanban boards for agents failed at multi-turn: easy to kick off a task, hard to intervene on turns two through four",
+    "The fix: move agents off local runtime onto a cloud VPS, then talk to them through multiple channels — text, Linear, or the shell directly"
   ],
-  "whyItMatters": "Matches the operating model behind your task-board and model-routing work: manage fleets of agents rather than prompt them one at a time.",
+  "whyItMatters": "Directly validates and challenges the cmux Task Board design: kanban alone struggles with mid-task intervention; multi-channel cloud agents fixed it.",
   "topics": ["agents"],
   "people": ["Claire Vo"],
   "companies": []

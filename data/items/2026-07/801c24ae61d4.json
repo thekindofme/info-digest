@@ -12,14 +12,15 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.661Z",
-  "summary": "Matt Pocock releases v1.1 of his open skills repo (mattpocock/skills). Flow skills are renamed to /to-spec and /to-tickets, the grilling skill is improved, code review gains refactoring smells, TDD gets updates, and the skills now form a complete development lifecycle. The headline addition is Wayfinder, a skill for planning large projects, plus supporting /research and /prototype skills; update via `npx skills add mattpocock/skills`. Based on the video description and chapters; no transcript available.",
+  "summary": "Matt Pocock ships skills v1.1 (160K stars, 7M downloads). Renames: /to-prd becomes /to-spec ('it wasn't a PRD, it was a spec') and /to-issues becomes /to-tickets. Grilling gets a confirmation gate, one-question-at-a-time reasoning, and a facts-vs-decisions distinction to stop agents (especially Fable) grilling themselves. The flow is now grill → spec → tickets → /implement (TDD at pre-agreed seams) → code review, which runs parallel standards and spec subagents plus Martin Fowler's refactoring smells. Headline: Wayfinder, which plans work too big for one agent session as a GitHub-issues map of session-sized, blocking-linked decision tickets.",
   "keyPoints": [
-    "Skills v1.1 renames flow skills to /to-spec and /to-tickets and improves the grilling skill",
-    "New Wayfinder skill targets planning large projects; /research and /prototype are supporting skills",
-    "The set now covers a complete development lifecycle: spec, tickets, implement, code review with refactoring smells, TDD",
-    "Update with `npx skills add mattpocock/skills`; repo at github.com/mattpocock/skills"
+    "Code review invokes Fowler smell names (feature envy, data clumps, message chains) because they're 'deep in the agent's priors' — ~10 lines Pocock calls outrageously useful",
+    "Wayfinder charts too-big plans as GitHub sub-issues typed research/grilling/prototype/task, each scoped to one agent session's smart zone, then hands off to /to-spec",
+    "Grilling fix: separate facts (agent finds by exploring the codebase) from decisions (only the user makes) — Fable especially was grilling itself",
+    "TDD skill is now reference-only red-green; refactoring moves to code review so implementation isn't overloaded",
+    "Update via `npx skills add mattpocock/skills`; the renames require deleting and re-adding old skills"
   ],
-  "whyItMatters": "Pocock's skills repo is the closest public analogue to your own skill-building work — v1.1's lifecycle structure and Wayfinder are worth studying.",
+  "whyItMatters": "Pocock's lifecycle maps onto your model-routing skill: session-sized planning tickets and prior-invoking review vocab are directly stealable patterns.",
   "topics": ["skills-and-harnesses", "agentic-coding"],
   "people": ["Matt Pocock"],
   "companies": []

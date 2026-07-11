@@ -12,10 +12,13 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.847Z",
-  "summary": "(Title/description-based; no transcript available and the description is thin.) A ~10-minute AI Engineer talk by Talha Sheikh of Checkout.com arguing that coding agents do not reliably follow rules files, and that an agent harness should enforce rules in real time on every run rather than relying on the agent to remember instructions. Specific techniques from the talk are not available without the transcript.",
+  "summary": "Sheikh's 10-minute AI Engineer talk: with Claude Code he kept being the enforcement layer — the agent reports 'task completed' and nothing checks it. So he built Vector, a harness wired in via Claude hooks that deterministically runs config-defined checks when a session ends and feeds specific failures back until they pass. His argument: capability gains are not reliability gains, instructions are not verification, and strong deterministic guardrails let cheap models replace frontier ones.",
   "keyPoints": [
-    "Premise: rules files (CLAUDE.md-style instructions) are followed inconsistently by coding agents",
-    "Proposed fix: a harness layer that enforces rules in real time, every run, instead of trusting instruction-following"
+    "'I am the enforcement layer' — the agent says it's done, but you have to check anyway because nothing else will",
+    "Vector uses Claude Code hooks to run deterministic, config-defined test cases at session end, telling the agent precisely what failed and retrying until true",
+    "Giving an agent instructions is not the same as giving it verification — the best specs, MCP servers, and subagents still don't confirm the task is done",
+    "With enough guardrails you can route work to Haiku-class or open-source models instead of Opus and 'reduce the cost drastically'",
+    "The value shifted from the code we create to the verification we design: 'work on the harness and not on the code'"
   ],
   "whyItMatters": "Validates the hooks-over-prompts approach — enforcement in the harness, not the prompt — which is how you already configure Claude Code.",
   "topics": [

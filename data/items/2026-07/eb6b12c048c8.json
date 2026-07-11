@@ -12,20 +12,25 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.729Z",
-  "summary": "(Title/description-based; no transcript available.) Theo reviews xAI's Grok 4.5 and concludes it is unexpectedly strong: neck and neck with GPT-5.5, beats Claude Opus 4.8, and sits just below Fable 5 — at roughly 1/5 the price with notably better token efficiency. He frames it as \"the best of the previous generation\" and a comeback for xAI that fulfills a prediction he made in April.",
+  "summary": "Theo unknowingly beta-tested Grok 4.5 via Cursor early access and is impressed: a new 1.5T-param MoE (prior Groks were ~500B) trained jointly with Cursor on trillions of tokens of its data, benching neck-and-neck with GPT-5.5, just below Fable 5, above Opus 4.8. At $2/M in, $6/M out (doubling past 200k context) and ~2M tokens per coding task vs Fable's 7.2M, it cost $0.31/task vs Fable's $2.75 on Artificial Analysis. Caveat: it lacks the subagent-orchestration feel of Fable 5/GPT-5.6 — 'the best PS2 game ever, but the PS3 has been out for two months.'",
   "keyPoints": [
-    "Grok 4.5 claimed to beat Opus 4.8, rival GPT-5.5, and sit just below Fable 5",
-    "Pricing around 1/5 of comparable frontier models, with better token efficiency",
-    "Theo's framing: not a new-generation leader, but the best of the previous generation at a discount"
+    "Token efficiency is the story: ~2M tokens per coding task vs Fable 7.2M and Opus 9.2M — $0.31/task vs Fable's $2.75 on Artificial Analysis",
+    "Pricing: $2/M input, $6/M output under 200k context (doubles to $4/$12 for 200k–500k) vs Fable's $10/$50",
+    "xAI disclosed a Cursor-bench taint: an old snapshot of Cursor's codebase leaked into training data, so that benchmark is excluded",
+    "Held up in messy real work — multi-PR audit/fix loops on Theo's Lakebed project without losing the thread; also the first model 'almost decent' at 3D modeling in Three.js",
+    "Weakness: sub-agent orchestration — it doesn't break up and delegate work the way Fable 5 and GPT-5.6 do, so Theo calls it last-generation tech perfected"
   ],
-  "whyItMatters": "If Grok 4.5 really matches GPT-5.5 at 1/5 price, it belongs in the cheap-capable tier your model-routing skill selects from.",
+  "whyItMatters": "A near-GPT-5.5 model at ~10x lower cost-per-task is exactly the cheap-capable tier a model-routing skill should route non-orchestration work to.",
   "topics": [
-    "model-releases"
+    "model-releases",
+    "agentic-coding"
   ],
   "people": [
     "Theo Browne"
   ],
   "companies": [
-    "xAI"
+    "xAI",
+    "Cursor",
+    "SpaceX"
   ]
 }

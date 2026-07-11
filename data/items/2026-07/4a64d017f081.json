@@ -10,12 +10,13 @@
   "description": "The trigger is recognizing a job that is partly deterministic (defined steps, defined tools) and partly non-deterministic (the AI figures out root cause, writes the report)",
   "discoveredVia": "feed",
   "status": "summarized",
-  "summary": "38-second clip on when to build an agent harness: when the same workflow needs the same setup and the same outcomes every time. The stated trigger is recognizing a job that is partly deterministic (defined steps, defined tools) and partly non-deterministic (the AI figures out root cause, writes the report). Content is a single heuristic; no transcript available, summary based on title/description.",
+  "summary": "38-second clip arguing that for jobs you want to micromanage — where you want to be prescriptive about how the work gets done — building a harness beats prompting a general agent. The speaker contrasts using Claude Code directly, where each bug fix requires explaining intent (\"Dear agent, please fix this bug\" plus a link), with a harness where pasting just the link is enough because the agent already knows the job to be done. Claimed payoff: more efficiency, more consistency, better outcomes.",
   "keyPoints": [
-    "Build a harness when the same workflow needs the same setup and the same outcomes, every time",
-    "Trigger: a job that is partly deterministic (defined steps, defined tools) and partly non-deterministic (the AI figures out root cause, writes the report)"
+    "\"If you can identify the right workflows, you can actually be more efficient, more consistent, and have better outcomes if you build a harness\"",
+    "Harnesses encode intent up front: instead of explaining the task each time, you paste the input (e.g. a bug link) and the agent already knows the job to be done",
+    "Build a harness for jobs where you want to micromanage — where being prescriptive about how the job gets done is a feature"
   ],
-  "whyItMatters": "A crisp rule for when to formalize a Claude Code workflow into a skill/harness instead of re-prompting ad hoc.",
+  "whyItMatters": "A crisp rule for when to formalize a repeated Claude Code workflow into a harness/skill instead of re-explaining intent every prompt.",
   "topics": ["skills-and-harnesses"],
   "people": ["Claire Vo"],
   "companies": [],

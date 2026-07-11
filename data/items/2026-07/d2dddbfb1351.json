@@ -12,12 +12,13 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.113Z",
-  "summary": "One-minute short demystifying the term 'harness': it is simply code you write to make an AI agent more effective at a specific job. Cursor and Claude Code are complex harnesses, but a useful one can be as small as eight files and a terminal UI. Summary is based on the description; no transcript was available.",
+  "summary": "One-minute clip where Claire Vo defines a harness — 'just code around an AI agent that makes it more effective' — then shows her custom bug-triage harness in action. It produces an investigation brief for a dropped edit-operations Sentry warning: confirmed evidence (150 users impacted, still occurring hourly), ranked likely root causes plus a blind spot, verification steps, a recommendation to file a Linear issue, and a deliberate decision not to enable patch mode and auto-fix.",
   "keyPoints": [
-    "A harness is just code you write to make an AI agent more effective at a specific job — nothing mythical",
-    "Cursor and Claude Code are complex harnesses; a homegrown one can be eight files and a terminal UI"
+    "'A harness is just code around an AI agent that makes it more effective' — the whole mystery term in one line",
+    "Her harness's output is a structured investigation brief: confirmed evidence, likely root causes, exact product surface, and how to verify against a raw Sentry event",
+    "The agent decides follow-ups itself — file a Linear issue yes, auto-fix no — because those outcomes are encoded in the harness"
   ],
-  "whyItMatters": "A clean one-line definition of 'harness' to reuse when explaining your own agent tooling and skills work.",
+  "whyItMatters": "A clean one-line definition of 'harness' plus a concrete example of encoding investigation-only outcomes, reusable for your own agent tooling.",
   "topics": ["skills-and-harnesses", "agents"],
   "people": ["Claire Vo"],
   "companies": []

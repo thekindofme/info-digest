@@ -12,13 +12,15 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.848Z",
-  "summary": "A ~9-minute AI Engineer talk by Kyle Jaejun Lee, an AI Platform Engineer at KRAFTON, reporting on running a personal fleet of AI agents across three machines as a daily driver. The framing: setups that work on one machine break at multi-machine scale, keeping such a fleet running takes real operational work, and he covers where personal agent infrastructure is converging. Explicitly a personal field report, not a company platform pitch. Based on the description; no transcript available.",
+  "summary": "Kyle Lee runs a daily fleet of Claude Code agents across a MacBook and two headless Linux boxes, organized as a CEO/VP/manager/worker hierarchy where each agent has scoped context and an approval boundary, so he reviews exactly one context. All state lives in files (mission, status, handoff folders), and he never compacts — he clears context entirely and lets the agent re-read its own handoff files. Multi-machine scale broke five things: orchestrators doing work instead of delegating, unreadable tmux pane sprawl, OOM from stacked Claude/MCP processes, git credential collisions, and the sleeping laptop killing in-flight jobs. His conclusion: put Kubernetes underneath and build only orchestration on top.",
   "keyPoints": [
-    "Field report on running a personal multi-machine AI agent fleet as a daily driver, focused on what broke",
-    "Core lesson: things that work on one machine break once you scale to several — fleet operations is its own problem",
-    "Positioned as personal, evolving lessons rather than a company platform"
+    "\"I don't compact, I reset\": clear context completely and have the agent read back its own handoff/history files — state in files survives crashes, compaction loses data silently",
+    "The hierarchy (CEO/VP/manager/worker) is real entity types with scoped context and approval boundaries, not a metaphor — context flows down, results flow up, human reviews one thing",
+    "A review gateway blocks any layer from acting until approved via one web inbox; the gateway itself was built by an infra team of agents",
+    "Cross-machine context moves via git commits plus tmux send-keys over SSH; shared state only changes through PRs to stop silent divergence; Discord bots make his phone the fleet remote",
+    "Unsolved problems (consistency, local-only tools, credential handoff, placement) map exactly onto Kubernetes — so he's stacking k8s under a custom orchestration layer"
   ],
-  "whyItMatters": "Directly relevant to your cmux task-board work — first-hand failure modes of orchestrating agent fleets across machines.",
+  "whyItMatters": "First-hand failure catalog for multi-machine agent orchestration — the exact problem space of the cmux task board, with concrete fixes.",
   "topics": ["agents", "engineering-practice"],
   "people": ["Kyle Jaejun Lee"],
   "companies": ["KRAFTON"]

@@ -12,12 +12,13 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.338Z",
-  "summary": "Jones argues the AI scoreboard has shifted from best-model to compute, distribution, and political permission. This week's evidence: Meta's quiet consumer gaming app launch plus a Bloomberg-reported business selling access to its AI compute; OpenAI's proposed ~$42B, 5% government stake; an AI-heavy Jersey Mike's IPO filing as a marker of hype-driven cheap capital; and Anthropic's enterprise bet. The risk he flags: building strategy on a scoreboard that no longer decides who captures value. (No transcript; description-based.)",
+  "summary": "Jones connects five stories: Meta's quietly launched Gizmos game-generation app, its Meta Compute plan to sell spare AI compute, Zuck's town-hall admission that agent development 'hasn't accelerated in the way we expected,' OpenAI's floated donation of a 5% stake (~$42.5B at its $852B valuation) to a US public wealth fund, and Jersey Mike's IPO filing that mentions AI 22 times. His read: the binding constraint on frontier labs is now permission, distribution, and infra margins — not model rank.",
   "keyPoints": [
-    "Claim: model-quality leaderboards no longer decide who captures value — compute, distribution, and government permission do",
-    "OpenAI's reported offer of a ~5% (~$42B) stake to the US government reframes political permission as a strategic asset",
-    "Meta's gaming app and reported compute-rental business are the same strategy: monetize distribution and compute",
-    "Jersey Mike's AI-heavy IPO filing cited as a marker of hype-driven cheap capital"
+    "Under the June executive order the government gets up to 30 days of pre-release access; the commerce secretary reportedly called Altman personally to warn against shipping GPT-5.6 without approval",
+    "OpenAI's 5% offer — an Alaska Permanent Fund-style share donation Altman wants every leading lab to make — is a bid to set the terms before Congress does; Sanders' bill proposes 50%",
+    "Meta's moves only cohere if the model is one layer, not the moat: compute as an asset class, consumer surfaces as distribution, honest internal slippage on agents",
+    "'The model is the moat' skepticism has gone from contrarian take to CNBC chyron, while Jersey Mike's 22 AI mentions show froth migrating to the edges",
+    "Anthropic's version of the new game is enterprise distribution: forward-deployed engineers and sticky harnesses like Claude Tag"
   ],
   "whyItMatters": "Macro context for vendor bets: distribution, compute, and permission increasingly matter more than model rank.",
   "topics": [

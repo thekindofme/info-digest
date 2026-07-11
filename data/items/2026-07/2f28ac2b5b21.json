@@ -12,14 +12,16 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.112Z",
-  "summary": "Claire Vo scores GPT-5.6 Sol against Terra, Luna, Claude Fable 5, and Sonnet 5 on her 'Claire Weighted Index' (70% her taste, 30% Terminal Bench 2.1) across PRDs, prototypes, wireframes, debugging, and agentic voice. Sol wins by a meaningful margin and undercuts Fable on API price; she found Fable's precision and pedantry harder to collaborate with, with Sol breaking through where Fable got stuck, though Sonnet 5 stays her agentic-voice pick. Transcript unavailable; based on the episode description.",
+  "summary": "Claire Vo runs GPT-5.6 Sol, Terra, and Luna against Fable 5 and Sonnet 5 on her How I AI benchmark (PRDs, wireframes, prototypes, debugging, agentic voice), blind-scored 70% her own taste / 30% a GPT-5.5 judge. Sol wins on taste by a significant margin and is half Fable's API price ($5/$30 vs $10/$50 per M tokens). Her thesis: Fable is 'theoretically hyper-intelligent', Sol 'practically effective' — Fable hardened her prototyping tool's tool-calling loop until only GPT-5.5 could run it and blamed the models; Sol fixed it in one shot.",
   "keyPoints": [
-    "Sol won Claire's five-category vibe benchmark by a meaningful margin over Terra, Luna, Fable 5, and Sonnet 5",
-    "Fable 5's 'precision and pedantry' made it harder to collaborate with; Sol broke through where Fable got stuck",
-    "Sonnet 5 is still her go-to for agentic voice in OpenClaw despite the benchmark result",
-    "Bonus use cases: a one-shot gamified kids' homework app in Codex, and Codex+Chrome browser automation handling 500 LinkedIn replies unattended"
+    "Claire Weighted Index = 70% her blind taste scores, 30% a GPT-5.5 LLM judge; Sol had the highest taste score by a significant amount, Sonnet 5 came in last overall",
+    "Per-task winners: Sol for full-fidelity prototypes (most functional, most opinionated design), Terra for crisp PRDs, Sonnet 5 for debugging (per the judge) and agentic voice in OpenClaw",
+    "Pricing: Sol at $5 input / $30 output per M tokens vs Fable at $10/$50 — she expects this to pressure Anthropic on subscription access to Fable",
+    "Fable anecdote: it insisted the models were at fault when only GPT-5.5 would run her hardened tool-calling loop; Codex+Sol 'got out of its own mind' and fixed it one-shot",
+    "Favorite non-benchmark uses: Codex video clipping (cut a Cursor talk into social hype clips), a one-shot gamified kids' homework app from an OpenClaw PRD, and @Chrome browser use burning through ~500 LinkedIn messages",
+    "Sol's tell: it loves forest green; and no model has yet killed the em-dash slop"
   ],
-  "whyItMatters": "A practitioner scoring Sol above Fable on taste-weighted product work — worth folding into your routing skill's model-choice heuristics.",
+  "whyItMatters": "A practitioner scoring Sol above Fable on taste-weighted product work at half the price — direct input for your routing skill's model-choice heuristics.",
   "topics": [
     "model-releases",
     "evals",

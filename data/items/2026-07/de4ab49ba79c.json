@@ -12,13 +12,15 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.766Z",
-  "summary": "Fifteen-minute reaction video to a four-word post by Mitchell Hashimoto that set off a dev-community argument. Per the description, topics are agentic engineering, reading code in 2026, 'loop talk', and whether developers are doomed. Transcript unavailable, so this is title/description-based — the actual four words and Prime's specific arguments couldn't be extracted.",
+  "summary": "The four words are Mitchell Hashimoto's 'I read the code' — a reply about his Fable workflow that drew 800K views and a war over whether reviewing agent output is obsolete. Prime rejects both absolutes and lays out a three-mode framework: don't read for throwaway MVPs and internal tools (spec Linear tickets, loop an agent overnight, rm -rf the code after); read every line for work you deeply care about (his hand-built game); and the middle mode he predicts dominates next year — design the interfaces and types yourself, hand-write the 50–100 lines of integration logic, and let agents produce the thousands of lines of setup.",
   "keyPoints": [
-    "Sparked by a Mitchell Hashimoto post on X; the four-word statement triggered a debate about agentic engineering",
-    "Covers 'reading code in 2026' and 'are we doomed', per the description",
-    "Transcript unavailable; Prime's actual arguments not extractable"
+    "Mitchell Hashimoto's 'I read the code' got 800K views and split the timeline; Prime says both absolutist camps are wrong",
+    "Mode 1 — never read: prototypes and internal tools judged on feel and perceived value; the code gets thrown away",
+    "Mode 2 — read every line: projects where craft and feel matter; vibe coding surrenders control you actually want",
+    "Mode 3 (his bet for next year): own the interface/type design and the ~50–100 lines of integration code, delegate the 1,000–2,000 lines of scaffolding",
+    "'Stop comparing an AI to a compiler' — and stop prescribing one workflow for all software; NASA code and a CRUD app deserve different rigor"
   ],
-  "whyItMatters": "Tracks the live debate over whether engineers still read code in agentic workflows — adjacent to your review and routing practices.",
+  "whyItMatters": "A concrete rubric for when agent output needs line-level review versus interface-level review — directly applicable to routing and review policy.",
   "topics": [
     "agentic-coding",
     "engineering-practice"

@@ -12,14 +12,15 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.847Z",
-  "summary": "AIEWF 2026 closing keynote. Theo argues model evolution — tool-calling (Sonnet 3.5) to long-running tasks (Opus 4.5) to orchestration (Mythos) — demands dropping 'skeuomorphic' habits like Git- and terminal-centric workflows, comparing the moment to iOS 7's design reset. The side-project/startup/too-big tiering has collapsed: tasks that once needed a startup now run as 'a Markdown file on a cron job', and small teams can build wide, extensible products competing with AWS or Salesforce. Summarized from the detailed video description; transcript unavailable.",
+  "summary": "AIEWF 2026 closing keynote. Theo's model eras — Sonnet 3.5 (reliable tool calls), Opus 4.5 (hours-long tasks), Mythos (orchestration: a model that 'understands itself', spawns subagents, and verifies, with no custom tooling needed) — lead to one imperative: models improve faster than we do, so go bigger. He calls current dev culture software's 'skeuomorphic phase' (iOS 7 analogy): terminal worship, Git habits like uncommittable env files, language identity, guilt-merged PRs. The tiers have shifted down — his PR-triage startup-grade service is now a Markdown file on a 9am cron — and the play is going wider: agents make AWS/Salesforce-breadth viable for small teams if products are architected so users build missing features themselves.",
   "keyPoints": [
-    "Model eras: Sonnet 3.5 (tool-calling) → Opus 4.5 (long-running tasks) → Mythos (orchestration)",
-    "Software is in its 'skeuomorphic phase' — clinging to Git/terminal workflows for familiarity over utility",
-    "'Markdown tier': jobs that once required a dedicated startup now run as a Markdown file on a cron job",
-    "Go wider, not deeper: agents absorb implementation cost, so small teams can build AWS/Salesforce-scale surface area if architected for extensibility"
+    "Eras: Sonnet 3.5 = tool calls, Opus 4.5 = long-running tasks, Mythos = orchestration — 'you just need to prompt it to go a little further', no software factory required",
+    "'The models are getting better faster than we are. So we can't get better — we have to go bigger'",
+    "We're in software's skeuomorphic phase: terminals, Git dogma ('why can't we commit our environment files?'), language-based identity, sunk-cost guilt merges",
+    "The Markdown tier: his PR triage/review/prioritization service is now a Markdown file piped to Codex/Claude on a cron, publishing static HTML to S3 by 9:20am",
+    "Think wider, not deeper — breadth is now viable (a database platform in a day or two), and 'if your idea doesn't feel stupid, your idea's not big enough'"
   ],
-  "whyItMatters": "Endorses exactly your pattern — cron-driven Markdown/skill automations — and argues for widening product scope since agents absorb implementation.",
+  "whyItMatters": "Endorses exactly your pattern — cron-driven Markdown/skill automations — and argues subagent orchestration plus wider product scope is the current frontier.",
   "topics": [
     "agentic-coding",
     "agents",

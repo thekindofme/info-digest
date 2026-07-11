@@ -12,15 +12,15 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.846Z",
-  "summary": "(Title/description-based; no transcript available.) OpenAI's Embiricos and Huet contrast Dev Day 2024 — where an o1 preview demo could not run its own code — with today, when Codex model releases went from every ~15 months to every ~6 weeks and models test their own work. They pitch Codex as built on the same responses API, open-source harness, and AGENTS.md format shipped to all developers, citing frontier intelligence at $1/M input and $6/M output tokens and 750 tokens/sec — a real PR in ~10 seconds. Steinberger describes shifting from manually orchestrating agents to managing them, with human attention as the new bottleneck.",
+  "summary": "OpenAI's Embiricos and Huet argue Codex is deliberately not a closed product: at every layer — responses API, open-source harness, AGENTS.md, the app-server that powers their own VS Code extension and Codex app, plugins — OpenAI ships the same thing it uses internally. Model cadence went from ~15 months to ~6 weeks; the new GPT 5.6 family includes Terra (5.5-level at half cost), Luna ($1/M input, $6/M output), and Soul on Cerebras at 750 tokens/sec. Steinberger closes on moving from juggling 10 terminals to managing a long-running manager agent.",
   "keyPoints": [
-    "Codex model release cadence went from ~15 months to ~6 weeks",
-    "Claimed frontier-level intelligence at $1/M input, $6/M output tokens; 750 tokens/sec generates a PR in ~10s",
-    "Codex is built on the same public primitives it ships: responses API, open-source harness, AGENTS.md",
-    "Steinberger: the bottleneck moves from writing code to human attention across agent loops; three changes make loops scalable",
-    "Workflow example shown: automating open-source issue resolution end to end"
+    "\"We're not building one system for OpenAI and a second system that's simplified for developers\" — compaction, harness, app server all ship as public primitives",
+    "GPT 5.6 family: Terra gives 5.5-level intelligence at half cost, Luna at $1/M input / $6/M output, Soul on Cerebras hits 750 tokens/sec — a substantial PR in ~10 seconds",
+    "Steinberger: \"I thought I was orchestrating. Really, I was polling\" — three fixes (server-side compaction, coordination, triggers) turn 10 terminals into one manager agent",
+    "The bottleneck moved from tokens to compute to attention: \"the most important skill today is deciding where to spend it\"",
+    "His issue-to-PR loop: manager wakes on a GitHub issue, spawns a worker to implement and test, another agent reviews; he only reviews the final PR"
   ],
-  "whyItMatters": "OpenAI is framing cheap fast inference plus agent-managed loops as the platform play — the same attention-bottleneck problem your task board and model routing target.",
+  "whyItMatters": "OpenAI's open-harness platform play plus Steinberger's manager-agent loop is the exact attention-bottleneck architecture cmux and model routing target.",
   "topics": [
     "agentic-coding",
     "agents",

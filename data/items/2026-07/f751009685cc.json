@@ -12,11 +12,12 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.337Z",
-  "summary": "A 39-second short arguing the highest-leverage AI skill is specification writing, not prompting. Jones contrasts two users of the same chatbot: one fires off a quick request for a slide deck, gets ~80% quality, and spends the morning fixing it; the other spends 11 minutes writing a real spec, treats the model as an autonomous agent, and finishes that deck plus five more before lunch. (No transcript; summary based on title/description.)",
+  "summary": "A 39-second short arguing the highest-leverage AI skill is specification writing, not quick prompting. Jones contrasts a '2025 person' who types a request for a PowerPoint deck and gets something ~80% correct with a 'Person B' using 2026 skills: they spend 11 minutes writing a structured specification, hand it to the same chatbot treated as an autonomous agent, go make coffee, and return to a deck that hits every quality bar defined up front — then repeat for five more decks before lunch.",
   "keyPoints": [
-    "The gap was never the AI — it was the skill of how you hand work to it",
-    "11 minutes writing a spec up front beat a morning of fixing an 80%-right output",
-    "Treat the model like an autonomous agent you delegate to, not a chat window"
+    "\"Same model, same Tuesday, 10x scale\" — the gap is in how you hand off work, not the AI",
+    "11 minutes writing a structured spec beats a fast prompt that returns 80%-correct output",
+    "Treat the chatbot as an autonomous agent with quality bars defined up front, not a chat window",
+    "Spec-first users did a week's worth of deck work in a morning"
   ],
   "whyItMatters": "Validates the spec-first workflow you already use with Claude Code: invest in the handoff spec, not the chat loop.",
   "topics": [

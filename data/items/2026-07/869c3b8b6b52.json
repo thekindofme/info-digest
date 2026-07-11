@@ -12,10 +12,12 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.954Z",
-  "summary": "(Title/description-based; 51-second short with no transcript — content is thin.) A clip from The Pragmatic Engineer Podcast in which Kent Beck, creator of Extreme Programming and TDD and Agile Manifesto co-author, pushes back on Dario Amodei's claims about AI and software engineering. The specific argument is not recoverable from the clip metadata; the full episode carries the substance.",
+  "summary": "A 51-second clip in which Kent Beck responds to Dario Amodei's viral line that 'coding is going away first, and all of software engineering.' Beck calls it 'a statement by someone who doesn't understand software engineering': coding is only a small part of the job, and while you code you're building confidence, connections with other people, and your own understanding. Programming cements domain understanding — 'the more you program, the more you understand the domain' — so handing it all to a machine misses what the activity actually does.",
   "keyPoints": [
-    "Kent Beck disputes Dario Amodei's position on where AI takes software engineering",
-    "Clip from a full Pragmatic Engineer Podcast episode with Gergely Orosz"
+    "Beck on Amodei's claim: 'that's a statement by someone who doesn't understand software engineering'",
+    "Coding is a small part of engineering — confidence, human connections, and understanding are built while coding",
+    "'The more you program, the more you understand the domain that you're working in'",
+    "Passing coding off to a machine forfeits the learning the activity produces, not just keystrokes"
   ],
   "whyItMatters": "Beck is the most credible practitioner voice countering lab-CEO timelines on AI replacing engineers — the full episode may be worth queueing.",
   "topics": [

@@ -10,10 +10,10 @@
   "description": "This question sounds really stupid until you think about it. It's not that we shouldn't be careful with our .env files but rather why do we have to build an entire separate system to share them within a team?\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏\n\n#ai #coding #programming",
   "discoveredVia": "feed",
   "status": "summarized",
-  "summary": "22-second short posing one question: given how careful teams already are with .env files, why does sharing them within a team require building an entire separate system? Theo frames it as a tooling gap rather than advocacy for committing secrets. Content is a single provocation; no transcript available, summary based on the description.",
+  "summary": "22-second short posing one question: \"When I have a team of engineers working on a project, why do I have to build another system to share this specific file, but all the other files can go in Git just fine?\" Theo's point is not to commit secrets but to interrogate the convention: \"Is this how we do things because it's right, or is this how we do things because it's just how we've always done it?\" A single provocation about the secrets-distribution tooling gap.",
   "keyPoints": [
-    "The question isn't whether to be careful with .env files — it's why team-sharing them requires an entire separate system",
-    "Framed as a developer-tooling gap around secrets distribution, not a call to commit secrets to git"
+    "\"Why do I have to build another system to share this specific file, but all the other files can go in Git just fine?\"",
+    "\"Is this how we do things cuz it's right, or is this how we do things cuz it's just how we've always done it?\" — a challenge to convention, not a call to commit secrets"
   ],
   "whyItMatters": "Secrets distribution is a recurring friction point in team repos and agent environments; worth noting the gap Theo is pointing at.",
   "topics": ["engineering-practice"],

@@ -10,13 +10,14 @@
   "description": "I had both GPT-5.5 and Opus 4.8 judge the outputs, and neither was spiky enough. They missed things I flagged immediately on a visual pass, like broken prototypes and ignored wireframe constraints. Models can't yet see what a human eye catches in the first screenshot.",
   "discoveredVia": "feed",
   "status": "summarized",
-  "summary": "57-second clip: the speaker had both GPT-5.5 and Opus 4.8 act as judges over generated outputs, and the LLM judges' rankings disagreed almost completely with their own taste. The judges missed defects a human flagged instantly on a visual pass — broken prototypes and ignored wireframe constraints. Claim: models can't yet see what a human eye catches in the first screenshot. No transcript; based on the description.",
+  "summary": "57-second clip on a double-judge benchmark: the speaker had both Opus and GPT-5.5 judge model outputs, explicitly checking for self-preference bias — GPT-5.5 proved the toughest judge and actually scored itself lower than the other judge did. The judges broadly agreed but were 'overall generous,' and their metrics diverged hard from the speaker's own taste, so the plan is to encode more of that taste into the judging rubric and retire saturated tasks like agentic bug tracking that every model now aces.",
   "keyPoints": [
-    "GPT-5.5 and Opus 4.8 as LLM judges were \"not spiky enough\" — their scores diverged almost completely from human taste",
-    "Judges missed broken prototypes and ignored wireframe constraints that a human caught on the first screenshot",
-    "Visual QA remains a gap for LLM-as-judge evaluation of UI output"
+    "Run two LLM judges and check for self-preference bias — GPT-5.5 was the toughest judge and rated itself lower than the other judge did",
+    "Judges agreed with each other but were 'overall generous,' and diverged hard from human taste — 'maybe those vibe checks are not bad'",
+    "Fix: encode personal taste into the judgment rubric, and retire saturated benchmarks (agentic bug tracking) where all models score well",
+    "Which model wins 'depends on the job' — model fit is per-task, not global"
   ],
-  "whyItMatters": "Caution for LLM-as-judge evals on UI work — automated judges can miss exactly the visual defects your users see first.",
+  "whyItMatters": "Practical LLM-as-judge hygiene: pair judges, test for self-bias, retire saturated tasks, and don't let generous judges override human taste.",
   "topics": ["evals"],
   "people": ["Claire Vo"],
   "companies": [],

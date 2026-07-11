@@ -12,15 +12,16 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.306Z",
-  "summary": "Sequoia interview (63 min) with Kalshi CEO Tarek Mansour. After the CFTC pocket-vetoed Kalshi's election markets before the 2022 midterms — layoffs, audits, and enforcement followed — Kalshi sued its own regulator against the guidance of nearly all investors and won 3.5 weeks before the 2024 election; it now claims 95% US prediction-market share. Also: two co-founders running 150 people with nearly everyone reporting directly to them, deliberately chaotic and disagreeing by design. (No transcript; summary based on description.)",
+  "summary": "63-min Sequoia interview with Kalshi CEO Tarek Mansour. After the CFTC pocket-vetoed election markets before the 2022 midterms (layoffs, nine-month audits, enforcement actions followed), Kalshi bet the farm on suing its regulator — board member Alfred Lin warned \"even if you win, you'll probably lose\" — and won 3.5 weeks before the 2024 election; it now claims 95% US prediction-market share. He and co-founder Luana Lopes Lara run ~150 direct reports with near-zero hierarchy, disagree by design (he's the paranoid risk manager, she's irrationally optimistic), and readjust fundamentally \"every month or two.\"",
   "keyPoints": [
-    "Kalshi sued the CFTC against nearly all investor and advisor advice, and won 3.5 weeks before the 2024 election",
-    "Claims 95% US market share in prediction markets",
-    "150 people report almost directly to the two co-founders — intentionally chaotic, disagreement by design",
-    "'Hole in the ship' rule: a founder has to be the one staring at the leak",
-    "Poker-player framing: judge decisions by expected outcome, not outcome"
+    "\"The number one risk is giving up\" — but judge yourself on expected outcome, not outcome; the best poker players stick to their game through variance",
+    "\"Hole in the ship\" rule: there needs to be at least one founder staring at each big meaty problem, or someone puts a rug over the leak until it sinks the ship",
+    "Deliberate chaos as strategy: near-zero hierarchy so the company can reorient around the biggest challenge with no friction — the sequence went elections, sports, financials, brokers, back to direct, in ~8 months",
+    "Marketing is about resonant frequency and timing: 20 iterations on live API-piped billboards, the Timothee Chalamet ad 12 hours after the Knicks news, results live in the last 10% not the 80/20",
+    "Kalshi runs <10 support people for millions of customers by automating support with AI — \"if you train it right, it's amazing\"",
+    "Distinguishes exchange economics from gambling: Kalshi takes a ~1% fee either way, so it's incentivized to throttle excessive-loss behavior rather than cultivate it"
   ],
-  "whyItMatters": "Founder case study in betting the company on a regulatory fight and running a flat, deliberately chaotic org.",
+  "whyItMatters": "Case study in asymmetric bets, flat orgs, and AI-leveraged headcount (10 support staff for millions of users) from a founder scaling at OpenAI-like rates.",
   "topics": [
     "ai-business"
   ],

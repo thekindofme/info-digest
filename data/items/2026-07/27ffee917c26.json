@@ -12,13 +12,13 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.113Z",
-  "summary": "Claire Vo builds a custom AI harness live: a Sentry bug-debugging harness for her company ChatPRD, on the Claude Agent SDK with an Ink terminal UI and opinionated adapters for Sentry, Linear, GitHub, and Vercel. It handles evidence gathering, root-cause analysis, and follow-up artifacts without freeform prompting. Covers when to build a harness vs. use Claude Code/Codex, encoding permissions into the harness, and the three components every harness needs. (No transcript; summary based on description.)",
+  "summary": "Claire Vo demystifies 'harness' — just code around an AI agent that makes it more effective — by building a Sentry bug-triage harness for ChatPRD live. It runs on the Claude Agent SDK (Sonnet 4.6) behind an Ink terminal UI, with opinionated adapters for Sentry, Linear, GitHub, and Vercel instead of generic MCP access, custom prompts encoded as fixed workflow steps, tool policies (investigate-only, no file edits), and an artifact store that persists evidence, briefs, and HTML reports from every run.",
   "keyPoints": [
-    "Architecture: runs, tasks, tools, and artifacts — a structured wrapper so nobody types 'dear agent, please fix this bug'",
-    "Built on the Claude Agent SDK with an Ink terminal UI and adapters for Sentry, Linear, GitHub, and Vercel",
-    "Build a harness for repetitive structured workflows; stick with Claude Code or Codex for open-ended work",
-    "Permissions are encoded into the harness rather than trusted to the prompt",
-    "She used GPT-5.5 and Claude Opus to write the harness code, noting where both initially resisted"
+    "Build a harness when the same workflow needs the same setup and outcomes — bug triage, incident management, PR release prep — not for open-ended coding",
+    "Versus Claude Code alone: paste a Sentry link and intent is already encoded; skills can be skipped, but a harness step runs every time",
+    "Adapters beat MCPs here: she makes 'very opinionated calls' specifying exactly what to pull from Sentry rather than letting the agent wander traces",
+    "The whole thing is ~8 files plus a TUI; permissions like 'never write code' or 'message customers only with approval' are flags in the harness, not prompt requests",
+    "Building it wasn't a one-shot: GPT-5.5 and Opus both resisted putting AI in the harness and built deterministic pipelines; funnily, Codex did the best job — using the Claude Agent SDK"
   ],
   "whyItMatters": "A worked example of your exact stack — a Claude Agent SDK harness with tracker/repo adapters — a blueprint for Task Board agents.",
   "topics": [

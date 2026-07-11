@@ -10,16 +10,19 @@
   "description": "In this special “ask me anything” episode of Pragmatic Engineer podcast, I am in the hot seat facing questions sent in by subscribers that are read out by guest Volodymyr Giginiak, CTO and cofounder of Wordsmith AI, a legal tech startup (note: I’m an investor).\n\nI tackle your questions on the software industry, AI, hiring, engineering organizations, career growth, the business model of the Pragmatic Engineer, and more. We also discuss where software engineering is headed, and I offer advice on some specific situations. Thanks to everyone who sent questions!\n\n—\nBrought to you by:\n• Antithesis – verify your system’s correctness without human review or traditional integration tests – and avoid bugs or outages https://antithesis.com/pragmatic\n \n—\n*The Pragmatic Engineer deepdives relevant for this episode:*\n• State of the software engineering job market in 2026 https://newsletter.pragmaticengineer.com/p/state-of-the-job-market-2026 \n• The impact of AI on software engineers in 2026: key trends https://newsletter.pragmaticengineer.com/p/the-impact-of-ai-on-software-engineers-2026\n• How 10 tech companies choose the next generation of dev tools https://newsletter.pragmaticengineer.com/p/measuring-ai-dev-tools\n• The reality of tech interviews https://newsletter.pragmaticengineer.com/p/the-reality-of-tech-interviews\n\n—\n*Where to find Gergely Orosz:*\n• X: https://x.com/GergelyOrosz \n• LinkedIn: https://www.linkedin.com/in/gergelyorosz/ \n• Bluesky: https://bsky.app/profile/gergely.pragmaticengineer.com \n• Newsletter and blog: https://www.pragmaticengineer.com/  \n\n*Where to find Volodymyr Giginiak:*\n• LinkedIn: https://www.linkedin.com/in/giginiak \n• Newsletter: https://legalengineer.substack.com \n\n—\n*In this episode, we cover:*\n00:00 Intro\n01:56 From Uber to writing\n09:22 AI-native SDLC\n14:00 AI and hiring\n19:06 Engineers currently thriving\n22:18 Junior roles\n24:44 Meta’s war mode\n27:54 AI at Big Tech vs. startups\n36:46 Tech debt\n41:36 Types of engineering managers\n44:40 Measu…",
   "discoveredVia": "feed",
   "status": "summarized",
-  "summary": "79-minute AMA where Gergely Orosz answers subscriber questions read out by Volodymyr Giginiak (CTO, Wordsmith AI). Per the chapter list, it covers the AI-native SDLC, AI's effect on hiring and junior roles, which engineers are currently thriving, Meta's \"war mode\", AI at Big Tech vs. startups, tech debt, engineering manager archetypes, and the business model of The Pragmatic Engineer. No transcript available; summary based on the episode description and chapters.",
+  "summary": "79-min AMA where Gergely Orosz answers subscriber questions read by Volodymyr Giginiak (CTO, Wordsmith AI). He names Anthropic the closest thing to an AI-native SDLC — no design docs, just continuous prototypes — but doubts it's replicable because everything orbits the model. Big-tech AI adoption ranking: Google trying hardest, Meta bogged down in wartime mode with morale sinking, Microsoft \"more focused on politics than AI,\" Apple's engineering culture \"absolute trash.\" Smaller companies (Uber, Ramp, Intercom) are ahead because they skip the identity crisis and just integrate the best tools. Also: how AI broke both LeetCode and take-home interviews, and why AI productivity should be measured in incremental revenue or cost savings, not PRs.",
   "keyPoints": [
-    "Chapters on AI-native SDLC, AI and hiring, junior roles, and which engineers are currently thriving (09:22-24:44)",
-    "Discusses Meta's \"war mode\" and how AI adoption differs between Big Tech and startups",
-    "Also covers tech debt, types of engineering managers, and how the Pragmatic Engineer business runs"
+    "Anthropic is the closest example of AI-native development at scale: no design docs, continuous prototypes — but \"the only way you could copy it is you become an AI lab\"",
+    "In-demand engineers have a few years of hands-on AI-infra experience (RAG vs fine-tuning, inference costs); engineers with only tool-level AI usage and no pedigree are stuck",
+    "AI killed the signal in both remote LeetCode and take-homes; expect in-person finals, explain-your-AI-work discussions, and trial weeks — hiring gets messier and more subjective",
+    "Meta is in unannounced wartime mode: record revenue, but Zuckerberg treats AI as existential, and directors see the morale damage from forced reassignments",
+    "Uber, Ramp, Intercom beat big tech at AI adoption because they don't try to own the stack — they take Claude Code/Codex and optimize for their business",
+    "Tech-debt tolerance should track company stage (explore/expand/extract), and \"AI doesn't only let us build faster, it lets us refactor faster — no excuse not to\""
   ],
-  "whyItMatters": "A pulse-check on how AI is reshaping engineering orgs, hiring, and junior pipelines from a widely-read industry observer.",
-  "topics": ["engineering-practice"],
+  "whyItMatters": "Grounded read on which AI-era engineering skills and org patterns are actually being rewarded, from the industry's most-read observer.",
+  "topics": ["engineering-practice", "agentic-coding"],
   "people": ["Gergely Orosz", "Volodymyr Giginiak"],
-  "companies": [],
+  "companies": ["Wordsmith AI"],
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.954Z"
 }

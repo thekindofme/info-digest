@@ -12,13 +12,16 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.367Z",
-  "summary": "The creator (Ray Amjad — not Replit's Amjad Masad) recounts spending a day with Anthropic engineers and distills their claimed workflow. Chapters cover spec frameworks, 'map vs territory,' running raw Fable 5, building verification environments, a code-review loop, 'loopify everything,' junior-vs-senior differences, and 'seed thinking.' Transcript unavailable, so this is based on the description and chapter list, which are padded with heavy self-promotion for the creator's courses and apps.",
+  "summary": "Ray Amjad (not Replit's Amjad Masad) reports from a Code with Claude event in Tokyo with 20+ Anthropic staff, the day after Fable 5 shipped. Headline finding: there is no secret internal workflow — \"everyone at Anthropic is living in the future, but in four different futures,\" from multi-agent stacks to vanilla terminal use, with all sessions flowing into a central transcript vault for analysis. Nobody he met used spec frameworks (OpenSpec/SpecKit/BMAD); the common shape is describe → interview → plan mode → execute → end-to-end verification where the user actually meets the change → code review. He then shows his own always-on loops: auto-filed issues, 20-30 open PRs merged by blast radius, and multi-round /code-review. Contains heavy self-promotion for his classes.",
   "keyPoints": [
-    "Claimed Anthropic-engineer workflow themes: spec frameworks, verification environments, code-review loops, 'loopify everything'",
-    "Chapters contrast junior vs senior agent use and pitch 'seed thinking' for kicking off agent work",
-    "Description is dominated by promotion for the creator's paid course and apps; treat claims about Anthropic's internal workflow with caution"
+    "\"Everyone at Anthropic is living in the future, but in like 4 different futures\" — no one acts like they have the perfect workflow; sessions feed a central transcript vault for shared analysis",
+    "No Anthropic employee he spoke to used spec-driven frameworks; \"the map is not the territory\" — over-strict specs force the agent to follow a plan the codebase contradicts",
+    "With Fable 5 he deleted CLAUDE.md, memory files, and skills, described tasks plainly, and got ~95% correct implementations — old scaffolding may now be limiting the model",
+    "Anthropic auto-verifies desktop-app changes with computer use in cloud containers; invest in verification environments matched to where users meet the change (browser, API, terminal)",
+    "On junior vs senior: seniors aren't prompting differently, they have the lived experience to spot when the model's output is wrong; several engineers said their post-AGI plan is to retire",
+    "Tip: set cleanupPeriodDays high in Claude Code settings.json so session transcripts aren't deleted after the default 30 days"
   ],
-  "whyItMatters": "Verification environments and review loops echo your own workflow, but this is a creator video, not Anthropic — source claims carefully.",
+  "whyItMatters": "Firsthand (if promotional) signal on how Anthropic engineers actually use Claude Code: less scaffolding, more verification environments and review loops.",
   "topics": [
     "agentic-coding",
     "engineering-practice"

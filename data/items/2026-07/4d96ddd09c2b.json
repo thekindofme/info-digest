@@ -12,8 +12,9 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.338Z",
-  "summary": "18-second short whose description carries the argument: Jones says he normally tunes out release hype, but Claude Fable 5 clears the bar. The gain isn't a benchmark chart — Fable 5 is a much bigger pre-trained model, and the jump shows up in how much work you can hand it at once; daily use feels the same until you change the size of what you ask for. He notes general availability ends within days before it moves to paid credits. No transcript; description-based.",
+  "summary": "18-second short aimed at hype-fatigued viewers: \"I get tired of the insane adjectives too — it's terrifying, it's speechless, best model ever, we'll all lose our jobs... there is a real capability jump with this model.\" Per the accompanying description, the jump with Claude Fable 5 comes from a much bigger pre-trained model and shows up in how much work you can hand it at once, not in a benchmark chart — daily use feels the same until you change the size of what you ask for. GA ends within days before moving to paid credits.",
   "keyPoints": [
+    "\"There is a real capability jump with this model\" — stated by someone explicitly tired of release hype",
     "Fable 5's jump is in how much work you can hand it at once, not in a benchmark chart",
     "'Most of your day still feels the same until you change the size of what you ask for — and that part is on you'",
     "GA window closing: free general availability ends within days, then paid credits"

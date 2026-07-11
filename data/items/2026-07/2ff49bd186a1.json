@@ -12,10 +12,12 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.766Z",
-  "summary": "A 10-minute Primeagen video celebrating Fabrice Bellard, prompted by a John Carmack tweet. It walks his career: LZEXE, a record-setting pi computation, creating FFmpeg and QEMU, Obfuscated C Code Contest wins, running Windows 2000 in the browser, and co-founding Amarisoft as CTO — arguing modern software owes him a debt. Roughly the first 2.5 minutes are intro and a Tuple sponsor read. (No transcript; summary based on description.)",
+  "summary": "Primeagen's tongue-in-cheek 'programmer of the month' award for Fabrice Bellard, prompted by John Carmack tweeting 'he is almost certainly a better overall programmer than I.' The tour: LZEXE at 17 (first widespread MS-DOS executable compression), Bellard's formula (~43% faster nth-digit-of-pi), a 2009 pi record — 2.7 trillion digits in 90 days on a sub-$3,000 desktop versus prior supercomputer records — FFmpeg (started in 2000 under the pseudonym Gerard Lantau, likely for patent cover), QEMU, CTO of telecom vendor Amarisoft, Windows 2000 emulated in JavaScript, and QuickJS plus a variant running JS in 10 KB of RAM.",
   "keyPoints": [
-    "One programmer's output: LZEXE, FFmpeg, QEMU, a pi computation record, Windows 2000 in the browser, Amarisoft",
-    "Framing: much of the modern media and virtualization stack traces back to Bellard"
+    "Carmack: 'I admire Fabrice Bellard. He is almost certainly a better overall programmer than I'",
+    "FFmpeg began pseudonymously (Gerard Lantau) in 2000, probably to dodge codec patent holders — and now underpins video at every large tech company",
+    "The 2009 pi record's point wasn't digits but hardware: a consumer desktop under $3,000 beat supercomputer-scale prior records",
+    "Still shipping while CTO of Amarisoft: QuickJS got 42% faster in the last month, and microquickjs runs JavaScript in 10 KB of RAM"
   ],
   "whyItMatters": "Light watch, but a vivid reminder of the leverage one systems programmer can have.",
   "topics": [
