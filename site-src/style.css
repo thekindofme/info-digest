@@ -39,7 +39,7 @@
   --surface-raised: #FFFFFF;
   --text: #1F1D1A;
   --text-secondary: #57534C;
-  --text-muted: #807A70;
+  --text-muted: #6E6960; /* 4.9:1 on --bg — AA at 12px (spec's #807A70 measured 4.0:1) */
   --border: #E4E0D8;
   --border-strong: #C9C3B8;
   --accent: #B3541E;
@@ -62,7 +62,7 @@
   --surface-raised: #242327;
   --text: #EDEAE4;
   --text-secondary: #A8A49C;
-  --text-muted: #75716A;
+  --text-muted: #8A867E; /* 5.1:1 on dark --bg — AA at 12px (spec value measured 3.85:1) */
   --border: #2C2B30;
   --border-strong: #413F45;
   --accent: #E08A4E;
@@ -82,7 +82,7 @@
     --surface-raised: #242327;
     --text: #EDEAE4;
     --text-secondary: #A8A49C;
-    --text-muted: #75716A;
+    --text-muted: #8A867E; /* 5.1:1 on dark --bg — AA at 12px (spec value measured 3.85:1) */
     --border: #2C2B30;
     --border-strong: #413F45;
     --accent: #E08A4E;
@@ -191,7 +191,7 @@ html:not(.js) #search-btn, html:not(.js) #theme-btn { display: none; }
 .player-title { font-size: 0.8125rem; font-weight: 500; }
 .player-time { font-family: var(--mono); font-size: 0.75rem; color: var(--text-muted); font-variant-numeric: tabular-nums; }
 .player-track { height: 4px; background: var(--border-strong); border-radius: 2px; margin-top: 0.625rem; position: relative; cursor: pointer; }
-.player-track::before { content: ''; position: absolute; inset: -14px 0; }
+.player-track::before { content: ''; position: absolute; inset: -20px 0; } /* 44px hit area */
 .player-progress { height: 100%; width: 0; background: var(--accent); border-radius: 2px; }
 .rate-btn { font-family: var(--mono); font-size: 0.75rem; font-weight: 500; color: var(--text-muted); min-width: 44px; min-height: 44px; }
 html:not(.js) .player { display: none; }
@@ -203,6 +203,7 @@ html:not(.js) .player { display: none; }
   font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.04em; color: var(--text-muted);
   padding: 1.5rem 0 0.25rem;
 }
+.item-list > .date-sep:first-child { padding-top: 2.25rem; } /* breathing room below entity header */
 .item-head { display: block; width: 100%; text-align: left; padding: 1.25rem 0; }
 .meta {
   display: flex; align-items: center; gap: 0.5rem; font-family: var(--mono); font-size: 0.75rem;
@@ -231,13 +232,22 @@ html:not(.js) .player { display: none; }
 }
 html.js .item { content-visibility: auto; contain-intrinsic-size: auto 120px; }
 .item { scroll-margin-top: 4.5rem; }
+/* content-visibility paint containment clips outward outlines on collapsed items,
+   so item focus rings draw inward (DESIGN.md §7 deviation, noted there). */
+.item-head:focus-visible { outline-offset: -2px; }
 
 /* Expanded state */
 html.js .item-body-wrap {
-  display: grid; grid-template-rows: 0fr; transition: grid-template-rows 200ms cubic-bezier(0.2, 0, 0, 1);
+  display: grid; grid-template-rows: 0fr;
+  visibility: hidden; /* keeps 900+ collapsed controls out of tab order / AX tree */
+  transition: grid-template-rows 200ms cubic-bezier(0.2, 0, 0, 1), visibility 0s 200ms;
 }
 html.js .item-body { overflow: hidden; }
-html.js .item.open .item-body-wrap { grid-template-rows: 1fr; }
+html.js .item.open .item-body-wrap {
+  grid-template-rows: 1fr; visibility: visible;
+  transition: grid-template-rows 200ms cubic-bezier(0.2, 0, 0, 1), visibility 0s;
+}
+.item.open .item-preview { display: none; } /* full summary repeats the preview's first sentence */
 .item.open {
   background: var(--surface); border-radius: 12px; border-bottom-color: transparent;
   margin: 0 -1.25rem; padding: 0 1.25rem;
@@ -311,6 +321,7 @@ html:not(.js) .item-body-wrap { display: block; }
   font-family: var(--mono); font-size: 0.75rem; color: var(--text-muted);
   font-variant-numeric: tabular-nums; flex-shrink: 0;
 }
+.index-row.muted .index-name { color: var(--text-muted); font-weight: 400; }
 .sort-toggle { font-size: 0.8125rem; font-weight: 500; color: var(--text-muted); margin-top: 1rem; min-height: 44px; }
 .sort-toggle:hover { color: var(--text); }
 html:not(.js) .sort-toggle { display: none; }
@@ -329,11 +340,18 @@ html:not(.js) .sort-toggle { display: none; }
     margin: 10vh auto 0; border-radius: 16px; box-shadow: var(--shadow); overflow: hidden;
   }
 }
+.search-head { display: flex; align-items: center; border-bottom: 1px solid var(--border); }
 #search-input {
-  height: 52px; padding: 0 1.25rem; border: none; background: none; color: var(--text);
-  font-size: 1.0625rem; font-family: var(--sans); border-bottom: 1px solid var(--border);
+  flex: 1; height: 52px; padding: 0 1.25rem; border: none; background: none; color: var(--text);
+  font-size: 1.0625rem; font-family: var(--sans); min-width: 0;
 }
 #search-input:focus { outline: none; }
+#search-input::-webkit-search-cancel-button { display: none; }
+#search-close {
+  min-height: 44px; padding: 0 1.25rem 0 0.75rem; font-size: 0.9375rem; font-weight: 500;
+  color: var(--accent); flex-shrink: 0;
+}
+@media (min-width: 768px) { #search-close { display: none; } } /* Esc + scrim cover desktop */
 #search-results { overflow-y: auto; padding: 0.5rem 0.625rem 0.75rem; }
 .result-date {
   font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.04em; color: var(--text-muted);
@@ -354,11 +372,16 @@ html:not(.js) .sort-toggle { display: none; }
 /* ---------- Minimap rail (≥1100px) ---------- */
 .minimap { display: none; }
 @media (min-width: 1100px) {
+  /* True minimap: fixed 70vh rail, dots positioned proportionally by item index
+     (long days would otherwise overflow the viewport and hide most dots). */
   .minimap {
-    display: flex; flex-direction: column; gap: 10px; position: fixed;
-    left: calc(50% - 21rem - 4rem); top: 8rem; width: 3rem; align-items: center;
+    display: block; position: fixed;
+    left: calc(50% - 21rem - 4rem); top: 8rem; width: 3rem; height: 70vh;
   }
-  .minimap a { width: 8px; height: 8px; border-radius: 50%; opacity: 0.35; transition: opacity 150ms; }
+  .minimap a {
+    position: absolute; left: 50%; transform: translateX(-50%);
+    width: 7px; height: 7px; border-radius: 50%; opacity: 0.35; transition: opacity 150ms;
+  }
   .minimap a.current { opacity: 1; }
 }
 

@@ -3,7 +3,7 @@
   "sourceId": "yt-nate-b-jones",
   "sourceType": "youtube",
   "sourceName": "Nate B Jones",
-  "title": "When everyone can code, this is what's scarce #AI #careers #AIjobs #coding #tech",
+  "title": "When everyone can code, this is what's scarce",
   "url": "https://www.youtube.com/shorts/s1QIY2AhD5k",
   "published": "2026-07-09T03:00:25.000Z",
   "durationSec": 26,
@@ -17,8 +17,13 @@
     "Title doesn't matter; the vague-need-to-spec translation role does"
   ],
   "whyItMatters": "Names spec precision and output judgment as the durable skills as you delegate more build work to agents.",
-  "topics": ["engineering-practice", "agentic-coding"],
-  "people": ["Nate B Jones"],
+  "topics": [
+    "engineering-practice",
+    "agentic-coding"
+  ],
+  "people": [
+    "Nate B Jones"
+  ],
   "companies": [],
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.337Z"

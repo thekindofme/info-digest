@@ -3,6 +3,11 @@ import { slugify } from './slug.js';
 export const esc = (s) =>
   String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
+/** Topic display labels (id -> human label) from data/topics.json; set by build. */
+let TOPIC_LABELS = {};
+export function setTopicLabels(map) { TOPIC_LABELS = map; }
+export const topicLabel = (id) => TOPIC_LABELS[id] ?? String(id).replace(/-/g, ' ');
+
 export const TYPE_META = {
   youtube: { label: 'VIDEO', verb: 'Watch on YouTube' },
   podcast: { label: 'POD', verb: 'Listen' },
@@ -13,6 +18,7 @@ export const TYPE_META = {
 
 export function fmtDuration(sec) {
   if (!sec) return null;
+  if (sec < 60) return `${Math.round(sec)}s`;
   const h = Math.floor(sec / 3600), m = Math.round((sec % 3600) / 60);
   return h ? `${h}h ${String(m).padStart(2, '0')}m` : `${m}m`;
 }
@@ -75,9 +81,12 @@ ${body}
 <footer class="col site-footer">Rebuilt ${esc(buildInfo.timestamp)} · ${buildInfo.totalItems} items · <a href="/about/">About</a></footer>
 <div id="search-overlay" hidden>
   <div class="search-scrim"></div>
-  <div class="search-panel" role="dialog" aria-label="Search">
-    <input id="search-input" type="search" placeholder="Search titles, summaries, people, companies…" autocapitalize="off" autocomplete="off">
-    <div id="search-results" role="listbox"></div>
+  <div class="search-panel" role="dialog" aria-modal="true" aria-label="Search digest">
+    <div class="search-head">
+      <input id="search-input" type="search" placeholder="Search titles, summaries, people, companies…" autocapitalize="off" autocomplete="off" aria-label="Search query">
+      <button id="search-close" aria-label="Close search">Cancel</button>
+    </div>
+    <div id="search-results" role="listbox" aria-label="Search results"></div>
   </div>
 </div>
 <script src="/assets/app.js" defer></script>
@@ -98,7 +107,7 @@ export function renderItem(item, { showDate = false } = {}) {
 
   const preview = esc(firstSentences(item.summary ?? item.description ?? '', 160));
   const chips = [
-    ...(item.topics ?? []).map((x) => chip('topic', x, '#')),
+    ...(item.topics ?? []).map((x) => chip('topic', x, '#', topicLabel(x))),
     ...(item.people ?? []).map((x) => chip('person', x, '@')),
     ...(item.companies ?? []).map((x) => chip('company', x, '')),
   ].join('');
@@ -125,8 +134,8 @@ export function renderItem(item, { showDate = false } = {}) {
 </article>`;
 }
 
-function chip(kind, name, glyph) {
-  return `<a class="chip" href="/${kind}/${slugify(name)}/">${glyph ? `<span class="chip-glyph">${glyph}</span>` : ''}${esc(name)}</a>`;
+function chip(kind, name, glyph, label = name) {
+  return `<a class="chip" href="/${kind}/${slugify(name)}/">${glyph ? `<span class="chip-glyph">${glyph}</span>` : ''}${esc(label)}</a>`;
 }
 
 export function firstSentences(text, maxLen) {

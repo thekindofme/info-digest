@@ -15,7 +15,8 @@
     html.classList.toggle('dark-active', dark);
     html.classList.toggle('theme-system', st === 'system');
     const btn = $('#theme-btn');
-    if (btn) btn.setAttribute('aria-label', `Theme: ${st}. Tap to switch`);
+    const next = st === 'system' ? 'light' : st === 'light' ? 'dark' : 'system';
+    if (btn) btn.setAttribute('aria-label', `Theme: ${st}. Switch to ${next} theme`);
   }
   function cycleTheme() {
     const st = themeState();
@@ -28,21 +29,26 @@
   mql.addEventListener('change', applyTheme);
   $('#theme-btn')?.addEventListener('click', cycleTheme);
 
-  /* ---------- Relative day label ---------- */
+  /* ---------- Relative day label (viewer's LOCAL calendar date, not elapsed time) ---------- */
   const kicker = $('.day-kicker[data-date]');
   if (kicker) {
-    const date = kicker.dataset.date;
-    const days = Math.round((Date.now() - new Date(date + 'T12:00:00Z')) / 864e5);
+    const [y, m, d] = kicker.dataset.date.split('-').map(Number);
+    const digestMidnight = new Date(y, m - 1, d); // local midnight of digest date
+    const now = new Date();
+    const todayMidnight = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    const days = Math.round((todayMidnight - digestMidnight) / 864e5);
     const rel = days <= 0 ? 'TODAY' : days === 1 ? 'YESTERDAY' : `${days} DAYS AGO`;
-    kicker.textContent = kicker.textContent.replace(/^(TODAY|YESTERDAY|\d+ DAYS AGO)?\s*(· )?/, '');
-    kicker.textContent = `${rel} · ${kicker.textContent}`;
+    kicker.textContent = `${rel} · ${kicker.textContent.replace(/^(LATEST|TODAY|YESTERDAY|\d+ DAYS AGO)\s*·\s*/, '')}`;
   }
 
   /* ---------- Item expansion ---------- */
   function setOpen(item, open) {
     item.classList.toggle('open', open);
     $('.item-head', item)?.setAttribute('aria-expanded', String(open));
+    const wrap = $('.item-body-wrap', item);
+    if (wrap) wrap.inert = !open; // collapsed bodies leave tab order + AX tree
   }
+  $$('.item-body-wrap').forEach((w) => { w.inert = true; });
   document.addEventListener('click', (e) => {
     const head = e.target.closest('.item-head');
     if (head && !e.target.closest('a')) {
@@ -53,8 +59,11 @@
     const copy = e.target.closest('.btn-copy');
     if (copy) {
       const url = location.origin + location.pathname + '#' + copy.dataset.anchor;
-      navigator.clipboard?.writeText(url).then(() => {
+      (navigator.clipboard?.writeText(url) ?? Promise.reject()).then(() => {
         copy.textContent = 'Copied';
+        setTimeout(() => { copy.textContent = 'Copy link'; }, 1500);
+      }).catch(() => {
+        copy.textContent = 'Copy failed';
         setTimeout(() => { copy.textContent = 'Copy link'; }, 1500);
       });
     }
@@ -74,14 +83,21 @@
   const resultsEl = $('#search-results');
   let index = null, indexPromise = null, selected = 0, results = [];
 
+  const pageChrome = ['.site-header', 'main', '.site-footer'].map((s) => $(s)).filter(Boolean);
   function openSearch() {
     overlay.hidden = false;
     input.value = '';
     resultsEl.innerHTML = '';
     input.focus();
+    pageChrome.forEach((el) => { el.inert = true; }); // modal: page behind is inert
     loadIndex();
   }
-  function closeSearch() { overlay.hidden = true; }
+  function closeSearch() {
+    overlay.hidden = true;
+    pageChrome.forEach((el) => { el.inert = false; });
+    $('#search-btn')?.focus();
+  }
+  $('#search-close')?.addEventListener('click', closeSearch);
   function loadIndex() {
     if (index || indexPromise) return indexPromise;
     resultsEl.innerHTML = '<div class="result-loading">Loading index…</div>';
@@ -138,9 +154,11 @@
       results.push(`/${e.kind}/${slugify(e.name)}/`);
       html += `<a class="result-row result-entity" href="/${e.kind}/${slugify(e.name)}/"><div class="result-main"><div class="result-title">${glyph}${escHtml(e.name)}</div><div class="result-src">${e.kind} · ${e.n} items</div></div></a>`;
     }
+    const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    const fmtDate = (ymd) => { const [y, m, d] = ymd.split('-').map(Number); return `${MONTHS[m - 1]} ${d}, ${y}`; };
     let lastDate = null;
     for (const it of items) {
-      if (it.date !== lastDate) { html += `<div class="result-date">${escHtml(it.date)}</div>`; lastDate = it.date; }
+      if (it.date !== lastDate) { html += `<div class="result-date">${escHtml(fmtDate(it.date))}</div>`; lastDate = it.date; }
       const href = `/d/${it.date}/#i-${it.id}`;
       results.push(href);
       html += `<a class="result-row" href="${href}"><span class="badge badge-${escHtml(it.type)}"></span><div class="result-main"><div class="result-title">${escHtml(it.title)}</div><div class="result-src">${escHtml(it.source)}</div></div></a>`;
@@ -189,12 +207,16 @@
     playBtn.addEventListener('click', () => { audio.paused ? audio.play() : audio.pause(); });
     audio.addEventListener('play', () => {
       player.classList.add('playing');
+      playBtn.setAttribute('aria-label', 'Pause morning briefing');
       applyRate();
       if ('mediaSession' in navigator) {
         navigator.mediaSession.metadata = new MediaMetadata({ title: player.dataset.title, artist: 'Digest' });
       }
     });
-    audio.addEventListener('pause', () => player.classList.remove('playing'));
+    audio.addEventListener('pause', () => {
+      player.classList.remove('playing');
+      playBtn.setAttribute('aria-label', 'Play morning briefing');
+    });
     audio.addEventListener('timeupdate', () => {
       timeEl.textContent = `${fmt(audio.currentTime)} / ${fmt(audio.duration)}`;
       if (audio.duration) {
@@ -247,14 +269,18 @@
     if (items.length > 3) {
       const rail = document.createElement('nav');
       rail.className = 'minimap';
+      // Decorative scroll aid: hidden from AX tree, dots not tabbable (clicks still work).
       rail.setAttribute('aria-hidden', 'true');
-      for (const item of items) {
+      items.forEach((item, i) => {
         const a = document.createElement('a');
         a.href = '#' + item.id;
         a.className = 'type-dot';
         a.dataset.type = item.dataset.type;
+        a.tabIndex = -1;
+        // Proportional position: the rail is a true minimap of the whole list.
+        a.style.top = `${(items.length === 1 ? 0 : i / (items.length - 1)) * 100}%`;
         rail.appendChild(a);
-      }
+      });
       document.body.appendChild(rail);
       const io = new IntersectionObserver((entries) => {
         for (const en of entries) {

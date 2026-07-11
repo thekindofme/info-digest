@@ -3,9 +3,10 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { slugify } from './slug.js';
 import {
-  layout, renderItem, renderItemList, renderAudioPlayer,
+  layout, renderItem, renderItemList, renderAudioPlayer, setTopicLabels, topicLabel,
   esc, fmtDisplay, fmtDayRow, fmtMonth, fmtShort, TYPE_META,
 } from './render.js';
+import { readFileSync } from 'node:fs';
 
 const SITE_SRC = join(dirname(fileURLToPath(import.meta.url)), '..', 'site-src');
 
@@ -16,6 +17,11 @@ const SITE_SRC = join(dirname(fileURLToPath(import.meta.url)), '..', 'site-src')
 export function buildSite(registry, store, siteDir, {
   buildTimestamp = new Date().toISOString().slice(0, 16).replace('T', ' ') + ' UTC',
 } = {}) {
+  try {
+    const reg = JSON.parse(readFileSync(join(store.dataDir, 'topics.json'), 'utf8'));
+    setTopicLabels(Object.fromEntries((reg.topics ?? []).map((t) => [t.id, t.label])));
+  } catch { setTopicLabels({}); }
+
   const items = store.allItems().filter((i) => i.status === 'summarized');
   const briefs = Object.fromEntries(store.allBriefs().map((b) => [b.date, b]));
   const dates = [...new Set(items.map((i) => i.digestDate))].sort().reverse();
@@ -86,8 +92,12 @@ export function buildSite(registry, store, siteDir, {
     }));
   }
 
-  // --- About, search index, assets, redirects ---
+  // --- About, 404, search index, assets, redirects ---
   write('about', aboutPage(registry, ctx));
+  writeFileSync(join(siteDir, '404.html'), layout({
+    title: 'Not found — Digest', path: '/404', ...ctx,
+    body: '<div class="day-header"><h1 class="day-title">Nothing here</h1></div><p class="brief empty">This page doesn’t exist — it may have rotated out of the archive.</p><p class="empty-link"><a href="/">Back to today →</a></p>',
+  }));
   mkdirSync(join(siteDir, 'data'), { recursive: true });
   writeFileSync(join(siteDir, 'data', 'search.json'), JSON.stringify(searchIndex(items)));
   writeFileSync(join(siteDir, '_redirects'), '/d/latest/ / 302\n');
@@ -126,9 +136,10 @@ export function searchIndex(items) {
 }
 
 function dayPage({ date, items, brief, prev, next, isLatest, ctx }) {
-  const rel = isLatest ? 'TODAY' : null; // JS recomputes relative label from data-latest
+  // Kicker prefix is recomputed by JS from the viewer's local calendar date; the
+  // static build never claims TODAY (a page built at 23:59 UTC would lie by morning).
   const header = `<div class="day-header">
-  <div class="day-kicker" data-date="${esc(date)}">${rel ?? ''}${rel ? ' · ' : ''}${items.length} ITEM${items.length === 1 ? '' : 'S'}</div>
+  <div class="day-kicker" data-date="${esc(date)}">${items.length} ITEM${items.length === 1 ? '' : 'S'}</div>
   <h1 class="day-title">${esc(fmtDisplay(date, { withYear: !isLatest && !date.startsWith(String(new Date().getUTCFullYear())) }))}</h1>
   <div class="day-nav">
     ${prev ? `<a class="icon-btn" href="/d/${prev}/" aria-label="Previous day" title="Previous day ( [ )">←</a><span class="day-nav-date">${esc(fmtShort(prev))}</span>` : ''}
@@ -168,7 +179,7 @@ function archivePage(dates, byDate, ctx, { monthOnly = null } = {}) {
     body += `<div class="month-label">${esc(fmtMonth(month))}</div>`;
     for (const date of months[month]) {
       const dayItems = byDate[date];
-      const topTopics = topN(dayItems.flatMap((i) => i.topics ?? []), 3);
+      const topTopics = topN(dayItems.flatMap((i) => i.topics ?? []), 3).map(topicLabel);
       body += `<a class="day-row" href="/d/${date}/">
   <span class="day-row-main"><span class="day-row-date">${esc(fmtDayRow(date))}</span>${topTopics.length ? `<span class="day-row-topics">${esc(topTopics.join(' · '))}</span>` : ''}</span>
   <span class="day-row-count">${dayItems.length} items</span>
@@ -192,8 +203,9 @@ function indexPage({ title, kind, entries, ctx }) {
   let body = `<div class="day-header"><h1 class="day-title">${esc(title)} <span class="count">· ${entries.length}</span></h1></div>`;
   body += `<button class="sort-toggle" data-mode="count">Sort: by count</button><div class="index-list">`;
   for (const [name, items] of sorted) {
-    body += `<a class="index-row" href="/${kind}/${slugify(name)}/" data-name="${esc(name.toLowerCase())}" data-count="${items.length}">
-  <span class="index-name">${esc(name)}</span><span class="index-count">${items.length}</span>
+    const label = kind === 'topic' ? topicLabel(name) : name;
+    body += `<a class="index-row" href="/${kind}/${slugify(name)}/" data-name="${esc(label.toLowerCase())}" data-count="${items.length}">
+  <span class="index-name">${esc(label)}</span><span class="index-count">${items.length}</span>
 </a>`;
   }
   body += '</div>';
@@ -205,9 +217,10 @@ function entityPage({ kind, kindLabel, name, items, ctx }) {
   const sorted = [...items].sort((a, b) => b.digestDate.localeCompare(a.digestDate));
   const shown = sorted.slice(0, 100);
   const firstSeen = sorted.at(-1)?.digestDate;
+  const displayName = kind === 'topic' ? topicLabel(name) : name;
   let body = `<div class="day-header">
   <div class="day-kicker">${esc(kindLabel ?? kind.toUpperCase())}</div>
-  <h1 class="day-title">${esc(name)}</h1>
+  <h1 class="day-title">${esc(displayName)}</h1>
   <div class="entity-meta">${items.length} item${items.length === 1 ? '' : 's'}${firstSeen ? ` · first seen ${esc(fmtShort(firstSeen))} ${firstSeen.slice(0, 4)}` : ''}</div>
 </div>`;
   body += shown.length
@@ -228,7 +241,10 @@ function sourcesPage(registry, bySource, ctx) {
     body += `<div class="month-label"><span class="type-dot" data-type="${type}"></span>${type.toUpperCase()}</div>`;
     for (const s of sources.sort((a, b) => a.name.localeCompare(b.name))) {
       const count = bySource[s.id]?.length ?? 0;
-      body += `<a class="index-row" href="/source/${slugify(s.name)}/"><span class="index-name">${esc(s.name)}</span><span class="index-count">${count}</span></a>`;
+      // Zero-count sources render as unlinked muted rows — a link to an empty page has no scent.
+      body += count
+        ? `<a class="index-row" href="/source/${slugify(s.name)}/"><span class="index-name">${esc(s.name)}</span><span class="index-count">${count}</span></a>`
+        : `<div class="index-row muted"><span class="index-name">${esc(s.name)}</span><span class="index-count">quiet</span></div>`;
     }
   }
   return layout({ title: 'Sources — Digest', path: '/sources/', body, ...ctx });

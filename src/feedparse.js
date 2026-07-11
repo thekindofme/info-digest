@@ -55,7 +55,7 @@ function parseAtomEntry(e) {
     text(media?.['media:description']) ?? text(e.summary) ?? text(e.content) ?? '';
   return {
     guid: text(e['yt:videoId']) ?? text(e.id) ?? url,
-    title,
+    title: cleanTitle(title),
     url,
     published,
     durationSec,
@@ -73,7 +73,7 @@ function parseRssItem(i) {
   const description = text(i.description) ?? text(i['content:encoded']) ?? '';
   const guidRaw = i.guid;
   const guid = text(guidRaw) ?? url;
-  return { guid, title, url, published, durationSec, description: truncate(stripHtml(description), 2000) };
+  return { guid, title: cleanTitle(title), url, published, durationSec, description: truncate(stripHtml(description), 2000) };
 }
 
 /** "1:02:33" | "3723" | "62:33" -> seconds. Null-safe. */
@@ -91,6 +91,12 @@ function toIso(s) {
   if (!s) return null;
   const d = new Date(s);
   return Number.isNaN(d.getTime()) ? null : d.toISOString();
+}
+
+/** Strip trailing hashtag runs from titles ("Foo #AI #tech #shorts" -> "Foo"). */
+export function cleanTitle(s) {
+  const cleaned = String(s).replace(/(\s*#[^\s#]+)+\s*$/u, '').trim();
+  return cleaned || String(s).trim();
 }
 
 export function stripHtml(s) {

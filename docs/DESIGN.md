@@ -2,6 +2,16 @@
 
 *Authored by an independent UX design pass. Implementation must follow this spec; deviations require a note in this file.*
 
+## Implementation deviations (post-UX-review, 2026-07-12)
+
+- **§7 focus ring vs §7 perf:** `content-visibility: auto` paint containment clips a +4px-offset outline on collapsed items, making the j/k focus ring invisible. Resolution: item-head focus rings draw **inward** (`outline-offset: -2px`); the 4px offset stands everywhere else.
+- **§5 muted contrast:** spec values measured below AA at 12px (4.01:1 light, 3.85:1 dark). Now `#6E6960` light / `#8A867E` dark (≥4.9:1).
+- **§4.1 minimap:** dot-per-item stacking overflows the viewport on 100+-item days. Now a fixed 70vh rail with proportionally-positioned dots (a true minimap); `aria-hidden`, dots untabbable.
+- **§6.5 search on mobile:** full-screen panel made the scrim unreachable, so a visible Cancel button (<768px only) closes the overlay; dialog is `aria-modal` and the page behind goes `inert`.
+- **§6.1:** collapsed bodies are `visibility: hidden` + `inert` (they held ~900 invisible tab stops); the collapsed 2-line preview is hidden when expanded (it duplicated the summary's first sentence).
+- **Topic display:** topic slugs render via labels from `data/topics.json` (`skills-and-harnesses` → "Skills & harnesses").
+- **Durations under 60s** render as seconds ("20s"), never "0m".
+
 A single-user daily information digest. Static, fast, typography-first. The design goal is a page that reads like a well-set morning paper and scans like a checklist: **read summary → decide → open or skip → next.**
 
 ---

@@ -36,7 +36,9 @@ node evals/run.js         # grade skill eval outputs
 
 ## Daily run
 
-The `daily-digest` skill does the full loop: fetch → entity sweep → summarize → topic curation → brief + TTS → build → validate → commit → deploy. Trigger manually ("run the digest") or schedule it (cron/scheduled agent) once a day.
+The `daily-digest` skill does the full loop: fetch → entity sweep → summarize → topic curation → brief + TTS → build → validate → commit → deploy. Trigger manually ("run the digest") or let the installed schedule run it.
+
+**Installed schedule:** launchd job `com.yasith.daily-digest` runs `scripts/run-daily.sh` (headless `claude -p`) daily at 06:12 local; logs to `data/logs/`. Disable: `launchctl bootout gui/$UID ~/Library/LaunchAgents/com.yasith.daily-digest.plist`.
 
 ## Setup on a new machine
 
