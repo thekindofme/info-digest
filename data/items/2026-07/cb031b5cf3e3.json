@@ -1,0 +1,29 @@
+{
+  "id": "cb031b5cf3e3",
+  "sourceId": "blog-openai-news",
+  "sourceType": "blog",
+  "sourceName": "OpenAI News",
+  "title": "MUFG aims to become AI-native with OpenAI",
+  "url": "https://openai.com/index/mufg",
+  "published": "2026-07-07T00:00:00.000Z",
+  "durationSec": null,
+  "description": "MUFG uses ChatGPT Enterprise to build an AI-native organization, improve workflows, and deliver new AI-powered financial services at scale.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:54.187Z",
+  "summary": "OpenAI case-study post: Japanese bank MUFG is deploying ChatGPT Enterprise to become 'AI-native', improving internal workflows and building AI-powered financial services at scale. Page unreachable (HTTP 403), so this is description-based; seat counts, concrete use cases, and rollout details could not be extracted.",
+  "keyPoints": [
+    "MUFG is positioning ChatGPT Enterprise as the foundation for an 'AI-native' bank",
+    "Page unreachable; deployment scale and specific use cases not extracted"
+  ],
+  "whyItMatters": "A data point on regulated-industry enterprise AI adoption; low direct relevance to your work.",
+  "topics": [
+    "ai-business"
+  ],
+  "people": [],
+  "companies": [
+    "OpenAI",
+    "MUFG"
+  ]
+}

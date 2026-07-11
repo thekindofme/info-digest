@@ -1,0 +1,26 @@
+{
+  "id": "8b6729bcc274",
+  "sourceId": "blog-ai-hero",
+  "sourceType": "blog",
+  "sourceName": "AI Hero (Matt Pocock)",
+  "title": "The /to-spec Skill",
+  "url": "https://www.aihero.dev/skills-to-spec",
+  "published": "2026-07-06T15:19:01.000Z",
+  "durationSec": null,
+  "description": "A guide to the to-prd skill for creating a PRD from current conversation and codebase context.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "summary": "Pocock's /to-spec skill turns the current conversation plus codebase understanding into a spec/PRD and publishes it to your issue tracker — deliberately without re-interviewing you, since it assumes alignment happened in prior discussion. Generated specs include problem statement, solution overview, user stories, implementation decisions, testing approach, and scope boundaries; before drafting it examines testing seams and \"deep module\" opportunities and proposes as few seams as possible. It sits mid-pipeline: grill-with-docs, to-spec, to-tickets, implement, code-review.",
+  "keyPoints": [
+    "Turns conversation + codebase context into a PRD published to your issue tracker; user-invoked via /to-spec, never called by the agent itself",
+    "Working well looks like: \"it starts writing the spec instead of asking you a fresh round of questions\"",
+    "Examines testing seams and deep-module opportunities before drafting, proposing as few seams as possible",
+    "Middle of Pocock's workflow: grill-with-docs, to-spec, to-tickets, implement, code-review; requires issue-tracker setup first"
+  ],
+  "whyItMatters": "A concrete spec-first agent workflow — the conversation-to-tracker step maps onto your cmux Task Board and task-board flow.",
+  "topics": ["skills-and-harnesses", "agentic-coding"],
+  "people": ["Matt Pocock"],
+  "companies": [],
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.704Z"
+}

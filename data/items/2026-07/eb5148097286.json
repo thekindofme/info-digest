@@ -1,0 +1,32 @@
+{
+  "id": "eb5148097286",
+  "sourceId": "yt-ai-engineer",
+  "sourceType": "youtube",
+  "sourceName": "AI Engineer",
+  "title": "Teaching Coding Agents to do Spreadsheets - Nuno Campos, Witan Labs",
+  "url": "https://www.youtube.com/watch?v=HEFSExa0xl0",
+  "published": "2026-07-08T09:03:25.000Z",
+  "durationSec": 1148,
+  "description": "https://github.com/witanlabs/research-log",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.847Z",
+  "summary": "AI Engineer talk (19 min) on Witan Labs' four months building a spreadsheet agent; transcript unavailable, so this draws on the linked research log. They evolved from converting workbooks to SQLite (~50%, then 73% accuracy) through block discovery and a three-agent split, to the big win: a persistent JavaScript REPL with spreadsheet APIs replacing discrete tool calls. Explorations dropped from 10-15 tool calls to 2-3, and accuracy rose from 74% to 92% on 165 financial QnA tasks within two weeks.",
+  "keyPoints": [
+    "Persistent JS REPL with spreadsheet APIs beat discrete tool calls: explorations went from 10-15 calls to 2-3",
+    "Accuracy on 165 financial QnA tasks rose 74% → 92% in two weeks after the REPL switch",
+    "Domain knowledge (financial semantics and conventions) proved as valuable as tool access and transferred across backends"
+  ],
+  "whyItMatters": "Evidence that giving agents a REPL instead of many narrow tools is a step-change — applies to your harness designs.",
+  "topics": [
+    "agents",
+    "agentic-coding"
+  ],
+  "people": [
+    "Nuno Campos"
+  ],
+  "companies": [
+    "Witan Labs"
+  ]
+}

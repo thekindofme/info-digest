@@ -1,0 +1,24 @@
+{
+  "id": "8de9d8365c26",
+  "sourceId": "yt-primeagen",
+  "sourceType": "youtube",
+  "sourceName": "ThePrimeTimeagen",
+  "title": "Microsoft at it again",
+  "url": "https://www.youtube.com/watch?v=Obc3wnL06SQ",
+  "published": "2026-07-10T13:44:03.000Z",
+  "durationSec": 847,
+  "description": "KERNEL builds crazy fast, open source infra for AI agents to access the internet. Trusted by Framer, Cash App, and 3000+ teams\n\nhttps://trm.sh/kernel\n\nSources:\n\n- https://x.com/asha_shar/status/2074124008795369482\n\nTopics Covered:\n\n- Microsoft Layoffs\n- Xbox CEO Layoff email\n\nhttps://twitch.tv/ThePrimeagen - I Stream on Twitch\n\nhttps://twitter.com/terminaldotshop - Want to order coffee over SSH?\nssh terminal.shop\n\nBecome Backend Dev: https://boot.dev/prime\n(plus i make courses for them)\n\nThis is also the best way to support me is to support yourself becoming a better backend engineer.\n\nGreat News?  Want me to research and create video????: https://www.reddit.com/r/ThePrimeagen\n\n#theprimeagen #programming #computerscience #ai #chatgippty #terminaldotshop",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.766Z",
+  "summary": "Primeagen reacts to a new round of Microsoft layoffs, focusing on the Xbox CEO's layoff email to staff, in a ~14-minute reaction video sourced from an X post. Summary is based on the title and description; no transcript was available, so specific numbers and his commentary are not captured here.",
+  "keyPoints": [
+    "Covers a fresh round of Microsoft layoffs, including the Xbox CEO's layoff email to employees",
+    "Reaction/commentary format based on an X post (asha_shar) rather than original reporting"
+  ],
+  "whyItMatters": "Ongoing big-tech layoffs shape the engineering job market and the 'AI replacing devs' narrative around the tools you build.",
+  "topics": ["ai-business", "engineering-practice"],
+  "people": ["ThePrimeagen"],
+  "companies": ["Microsoft"]
+}

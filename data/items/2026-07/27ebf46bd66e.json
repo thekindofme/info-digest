@@ -1,0 +1,24 @@
+{
+  "id": "27ebf46bd66e",
+  "sourceId": "blog-simon-willison",
+  "sourceType": "blog",
+  "sourceName": "Simon Willison",
+  "title": "llm 0.31.1",
+  "url": "https://simonwillison.net/2026/Jul/9/llm",
+  "published": "2026-07-09T16:06:15.000Z",
+  "durationSec": null,
+  "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm/releases/tag/0.31.1\">llm 0.31.1</a></p>\n        <blockquote>\n<ul>\n<li>Fix for a bug with OpenAI Chat Completion endpoints where a tool call with empty arguments could result in a JSON error from some providers. <a href=\"https://github.com/simonw/llm/issues/1521\">#1521</a></li>\n</ul>\n</blockquote>\n<p>This bug came up when I was testing <a href=\"https://github.com/simonw/llm-meta-ai\">llm-meta-ai</a>.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/llm\">llm</a></p>",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.744Z",
+  "summary": "Patch release of Simon Willison's llm CLI. The single change fixes a bug in OpenAI Chat Completion endpoints where a tool call with empty arguments could trigger a JSON error from some providers (issue #1521). Willison hit the bug while testing his llm-meta-ai plugin. No new features or models — content is a one-item changelog.",
+  "keyPoints": [
+    "llm 0.31.1 fixes tool calls with empty arguments causing JSON errors on some OpenAI-compatible providers (#1521)",
+    "Bug surfaced while testing the llm-meta-ai plugin; this is a bug-fix-only release"
+  ],
+  "whyItMatters": "Empty-argument tool calls breaking OpenAI-compatible providers is a real edge case to watch for in your own agent tool-calling code.",
+  "topics": ["agentic-coding"],
+  "people": ["Simon Willison"],
+  "companies": []
+}

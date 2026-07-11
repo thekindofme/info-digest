@@ -1,0 +1,29 @@
+{
+  "id": "ee25180c70db",
+  "sourceId": "blog-ai-hero",
+  "sourceType": "blog",
+  "sourceName": "AI Hero (Matt Pocock)",
+  "title": "The /grill-with-docs Skill",
+  "url": "https://www.aihero.dev/skills-grill-with-docs",
+  "published": "2026-07-08T15:15:52.000Z",
+  "durationSec": null,
+  "description": "",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.701Z",
+  "summary": "Pocock's /grill-with-docs skill interviews you about a fuzzy plan one question at a time while producing documentation as a side effect: vocabulary is canonicalized into a CONTEXT.md glossary and major decisions become ADRs (deliberately rare). It answers its own questions from the codebase when it can and offers recommended answers. Positioned as the start of his chain: grill-with-docs → to-spec → to-tickets → implement → code-review; use /grilling for interview-only, /domain-modeling if the plan is solid.",
+  "keyPoints": [
+    "One-question-at-a-time interview that converts fuzzy language into canonical project terms immediately",
+    "Outputs a CONTEXT.md glossary and rare ADRs as lazy-loaded files at the repo root",
+    "Anchors the chain grill-with-docs → to-spec → to-tickets → implement → code-review"
+  ],
+  "whyItMatters": "A pattern for making planning conversations produce durable, agent-loadable context instead of evaporating.",
+  "topics": [
+    "skills-and-harnesses"
+  ],
+  "people": [
+    "Matt Pocock"
+  ],
+  "companies": []
+}

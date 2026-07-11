@@ -1,0 +1,32 @@
+{
+  "id": "5b6f55d6c51e",
+  "sourceId": "blog-ai-hero",
+  "sourceType": "blog",
+  "sourceName": "AI Hero (Matt Pocock)",
+  "title": "v1.1: /wayfinder, /to-spec, /to-tickets, /grilling improvements, and much more",
+  "url": "https://www.aihero.dev/skills/skills-changelog-v1-1-wayfinder-to-spec-to-tickets-grilling-improvements",
+  "published": "2026-07-08T14:13:51.000Z",
+  "durationSec": null,
+  "description": "Skills v1.1 released: Learn new agent skills for AI coding including Wayfinder for planning, spec improvements, and TDD refactoring.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.705Z",
+  "summary": "Skills repo v1.1: /to-prd becomes /to-spec; /to-plan and /to-issues merge into /to-tickets, which cuts specs into tracer-bullet tickets with blocking edges (local tickets.md or native tracker links so agents can work in parallel). Grilling gets a confirmation gate before implementation and a facts-vs-decisions distinction to stop self-grilling. Adds /wayfinder, /research, /prototype, a minimal /implement, code review using Fowler code smells, and a reference-only /tdd with refactoring moved to review.",
+  "keyPoints": [
+    "/to-spec and /to-tickets replace /to-prd, /to-plan, and /to-issues; 'spec' is now the through-line term",
+    "Grilling fixes: a confirmation gate before implementation, plus facts-vs-decisions framing that stops the model grilling itself (a failure seen especially with Fable)",
+    "Canonical flow: Grilling -> Spec -> Tickets -> Implement -> Code Review",
+    "Code review names Fowler refactoring smells (message chains, feature envy, etc.) — ~10 lines of guidance he calls 'outrageously useful'",
+    "/tdd is now reference-only: red, green, with refactoring moved out of the loop into code review"
+  ],
+  "whyItMatters": "The self-grilling fix was Fable-specific — worth mirroring these guardrails in your own skills before hitting the same failures.",
+  "topics": [
+    "skills-and-harnesses",
+    "agentic-coding"
+  ],
+  "people": [
+    "Matt Pocock"
+  ],
+  "companies": []
+}

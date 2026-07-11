@@ -1,0 +1,30 @@
+{
+  "id": "7dbff8a338bc",
+  "sourceId": "blog-ai-hero",
+  "sourceType": "blog",
+  "sourceName": "AI Hero (Matt Pocock)",
+  "title": "The /setup-matt-pocock-skills Skill",
+  "url": "https://www.aihero.dev/skills-setup-matt-pocock-skills",
+  "published": "2026-07-08T15:20:02.000Z",
+  "durationSec": null,
+  "description": "",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.701Z",
+  "summary": "Describes a one-time bootstrap skill that configures a repo for Pocock's skills toolkit. It explores the repo (git remote, existing labels, CONTEXT.md), proposes defaults, confirms with the user, and writes three markdown config files to docs/agents/ covering issue-tracker location, triage label names, and domain-doc scope. Downstream skills read this config instead of guessing; the stated principle is 'it writes config, it does not hard-code behaviour.'",
+  "keyPoints": [
+    "Bootstrap skill writes three config files to docs/agents/: issue tracking location, triage labels, domain docs scope",
+    "Prompt-driven discovery: infers what it can from the repo and asks only a couple of confirmations",
+    "'It writes config, it does not hard-code behaviour' — downstream skills read settings rather than guessing"
+  ],
+  "whyItMatters": "A pattern for making a skill suite portable across repos via a setup skill — useful if you distribute your routing or digest skills.",
+  "topics": [
+    "skills-and-harnesses",
+    "agentic-coding"
+  ],
+  "people": [
+    "Matt Pocock"
+  ],
+  "companies": []
+}

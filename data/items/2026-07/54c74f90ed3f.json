@@ -1,0 +1,29 @@
+{
+  "id": "54c74f90ed3f",
+  "sourceId": "blog-ai-hero",
+  "sourceType": "blog",
+  "sourceName": "AI Hero (Matt Pocock)",
+  "title": "The /ask-matt Skill",
+  "url": "https://www.aihero.dev/skills-ask-matt",
+  "published": "2026-07-08T15:07:13.000Z",
+  "durationSec": null,
+  "description": "",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.703Z",
+  "summary": "The /ask-matt skill is a router over Pocock's skill repo: you describe your situation and it recommends which skill or sequence of skills to use, without doing any work itself. It organizes skills into three flows — a main idea-to-shipping path, a triage lane for bugs/requests, and a codebase-health lane — and exists to offload the memory of which specialized skill applies where. It never initiates actions; you manually invoke the downstream skill it points to.",
+  "keyPoints": [
+    "A pure decision layer: orients and recommends, never executes",
+    "Three flows: idea-to-shipping, bug/request triage, codebase health",
+    "Solves skill discoverability — \"the memory you offload that to\" as a skill library grows"
+  ],
+  "whyItMatters": "Router-skill-over-skills is directly relevant to your model-routing skill — same pattern of a cheap orienting layer before dispatch.",
+  "topics": [
+    "skills-and-harnesses"
+  ],
+  "people": [
+    "Matt Pocock"
+  ],
+  "companies": []
+}

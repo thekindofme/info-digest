@@ -1,0 +1,25 @@
+{
+  "id": "89f18d1d1346",
+  "sourceId": "yt-theo",
+  "sourceType": "youtube",
+  "sourceName": "Theo (t3.gg)",
+  "title": "So I've been using gpt-5.6 for awhile...",
+  "url": "https://www.youtube.com/watch?v=mHG7K7QmQyU",
+  "published": "2026-07-10T04:11:17.000Z",
+  "durationSec": 1569,
+  "description": "I got early access to GPT 5.6 before Fable even dropped, then burned somewhere between $180K and $240K of inference in six weeks to see what it can actually build across 67 projects. From a full Rust rewrite of the TypeScript Go compiler to two native mobile rewrites of T3 Code in SwiftUI, and more, it's gonna be a wild ride cause this isn't even the review. \n\nThank you Browserbase for sponsoring! Check them out at: https://soydev.link/browserbase\n\nHere’s the KVM i show off btw https://amzn.to/3SGYQ0A\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏\n\n#ai #programming #coding",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.728Z",
+  "summary": "Theo reports on six weeks of early access to GPT-5.6 (received before Anthropic's Fable launch), during which he says he burned $180K-$240K of inference across 67 projects. Projects include a full Rust rewrite of the TypeScript Go compiler and two native SwiftUI rewrites of T3 Code; he frames this video as a preview of what the model built, not the full review. Summary is based on the title and description; no transcript was available.",
+  "keyPoints": [
+    "Theo had early GPT-5.6 access before Fable dropped and spent an estimated $180K-$240K on inference in six weeks",
+    "Tested across 67 projects, including a Rust rewrite of the TypeScript Go compiler and two native SwiftUI rewrites of T3 Code",
+    "Explicitly not the full review yet — this is a first look at what the model actually built"
+  ],
+  "whyItMatters": "A large-scale real-world stress test of GPT-5.6 on agentic coding — direct signal on how OpenAI's latest compares to the Claude models you build on.",
+  "topics": ["model-releases", "agentic-coding"],
+  "people": ["Theo Browne"],
+  "companies": ["OpenAI"]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "50ca3cf531e4",
+  "sourceId": "blog-simon-willison",
+  "sourceType": "blog",
+  "sourceName": "Simon Willison",
+  "title": "Rewriting Bun in Rust",
+  "url": "https://simonwillison.net/2026/Jul/8/rewriting-bun-in-rust",
+  "published": "2026-07-08T23:57:21.000Z",
+  "durationSec": null,
+  "description": "<p><strong><a href=\"https://bun.com/blog/bun-in-rust\">Rewriting Bun in Rust</a></strong></p>\nJarred Sumner has been promising this blog post (<a href=\"https://x.com/jarredsumner/status/2053063524826620129\">since May 9th</a>) about his Zig to Rust rewrite of Bun for significantly longer than it took him to finish the rewrite.</p>\n<p>Honestly, it was worth the wait. This is a detailed description of an extremely sophisticated piece of agentic engineering, featuring dynamic workflows, trial runs, adversarial review and all sorts of other interesting tricks.</p>\n<p>Jarred spends the first half of the post praising Zig for getting Bun this far. Then we get to a core idea in the piece, emphasis mine:</p>\n<blockquote>\n<p>Our bugfix list felt bad and I was tired of going to sleep worrying about crashes in Bun. I don't blame Zig for that - other users of Zig don't have the bugs we had, and mixing GC with manually-managed memory is an uncommon enough thing for software to need that no language really designs for it. We wouldn't have gotten this far if not for Zig, and I'll always be grateful. <strong>Until very recently, programming language choice was a one-way decision for a project like Bun.</strong></p>\n</blockquote>\n<p>Everyone knows you should never stop the world and rewrite a large piece of software from the ground up. Joel Spolsky highlighted that in <a href=\"https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/\">Things You Should Never Do, Part I</a> back in April 2000!</p>\n<p>Coding agents powered by today's frontier models change that equation.</p>\n<p>Why pick Rust? It all came down to those challenges with memory management:</p>\n<blockquote>\n<p>A large percentage of bugs from that list are use-after-free, double-free, and \"forgot to free\" in an error path. In safe Rust, these are compiler errors and RAII-like automatic cleanup with <code>Drop</code>.</p>\n</blockquote>\n<p>A crucial enabling factor for the rewrite was that the Bun test suite…",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.744Z",
+  "summary": "Willison comments on Jarred Sumner's post about rewriting Bun from Zig to Rust with coding agents: 1M+ lines, 5.9B input / 690M output tokens, roughly $165k in API cost, using dynamic workflows, trial runs, and adversarial review. Rust was chosen because most crash bugs were use-after-free/double-free that safe Rust turns into compile errors; the existing TypeScript test suite served as the conformance benchmark. Willison's take: coding agents overturn the old rule against ground-up rewrites.",
+  "keyPoints": [
+    "1M+ lines ported; 5.9B input / 690M output tokens; ~$165,000 estimated API cost",
+    "The existing TypeScript test suite acted as a conformance benchmark agents verified against",
+    "Rust chosen because Zig-era use-after-free/double-free/forgot-to-free bugs become compiler errors in safe Rust",
+    "'Until very recently, programming language choice was a one-way decision for a project like Bun'",
+    "Techniques: dynamic agent workflows, trial runs, adversarial review, process-level fixes over manual patches"
+  ],
+  "whyItMatters": "Concrete evidence agent-driven mega-refactors work when a strong test suite exists — a pattern to steal for the cmux fork.",
+  "topics": [
+    "agentic-coding",
+    "engineering-practice"
+  ],
+  "people": [
+    "Simon Willison",
+    "Jarred Sumner"
+  ],
+  "companies": [
+    "Bun"
+  ]
+}

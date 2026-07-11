@@ -1,0 +1,26 @@
+{
+  "id": "33263d765fbf",
+  "sourceId": "blog-langchain",
+  "sourceType": "blog",
+  "sourceName": "LangChain Blog",
+  "title": "How Schneider Electric Built Their LLMOps Foundations With LangSmith",
+  "url": "https://www.langchain.com/blog/how-schneider-electric-built-their-llmops-foundations-at-enterprise-scale-with-langsmith",
+  "published": "2026-07-08T22:35:23.000Z",
+  "durationSec": null,
+  "description": "Learn how Schneider Electric built enterprise LLMOps foundations with LangSmith to improve observability, evaluation, and deployment for AI products at scale.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "summary": "Case study of Schneider Electric's LLMOps platform: self-hosted LangSmith on AWS EKS (one workspace per product), LangGraph agents, and per-product Agent Server runtimes supporting 60+ AI agents across product intelligence, demand forecasting, and copilots. Their \"One Jo\" assistant serves 160,000 employees in 107 countries; a document agent cut quotation workflows from hours or days to ~15 minutes. Production traces are systematically reused as regression eval datasets, with SME annotation queues on 20% of products and ~200 active LangSmith users.",
+  "keyPoints": [
+    "60+ agents run on self-hosted LangSmith (AWS EKS) with LangGraph and decentralized per-product Agent Server runtimes",
+    "\"One Jo\" AI assistant serves 160,000 employees across 107 countries; a CSM Copilot is used by 250+ customer success managers",
+    "Document-processing agent reduced quotation workflows from hours/days to a 15-minute average",
+    "Production traces are reused as regression datasets; a custom SME role lets domain experts annotate without developer tooling"
+  ],
+  "whyItMatters": "A worked pattern for enterprise agent observability — turning production traces into regression eval datasets applies to your agent stacks too.",
+  "topics": ["agents", "evals"],
+  "people": [],
+  "companies": ["Schneider Electric", "LangChain"],
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:54.486Z"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "438d42de4ccd",
+  "sourceId": "yt-nate-b-jones",
+  "sourceType": "youtube",
+  "sourceName": "Nate B Jones",
+  "title": "When everyone can code, this is what's scarce #AI #careers #AIjobs #coding #tech",
+  "url": "https://www.youtube.com/shorts/s1QIY2AhD5k",
+  "published": "2026-07-09T03:00:25.000Z",
+  "durationSec": 26,
+  "description": "When code costs almost nothing to produce, writing it stops being the scarce skill. The person who writes it isn't the center of gravity anymore, and neither is the person reviewing the pull request, because an agent is about to do that too.The role that actually matters sits in the middle. \n\nSomeone has to take a vague business need and turn it into a spec precise enough to direct a machine, and then have the judgment to look at what comes back and know whether it actually solves the problem for a real customer. Precision on one side, judgment on the other. Title doesn't matter. \n\nI broke down the four skills that survive when agents can code for months at a time over on Substack. Read it here: https://natesnewsletter.substack.com/p/the-650-billion-infrastructure-bet?r=1z4sm5&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true\n\nMy Links 🔗 Newsletter: https://natesnewsletter.substack.com/\n👉🏻 X: https://x.com/natebjones\n👉🏻 TikTok: https://www.tiktok.com/@nate.b.jones\n👉🏻 Instagram: https://www.instagram.com/nate.b.jones",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "summary": "26-second short arguing that when code costs almost nothing to produce, writing it stops being the scarce skill — and PR review is next, since agents will do that too. The scarce role sits in the middle: turning a vague business need into a spec precise enough to direct a machine, then judging whether what comes back solves a real customer's problem. Links to a Substack post on four skills that survive long-running coding agents. No transcript; based on the description.",
+  "keyPoints": [
+    "Writing code stops being scarce when code is near-free; the PR reviewer loses center of gravity too because agents will review next",
+    "The scarce role: turn a vague business need into a machine-precise spec, then judge whether the output solves the problem for a real customer",
+    "Precision on one side, judgment on the other — title doesn't matter"
+  ],
+  "whyItMatters": "Names spec precision and output judgment as the durable skills as you delegate more build work to agents.",
+  "topics": ["engineering-practice", "agentic-coding"],
+  "people": ["Nate B Jones"],
+  "companies": [],
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.337Z"
+}

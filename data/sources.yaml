@@ -85,14 +85,17 @@ sources:
     type: blog
     name: Anthropic Engineering
     url: https://www.anthropic.com/engineering
-  - id: blog-openai-engineering
+    feedless: true   # no RSS — skill checks the index page directly
+  - id: blog-openai-news
     type: blog
-    name: OpenAI Engineering
-    url: https://openai.com/news/engineering/
+    name: OpenAI News
+    url: https://openai.com/news/
+    feed: https://openai.com/news/rss.xml
   - id: blog-manus
     type: blog
     name: Manus Blog
     url: https://manus.im/blog
+    feedless: true   # no RSS — skill checks the index page directly
   - id: blog-langchain
     type: blog
     name: LangChain Blog

@@ -1,0 +1,29 @@
+{
+  "id": "60d1b56766e3",
+  "sourceId": "blog-openai-news",
+  "sourceType": "blog",
+  "sourceName": "OpenAI News",
+  "title": "Australian Payments Plus moves faster with ChatGPT and Codex",
+  "url": "https://openai.com/index/australian-payments-plus",
+  "published": "2026-07-07T00:00:00.000Z",
+  "durationSec": null,
+  "description": "See how Australian Payments Plus uses ChatGPT Enterprise and Codex to move faster through payments complexity. AP+ saves time, improves quality, and keeps human judgment central.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:54.187Z",
+  "summary": "An OpenAI customer story: Australian Payments Plus (AP+) uses ChatGPT Enterprise and Codex to work through payments complexity faster, with claimed time savings and quality improvements while 'keeping human judgment central.' The page blocks automated fetching, so this is title/description-based; no concrete metrics were retrievable and the content is thin.",
+  "keyPoints": [
+    "AP+ deploys ChatGPT Enterprise and Codex across payments work, claiming time savings and quality gains",
+    "Positioning stresses human judgment staying central — the standard regulated-enterprise adoption framing"
+  ],
+  "whyItMatters": "A data point on Codex landing in regulated fintech enterprises — competitive context for where agentic tooling is selling.",
+  "topics": [
+    "ai-business"
+  ],
+  "people": [],
+  "companies": [
+    "OpenAI",
+    "Australian Payments Plus"
+  ]
+}

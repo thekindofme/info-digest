@@ -1,0 +1,36 @@
+{
+  "id": "f2aca3c59c5e",
+  "sourceId": "blog-simon-willison",
+  "sourceType": "blog",
+  "sourceName": "Simon Willison",
+  "title": "sqlite-utils 4.0rc2, mostly written by Claude Fable (for about $149.25)",
+  "url": "https://simonwillison.net/2026/Jul/5/sqlite-utils-fable",
+  "published": "2026-07-05T01:00:48.000Z",
+  "durationSec": null,
+  "description": "<p>I wrote about the <a href=\"https://simonwillison.net/2026/Jun/21/sqlite-utils-40rc1/\">sqlite-utils 4.0rc1</a> release a couple of weeks ago. Since we only have Claude Fable on our Max subscriptions for a few more days, I decided to see if it could help me get to a 4.0 stable release that I felt truly comfortable about, since I try to keep to <a href=\"https://semver.org\">SemVer</a> and like my incompatible major versions to be as rare as possible.</p>\n<p>I started with this prompt, in Claude Code for web on my iPhone:</p>\n<blockquote>\n<p><code>Final review before shipping a stable 4.0 release - very important to spot any last minute things that would be a breaking change if we fix them later</code></p>\n</blockquote>\n<p>Here's <a href=\"https://github.com/simonw/sqlite-utils/blob/0c369a447eeaf39084f0d14a45b3eeb7eacb631b/fable-review-4.0rc1.md\">that initial report</a> it created for me. There were some <em>significant</em> problems that I hadn't myself encountered yet - 5 that Fable categorized as \"release blockers\". Here's the worst of the bunch:</p>\n<blockquote>\n<p><strong>1. <code>delete_where()</code> never commits and poisons the connection (data loss)</strong></p>\n<p><code>Table.delete_where()</code> (<code>sqlite_utils/db.py:2948</code>) runs its DELETE via a bare <code>self.db.execute()</code> with no <code>atomic()</code> wrapper — compare <code>Table.delete()</code> at <code>db.py:2944</code>, which wraps correctly. The connection is left <code>in_transaction=True</code>, so every <em>subsequent</em> <code>atomic()</code> call takes the savepoint branch (<code>db.py:430-440</code>) and never commits either.</p>\n<p>Reproduced end-to-end:</p>\n<pre><span class=\"pl-s1\">db</span> <span class=\"pl-c1\">=</span> <span class=\"pl-s1\">sqlite_utils</span>.<span class=\"pl-c1\">Database</span>(<span class=\"pl-s\">\"dw.db\"</span>)\n<span class=\"pl-s1\">db</span>[<span class=\"pl-s\">\"t\"</span>].<span class=\"pl-c1\">insert_all</span>([{<span class=\"pl-s\">\"id\"</span>: <span class=\"…",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.745Z",
+  "summary": "Simon Willison had Claude Fable 5 review sqlite-utils before 4.0: the first-pass review found five release blockers he hadn't hit, worst being delete_where() never committing and poisoning the connection so later writes silently rolled back (data loss). The work spanned 37 prompts, 34 commits, +1,321/-190 lines, at a self-computed cost of $149.25. GPT-5.5 cross-reviewed Fable's changes and caught more edge cases; Simon called the transaction docs 'better than I would have created myself.'",
+  "keyPoints": [
+    "Fable's review found 5 release blockers, including a delete_where() bug that left connections in-transaction and silently lost subsequent writes",
+    "Total cost $149.25 ($141.02 main session + $7.51 subagents), computed by the agent itself via AgentsView",
+    "Cross-model review — GPT-5.5 auditing Fable's diffs — caught additional edge cases; 'somewhat absurd' but valuable",
+    "'Release notes are a great example of writing that I'm OK to outsource to agents because they need to be boring, predictable and accurate'",
+    "Simon: 'really should have followed my own advice and leaned more heavily into subagents with cheaper models'"
+  ],
+  "whyItMatters": "Concrete evidence for your routing thesis: reserve Fable for review and judgment, push mechanical work to cheaper models and subagents.",
+  "topics": [
+    "agentic-coding",
+    "evals",
+    "engineering-practice"
+  ],
+  "people": [
+    "Simon Willison"
+  ],
+  "companies": [
+    "Anthropic",
+    "OpenAI"
+  ]
+}

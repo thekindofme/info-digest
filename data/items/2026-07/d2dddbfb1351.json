@@ -1,0 +1,24 @@
+{
+  "id": "d2dddbfb1351",
+  "sourceId": "yt-how-i-ai",
+  "sourceType": "youtube",
+  "sourceName": "How I AI (Claire Vo)",
+  "title": "WTF is a harness?`",
+  "url": "https://www.youtube.com/shorts/28fgijupaDk",
+  "published": "2026-07-09T12:15:38.000Z",
+  "durationSec": 61,
+  "description": "The term has taken on an almost mythical quality in engineering circles, but I strip it down in this episode: a harness is code you write to make an AI agent more effective at a specific job. Cursor is a complex harness. Claude Code is a complex harness. Yours can be eight files and a terminal UI.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.113Z",
+  "summary": "One-minute short demystifying the term 'harness': it is simply code you write to make an AI agent more effective at a specific job. Cursor and Claude Code are complex harnesses, but a useful one can be as small as eight files and a terminal UI. Summary is based on the description; no transcript was available.",
+  "keyPoints": [
+    "A harness is just code you write to make an AI agent more effective at a specific job — nothing mythical",
+    "Cursor and Claude Code are complex harnesses; a homegrown one can be eight files and a terminal UI"
+  ],
+  "whyItMatters": "A clean one-line definition of 'harness' to reuse when explaining your own agent tooling and skills work.",
+  "topics": ["skills-and-harnesses", "agents"],
+  "people": ["Claire Vo"],
+  "companies": []
+}

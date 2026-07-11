@@ -1,0 +1,24 @@
+{
+  "id": "4a64d017f081",
+  "sourceId": "yt-how-i-ai",
+  "sourceType": "youtube",
+  "sourceName": "How I AI (Claire Vo)",
+  "title": "Build a harness when the same workflow needs the same setup and the same outcomes, every time",
+  "url": "https://www.youtube.com/shorts/otgyGIvXMBs",
+  "published": "2026-07-10T06:00:26.000Z",
+  "durationSec": 38,
+  "description": "The trigger is recognizing a job that is partly deterministic (defined steps, defined tools) and partly non-deterministic (the AI figures out root cause, writes the report)",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "summary": "38-second clip on when to build an agent harness: when the same workflow needs the same setup and the same outcomes every time. The stated trigger is recognizing a job that is partly deterministic (defined steps, defined tools) and partly non-deterministic (the AI figures out root cause, writes the report). Content is a single heuristic; no transcript available, summary based on title/description.",
+  "keyPoints": [
+    "Build a harness when the same workflow needs the same setup and the same outcomes, every time",
+    "Trigger: a job that is partly deterministic (defined steps, defined tools) and partly non-deterministic (the AI figures out root cause, writes the report)"
+  ],
+  "whyItMatters": "A crisp rule for when to formalize a Claude Code workflow into a skill/harness instead of re-prompting ad hoc.",
+  "topics": ["skills-and-harnesses"],
+  "people": ["Claire Vo"],
+  "companies": [],
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.112Z"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "d7499a6963c6",
+  "sourceId": "blog-openai-news",
+  "sourceType": "blog",
+  "sourceName": "OpenAI News",
+  "title": "Introducing GPT-Live",
+  "url": "https://openai.com/index/introducing-gpt-live",
+  "published": "2026-07-08T00:00:00.000Z",
+  "durationSec": null,
+  "description": "A new generation of voice models for natural human-AI interaction, now powering ChatGPT Voice.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:54.187Z",
+  "summary": "OpenAI announcement of GPT-Live, a new generation of voice models now powering ChatGPT Voice and aimed at natural human-AI interaction. The page is behind a bot wall; this summary is based on the one-line feed description, so no latency, pricing, or capability details are available.",
+  "keyPoints": [
+    "GPT-Live is a new voice model family that now powers ChatGPT Voice",
+    "Positioned around natural real-time conversation; no specs disclosed in the feed description"
+  ],
+  "whyItMatters": "Voice is consolidating as a default AI interface — relevant if your agent products grow voice surfaces.",
+  "topics": [
+    "model-releases",
+    "ai-products"
+  ],
+  "people": [],
+  "companies": [
+    "OpenAI"
+  ]
+}

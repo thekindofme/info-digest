@@ -1,0 +1,35 @@
+{
+  "id": "27ffee917c26",
+  "sourceId": "yt-how-i-ai",
+  "sourceType": "youtube",
+  "sourceName": "How I AI (Claire Vo)",
+  "title": "How to build a custom AI harness with Claude SDK",
+  "url": "https://www.youtube.com/watch?v=ofS-4RRw9zw",
+  "published": "2026-07-08T12:00:21.000Z",
+  "durationSec": 1476,
+  "description": "Everybody is saying, “It’s not the model, it’s the harness,” but almost nobody stops to explain what a harness actually is. So I did. I built one live on the show: a Sentry bug-debugging harness for my company ChatPRD, using the Claude Agent SDK, a custom terminal UI built with the Ink library, and opinionated adapters for Sentry, Linear, GitHub, and Vercel. The harness handles evidence gathering, root-cause analysis, and follow-up artifact creation, all without me needing to type “dear agent, please fix this bug” ever again. I also walk through the architecture, share the code structure, and give you the exact process I used so you can build your own harness for any repetitive, structured workflow in your business.\n\n*What you’ll learn:*\n1. What a harness actually is\n2. When to build a harness versus when to stick with a general-purpose tool like Claude Code or Codex\n3. How to encode specific permissions into a harness\n4. The three components every harness needs\n5. How I used GPT-5.5 and Claude Opus to build the harness code itself (and where they both initially resisted)\n6. How to structure the artifacts your harness produces so the whole team can use the output\n\n*Brought to you by:*\nBolt.new—Turn your idea into a real product: https://bolt.new/partner/howiai\nCustomer.io—Build customer engagement campaigns from a single prompt: https://www.customer.io/howiai\n\n*In this episode, we cover:*\n(00:00) What is an AI harness?\n(03:19) When to build a harness\n(04:33) Why Claire picked bug triage\n(06:00) Why not just use Claude Code?\n(07:48) Demo: The custom harness interface\n(11:04) Architecture: runs, tasks, tools, and artifacts\n(13:44) Building it with Codex and Claude\n(15:08) Code map and file layout\n(16:51) A look at the code\n(19:18) The live investigation result\n(21:01) How to build your own harness\n\n*Tools referenced:*\n• Claude Agent SDK (Anthropic): https://code.claude.com/docs/en/agent-sdk/overview\n• Claude Sonnet 4.6 (model used inside the harness): https://www.ant…",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.113Z",
+  "summary": "Claire Vo builds a custom AI harness live: a Sentry bug-debugging harness for her company ChatPRD, on the Claude Agent SDK with an Ink terminal UI and opinionated adapters for Sentry, Linear, GitHub, and Vercel. It handles evidence gathering, root-cause analysis, and follow-up artifacts without freeform prompting. Covers when to build a harness vs. use Claude Code/Codex, encoding permissions into the harness, and the three components every harness needs. (No transcript; summary based on description.)",
+  "keyPoints": [
+    "Architecture: runs, tasks, tools, and artifacts — a structured wrapper so nobody types 'dear agent, please fix this bug'",
+    "Built on the Claude Agent SDK with an Ink terminal UI and adapters for Sentry, Linear, GitHub, and Vercel",
+    "Build a harness for repetitive structured workflows; stick with Claude Code or Codex for open-ended work",
+    "Permissions are encoded into the harness rather than trusted to the prompt",
+    "She used GPT-5.5 and Claude Opus to write the harness code, noting where both initially resisted"
+  ],
+  "whyItMatters": "A worked example of your exact stack — a Claude Agent SDK harness with tracker/repo adapters — a blueprint for Task Board agents.",
+  "topics": [
+    "skills-and-harnesses",
+    "agentic-coding"
+  ],
+  "people": [
+    "Claire Vo"
+  ],
+  "companies": [
+    "ChatPRD",
+    "Anthropic"
+  ]
+}

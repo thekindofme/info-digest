@@ -1,0 +1,31 @@
+{
+  "id": "5941cef110c0",
+  "sourceId": "blog-openai-news",
+  "sourceType": "blog",
+  "sourceName": "OpenAI News",
+  "title": "ChatGPT is now a partner for your most ambitious work",
+  "url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work",
+  "published": "2026-07-09T10:00:00.000Z",
+  "durationSec": null,
+  "description": "ChatGPT Work is an agent that can take action across your apps and files, stay with a project for hours if needed, and turn a goal into finished work.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:54.186Z",
+  "summary": "OpenAI launched ChatGPT Work, a GPT-5.6/Codex-powered agent that runs long multi-step projects across docs, spreadsheets, slides, and connected apps (Slack, Salesforce, Drive, Outlook), plus a Sites beta for building dashboards and a desktop app with built-in browser and computer use. OpenAI claims 5M+ weekly Codex users, 1M+ using it outside software development, and near-100% team adoption internally. Web rollout starts with Pro/Enterprise/Edu; the desktop app is free on Mac and Windows.",
+  "keyPoints": [
+    "ChatGPT Work takes a goal and runs multi-step projects for hours across connected apps and local files, built on GPT-5.6 and Codex infrastructure",
+    "Claims: 5M+ people use Codex weekly, 1M+ for work outside software development, near-100% of teams inside OpenAI use ChatGPT Work",
+    "Sites (public beta) builds interactive dashboards and web apps; Scheduled Tasks run recurring work unattended",
+    "Desktop app with built-in browser and computer use ships globally on Mac/Windows on all plans including Free; usage draws on Codex quota"
+  ],
+  "whyItMatters": "OpenAI is productizing whole-job agents for office work — the same delegation pattern you build with Claude Code, now a mass-market rival.",
+  "topics": [
+    "agents",
+    "ai-products"
+  ],
+  "people": [],
+  "companies": [
+    "OpenAI"
+  ]
+}

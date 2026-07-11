@@ -1,0 +1,30 @@
+{
+  "id": "43e38695d50b",
+  "sourceId": "blog-ai-hero",
+  "sourceType": "blog",
+  "sourceName": "AI Hero (Matt Pocock)",
+  "title": "The /prototype Skill",
+  "url": "https://www.aihero.dev/skills-prototype",
+  "published": "2026-07-06T15:19:12.000Z",
+  "durationSec": null,
+  "description": "A guide to the prototype skill for testing UI, state, and product decisions before committing to implementation.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.704Z",
+  "summary": "The /prototype skill builds small throwaway programs to answer a single design question, with no tests, error handling, or abstractions. It has two branches: an interactive terminal app that cycles a state machine through its edge cases, or multiple radically different UI variants on one route behind a floating toggle bar. Prototypes never merge to main — capture them on a side branch and record the verdict durably in a commit message, ADR, or issue.",
+  "keyPoints": [
+    "Pick the design question first; it determines whether you prototype logic/state or UI variants",
+    "UI branch renders radically different variations on one route, toggleable live for comparison",
+    "A prototype left rotting in main has outlived its purpose — capture it on a side branch and write the answer into an ADR or issue"
+  ],
+  "whyItMatters": "Disposable prototypes settle UI and state-model questions cheaply before you spend agent cycles on real implementation.",
+  "topics": [
+    "skills-and-harnesses",
+    "ai-products"
+  ],
+  "people": [
+    "Matt Pocock"
+  ],
+  "companies": []
+}

@@ -1,0 +1,33 @@
+{
+  "id": "b73c8f825057",
+  "sourceId": "blog-pragmatic-engineer",
+  "sourceType": "blog",
+  "sourceName": "Pragmatic Engineer Newsletter",
+  "title": "The Pragmatic Engineer AMA",
+  "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-ama",
+  "published": "2026-07-08T16:38:49.000Z",
+  "durationSec": null,
+  "description": "In this AMA episode, Gergely Orosz answers listener questions on AI, engineering, hiring, and careers.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.593Z",
+  "summary": "Gergely Orosz answers subscriber questions on AI, hiring, and careers. He argues AI does not make work easier and warns about skill deterioration — he avoids AI for writing but accepts hand-coding degradation as a coding tradeoff. He predicts LeetCode-style interviews persist because they self-select tolerance for corporate nonsense, with big companies moving back to in-person. On MCP: it became a standard partly because Anthropic was not yet seen as the leading lab in Nov 2024 — competitors would fear lock-in if it launched today. Also covers junior role scarcity, Meta's \"war mode\", and why he declined to publish a Bunq expose.",
+  "keyPoints": [
+    "Orosz avoids AI for writing to preserve the skill, uses it for coding and accepts some hand-coding decay",
+    "LeetCode interviews persist because extensive prep for irrelevant assessments self-selects tolerance of corporate nonsense; expect a return to in-person",
+    "MCP standardized partly because Anthropic was not the leading lab in Nov 2024; a dominant lab's protocol would face lock-in fears today",
+    "Editorial policy shifted to covering what works over what seems broken after the Bunq expose decision"
+  ],
+  "whyItMatters": "The MCP-adoption observation is a useful lens on which agent standards win — neutrality beats capability when labs fear lock-in.",
+  "topics": [
+    "engineering-practice",
+    "agentic-coding"
+  ],
+  "people": [
+    "Gergely Orosz"
+  ],
+  "companies": [
+    "Anthropic"
+  ]
+}

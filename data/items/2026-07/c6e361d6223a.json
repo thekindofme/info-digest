@@ -1,0 +1,28 @@
+{
+  "id": "c6e361d6223a",
+  "sourceId": "blog-simon-willison",
+  "sourceType": "blog",
+  "sourceName": "Simon Willison",
+  "title": "sqlite-migrate 0.2",
+  "url": "https://simonwillison.net/2026/Jul/7/sqlite-migrate",
+  "published": "2026-07-07T16:33:55.000Z",
+  "durationSec": null,
+  "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/sqlite-migrate/releases/tag/0.2\">sqlite-migrate 0.2</a></p>\n        <p>The version that retires the library, instead implementing a compatibility shim against the new sqlite-utils 4.0 dependency.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/sqlite-utils\">sqlite-utils</a></p>",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.744Z",
+  "summary": "Simon Willison released sqlite-migrate 0.2, which effectively retires the standalone SQLite migration library: sqlite-utils 4.0 gained built-in schema migration support, so 0.2 is just a compatibility shim over that dependency instead of duplicate functionality. A thin release-note post.",
+  "keyPoints": [
+    "sqlite-migrate 0.2 is a compatibility shim; the standalone library is retired",
+    "sqlite-utils 4.0 now ships schema migrations built in"
+  ],
+  "whyItMatters": "If any of your tooling uses sqlite-utils, migrations are now first-party in 4.0 — no separate library needed.",
+  "topics": [
+    "engineering-practice"
+  ],
+  "people": [
+    "Simon Willison"
+  ],
+  "companies": []
+}

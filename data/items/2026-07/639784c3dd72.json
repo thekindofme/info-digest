@@ -1,0 +1,38 @@
+{
+  "id": "639784c3dd72",
+  "sourceId": "yt-how-i-ai",
+  "sourceType": "youtube",
+  "sourceName": "How I AI (Claire Vo)",
+  "title": "How I run autonomous coding agents from my phone with OpenAI Symphony + Linear",
+  "url": "https://www.youtube.com/watch?v=KtmaWUVdnx4",
+  "published": "2026-07-06T12:00:19.000Z",
+  "durationSec": 2155,
+  "description": "Alessio Fanelli, founder of Kernel Labs and co-host of Latent Space podcast, walks us through two very different AI workflows: (1) a fully autonomous coding setup using OpenAI Symphony + Linear, where Linear acts as a state machine and Symphony manages agents through the whole dev lifecycle with zero babysitting; (2) Codex with browser access searching eBay for underpriced Pokémon cards—autonomously browsing, extracting PSA certificate numbers, and flagging deals on $10K–$20K cards for his San Carlos card shop, Merlin Games.\n\n*What you’ll learn:*\n1. Why “agent manager” is a better mental model than “agent prompter”\n2. Why local Mac Minis don’t scale, and what a cloud VPS unlocks\n3. How to wire Symphony and Linear together as an agent state machine\n4. How to track token costs per task (and what 221 million tokens buys you)\n5. What Glimpse does, and why better agent senses extend autonomous runs\n6. Why your CLAUDE.md probably needs a full purge, not more instructions\n7. How Codex scouts underpriced $10K Pokémon cards on eBay at scale\n8. The new category of small business that AI just made possible\n\n*Brought to you by:*\nFirecrawl—Power AI agents with clean web data: https://firecrawl.dev/?utm_source=newsletter&utm_medium=partner&utm_campaign=how_i_ai\nJira Product Discovery—Prioritize with insights, build with confidence: https://atlassian.com/howiai\n\n*In this episode, we cover:*\n(00:00) Intro\n(02:24) Prompter vs. agent manager\n(04:31) Live demo: Symphony + Linear\n(09:31) Setting up Symphony\n(14:15) Purging your skills files\n(18:06) The benefits of this system\n(19:10) Demo: Using Codex to hunt for Pokémon cards\n(24:17) The benefit of AI for small businesses\n(28:23) Lightning round\n\n*Blog and detailed workflow walkthroughs from this episode:*\nHow Alessio Fanelli uses Open AI Symphony for Autonomous Coding and Pokémon Card Trading Workflows: https://www.chatprd.ai/how-i-ai/alessio-fanelli-uses-open-ai-symphony-for-autonomous-coding-and-pokemon-card-trading\n↳ Build an AI …",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.113Z",
+  "summary": "Alessio Fanelli (Kernel Labs, Latent Space) demos running autonomous coding from his phone: OpenAI's open-source Symphony framework uses Linear as a state machine — moving an issue to To Do spawns a Codex workpad with plan and acceptance criteria; PR comments trigger a rework checklist; agents run on a cloud VPS with pre-logged-in coding agents instead of local Macs. He tracks tokens per task (one Vercel-deployment task hit 221M tokens) as a tooling-gap signal, argues for periodically purging agents.md since models add caveats rather than remove stale lines, and shows Codex with browser access autonomously scouting underpriced $10–20K PSA-graded Pokemon cards on eBay for his card shop.",
+  "keyPoints": [
+    "Be an agent manager, not an agent prompter: Linear as source of truth, Symphony turning issues into Codex runs, all manageable from a phone; local Mac Minis don't scale — use a cloud VPS",
+    "Track tokens per task: if actual cost is far from your expectation, fix the tooling layer — one deploy-to-Vercel task cost 221M tokens",
+    "Purge your agents.md regularly: models add 'but you don't always have to' caveat lines instead of deleting stale instructions, compounding confusion",
+    "Symphony adds no capability over the coding agents themselves — it shapes context and keeps each task's full history (spec, workpads, rework) in one place",
+    "Codex with browser access hunting mispriced graded Pokemon cards shows a new class of AI-enabled small business built on heterogeneous data software couldn't previously scale"
+  ],
+  "whyItMatters": "A working reference for the cmux taskboard concept — issue tracker as agent state machine, with per-task token telemetry you may want to copy.",
+  "topics": [
+    "agentic-coding",
+    "agents",
+    "skills-and-harnesses"
+  ],
+  "people": [
+    "Alessio Fanelli",
+    "Claire Vo"
+  ],
+  "companies": [
+    "OpenAI",
+    "Linear",
+    "Kernel Labs"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "311b21bb5aa0",
+  "sourceId": "yt-nate-b-jones",
+  "sourceType": "youtube",
+  "sourceName": "Nate B Jones",
+  "title": "OpenAI Just Offered The Government $42 Billion. This Is The Real Reason.",
+  "url": "https://www.youtube.com/watch?v=oOpgmS88pLw",
+  "published": "2026-07-06T14:00:31.000Z",
+  "durationSec": 756,
+  "description": "Meta, OpenAI, and Anthropic all made moves this week that reveal how the AI strategy game is actually changing.\n\nThe common scoreboard, who has the best model, is being replaced by a fight over compute, distribution, and government permission.\n\nMy Links 🔗\n👉🏻 Newsletter: https://natesnewsletter.substack.com/\n👉🏻 X: https://x.com/natebjones\n👉🏻 TikTok: https://www.tiktok.com/@nate.b.jones\n👉🏻 Instagram: https://www.instagram.com/nate.b.jones\n\nWhat's really happening inside the AI industry right now?\n\nThe common story is that Meta, OpenAI, and Anthropic are still racing to build the smartest model. The real story is who controls compute, distribution, and political permission.\n\nIn this video, I share the inside scoop on why the old model-first scoreboard is being replaced:\n\n - Why Meta's gaming app and its new cloud business are the same strategy\n - How OpenAI's proposed 5% government stake changes the game\n - What Jersey Mike's AI-heavy IPO filing reveals about cheap capital\n - Where Anthropic's enterprise bet fits into the new scoreboard\n\nThe opportunity is that AI capability keeps compounding no matter who wins the model race, but the risk is building your strategy around a scoreboard that no longer decides who actually captures the value.\n\nChapters:\n00:00 Meta, OpenAI, and Subway all have AI stories this week\n01:59 Meta quietly launched a consumer gaming app at the end of June\n02:27 Bloomberg reports Meta is standing up a business to sell access to its AI compute\n07:10 Jersey Mike's IPO illustrates how bad the AI hype has become\n10:46 The game is going to how these models can be successfully integrated into society\n\nListen to this video as a podcast.\n\nSpotify: https://open.spotify.com/show/0gkFdjd1wptEKJKLu9LbZ4\nApple Podcasts: https://podcasts.apple.com/us/podcast/ai-news-strategy-daily-with-nate-b-jones/id1877109372",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.338Z",
+  "summary": "Jones argues the AI scoreboard has shifted from best-model to compute, distribution, and political permission. This week's evidence: Meta's quiet consumer gaming app launch plus a Bloomberg-reported business selling access to its AI compute; OpenAI's proposed ~$42B, 5% government stake; an AI-heavy Jersey Mike's IPO filing as a marker of hype-driven cheap capital; and Anthropic's enterprise bet. The risk he flags: building strategy on a scoreboard that no longer decides who captures value. (No transcript; description-based.)",
+  "keyPoints": [
+    "Claim: model-quality leaderboards no longer decide who captures value — compute, distribution, and government permission do",
+    "OpenAI's reported offer of a ~5% (~$42B) stake to the US government reframes political permission as a strategic asset",
+    "Meta's gaming app and reported compute-rental business are the same strategy: monetize distribution and compute",
+    "Jersey Mike's AI-heavy IPO filing cited as a marker of hype-driven cheap capital"
+  ],
+  "whyItMatters": "Macro context for vendor bets: distribution, compute, and permission increasingly matter more than model rank.",
+  "topics": [
+    "ai-business",
+    "ai-policy",
+    "ai-infra"
+  ],
+  "people": [
+    "Nate B Jones"
+  ],
+  "companies": [
+    "OpenAI",
+    "Meta",
+    "Anthropic"
+  ]
+}

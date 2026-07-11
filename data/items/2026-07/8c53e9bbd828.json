@@ -1,0 +1,26 @@
+{
+  "id": "8c53e9bbd828",
+  "sourceId": "blog-manus",
+  "sourceType": "blog",
+  "sourceName": "Manus Blog",
+  "title": "Introducing Branch: One Context, Many Parallel Directions",
+  "url": "https://manus.im/blog/manus-branch",
+  "published": "2026-07-09T00:00:00.000Z",
+  "durationSec": null,
+  "description": "Manus introduces Branch, which lets users spawn parallel sessions from any message in a conversation, each inheriting instructions, files, and full history up to that point.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:40:00.000Z",
+  "summary": "Manus (now part of Meta) ships Branch: hover any message, click the branch icon, and a new parallel session spawns inheriting instructions, files, and full conversation history up to that point. The original thread is untouched; you can branch multiple times from one message or branch from branches, with breadcrumb navigation between them. Pitched as fixing linear chat, where every new direction dilutes built-up context. Live for all standard chat users; not yet in Web Builder sessions.",
+  "keyPoints": [
+    "Branch from any message; the new session inherits instructions, files, and full history up to that point while the original stays unchanged",
+    "Supports multiple branches per message and branching from branches, with breadcrumb navigation across the tree",
+    "Framing: linear threads dilute accumulated context; parallel branches keep each direction isolated from cross-contamination",
+    "Available to all standard Manus chat users; not yet supported in Web Builder sessions"
+  ],
+  "whyItMatters": "Context forking as a first-class chat primitive mirrors the subagent/worktree pattern you use in Claude Code — worth borrowing for parallel task UX.",
+  "topics": ["agents", "ai-products"],
+  "people": [],
+  "companies": ["Manus", "Meta"]
+}

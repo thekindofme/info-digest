@@ -1,0 +1,34 @@
+{
+  "id": "55783bc13f5b",
+  "sourceId": "yt-ai-engineer",
+  "sourceType": "youtube",
+  "sourceName": "AI Engineer",
+  "title": "Your agent is blindfolded — Johan Lajili, Poolside AI",
+  "url": "https://www.youtube.com/watch?v=iRcX54EO5g8",
+  "published": "2026-07-08T13:45:06.000Z",
+  "durationSec": 597,
+  "description": "Your agent is blindfolded. How giving it (good) eyes multiplies performance and trust!",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.847Z",
+  "summary": "Johan Lajili (Poolside) argues the split between 'AI writes everything for me' and 'it produces garbage' users isn't greenfield vs brownfield difficulty — it's feedback loops. On greenfield the agent's intuition is right; on brownfield it announces 'the auth flow works' without being able to verify. Poolside built Spoolside, an internal CLI giving agents eyes on their VS Code extension: screenshots, token-compressed UI snapshots, log extraction across services, restarts, and high-level UI commands, so agents reproduce bugs before fixing them. His thesis: engineers become 'AIX engineers' — put the oxygen mask on the AI before working on features.",
+  "keyPoints": [
+    "Greenfield vs brownfield outcomes differ because of feedback loops, not codebase difficulty — brownfield breaks the agent's intuition and it can't see that",
+    "Don't trust a fix until the agent has reproduced the bug itself; eager agents claim understanding before verifying",
+    "Spoolside gives agents screenshots, compressed UI snapshots, cross-service log extraction, and high-level app commands for a non-web target (a VS Code extension)",
+    "Build your own verification tooling — CLI, skill, or MCP; when the agent misses a visual bug, engineer the loop so it can notice by itself rather than telling it",
+    "Verification investment pays off the moment you multiply agents or run them overnight"
+  ],
+  "whyItMatters": "The concrete case for building verify-first tooling around your agents — the prerequisite for running them unattended, which is where you're heading.",
+  "topics": [
+    "agentic-coding",
+    "evals"
+  ],
+  "people": [
+    "Johan Lajili"
+  ],
+  "companies": [
+    "Poolside"
+  ]
+}

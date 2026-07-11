@@ -18,6 +18,10 @@ npm run fetch
 
 Emits JSON: new pending items + per-source errors. Feed errors for individual sources are normal (site down, feed moved); mention persistent offenders in the run summary but keep going.
 
+## 1b. Feedless sources
+
+Sources marked `feedless: true` in `data/sources.yaml` have no RSS. For each: fetch its `url`, find article links newer than the last run (compare against `data/items/` URLs), and write pending item files for genuinely new posts (same shape as feed items, `"discoveredVia": "feed"`). Skip if the page is unreachable.
+
 ## 2. Entity sweep — discover content beyond tracked feeds
 
 For each entity in `data/sources.yaml` (`entities:` list), do a web search for content from the LAST 2 DAYS, e.g.:
@@ -44,11 +48,21 @@ For each pending item:
    - `summary`: 2–4 sentences, max ~500 characters total. Concrete and specific — what is actually said/shown, not what the title promises. No hype words.
    - `keyPoints`: 2–5 bullets, each a real takeaway someone could quote (one clause or sentence each).
    - `whyItMatters`: ONE short sentence, max ~150 characters, addressed to Yasith — an engineer building with Claude/agents (see `data/sources.yaml` for what he tracks).
-   - `topics`: 1–4 kebab-case tags. Reuse existing tags before minting new ones: `ls site/topic/ 2>/dev/null` or grep data/items for `"topics"`.
+   - `topics`: 1–4 kebab-case tags from `data/topics.json` (use the canonical `id`; if the natural tag is listed as an alias, use its canonical id instead). Only invent a new tag when nothing in the registry fits.
    - `people`, `companies`: names actually featured/central (not merely name-dropped). Use canonical names from `data/sources.yaml` entities when they match.
    - `durationSec`: fill from transcript step if missing.
 
 Summarize honestly. If a video is thin content, say so in the summary — the whole point is helping decide what to skip.
+
+## 3b. Topic clustering — keep emergent topics coherent
+
+Topics are how content clusters across different sources/people/companies, so tend the garden after summarizing:
+
+1. Collect today's invented (non-registry) tags: for each, if ≥3 items across the whole store share it (or a near-synonym), promote it to `data/topics.json` as a canonical topic — pick the clearest kebab-case id, list the synonyms as `aliases`.
+2. If an invented tag duplicates an existing canonical topic in meaning, rewrite the item files to use the canonical id and add the tag to that topic's `aliases`.
+3. Singleton oddball tags are fine — leave them; they either grow into clusters or stay findable via search.
+
+The site builds `/topic/<id>/` pages automatically; a topic page shows every item under that topic regardless of source, person, or company.
 
 ## 4. Morning brief + audio
 

@@ -1,0 +1,33 @@
+{
+  "id": "c88c55544880",
+  "sourceId": "yt-ai-engineer",
+  "sourceType": "youtube",
+  "sourceName": "AI Engineer",
+  "title": "Design Patterns for AI Trust: Juries, Libraries, and Agent Tiers — Alex Bauer, Upside.tech",
+  "url": "https://www.youtube.com/watch?v=YZQsWVeN3rE",
+  "published": "2026-07-11T00:57:36.000Z",
+  "durationSec": 1028,
+  "description": "A couple of years ago, everyone worried about AI hallucinating. We rarely hear that word anymore, but it’s just because the problem grew up. Today, your AI still doesn’t know how to say “I’m not sure.” Instead, it hands you a revenue number that’s wrong in ways that look exactly like being right.\n\nThe good news is we already solved this once, for people: you onboard a new hire so they understand your business; you put subjective, high-stakes calls in front of more than one set of eyes. This talk walks through patterns we run at Upside, including a librarian every agent consults before it acts, a jury-and-judge model for the questions a single pass can’t be trusted to answer, and knowing when the model itself is just too dumb for the job. Live demos and real failures included.\n\nSpeaker:\nAlex Bauer - (https://Upside.tech)\nAlex Bauer is co-founder of Upside, the data layer for GTM engineers. He spent 2016–2024 at Branch as the public voice of mobile attribution and deep-linking. He now builds the clean, normalized GTM data that revenue teams point Claude and Cursor at to answer \"what actually happened, and did it work?\"\nX: https://x.com/alexdbauer\nLinkedIn: https://www.linkedin.com/in/alexdbauer/\nGitHub: https://github.com/aeromusek\nWebsite: https://alexbauer.net/",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.846Z",
+  "summary": "Alex Bauer (Upside co-founder) argues hallucination grew up into a trust problem — AI hands you a wrong revenue number that looks exactly like being right — and the fix is managing agents like humans. Three production patterns: prompt with commander's intent (tell agents why, and stop them micromanaging themselves); a 'librarian' every agent consults before acting, holding company definitions, docs, and prior failed queries; and a jury-and-judge workflow where independent analyst agents give evidence-cited opinions a consensus judge weighs, used for multi-touch attribution.",
+  "keyPoints": [
+    "Manage agents like humans: use commander's intent — tell them why, not step-by-step instructions — and pull them back from micromanaging themselves",
+    "Librarian pattern: agents consult a knowledge service (business definitions, docs, schema of prior failed queries) before querying, returning cited answers instead of plausible guesses",
+    "Jury-and-judge: independent analyst agents produce evidence-cited opinions; a consensus judge weighs reasoning quality and expands the jury when consensus is thin",
+    "Agent tiers: 'you can't fix stupid' — AI crowbarred into existing subscription margins (e.g., Slackbot's MCP client) is too weak for important work; require a powerful model, subagents, plan mode, and full MCP support"
+  ],
+  "whyItMatters": "Librarian and jury-and-judge are liftable patterns for making Claude agents trustworthy on business data instead of confidently wrong.",
+  "topics": [
+    "agents",
+    "ai-products"
+  ],
+  "people": [
+    "Alex Bauer"
+  ],
+  "companies": [
+    "Upside"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "f751009685cc",
+  "sourceId": "yt-nate-b-jones",
+  "sourceType": "youtube",
+  "sourceName": "Nate B Jones",
+  "title": "The AI skill nobody talks about (and it isn't prompting) #AI #prompting #productivity #tech",
+  "url": "https://www.youtube.com/shorts/gROqcBXoz_c",
+  "published": "2026-07-11T03:00:30.000Z",
+  "durationSec": 39,
+  "description": "Two people sit down with the exact same chatbot on the exact same Tuesday. The first types a quick request for a slide deck, gets back something about eighty percent right, and spends the rest of the morning fixing it.\n\nThe second spends eleven minutes writing a real specification first, hands it off, and treats the model like an autonomous agent instead of a chat window. Then they go make coffee. They come back to a finished deck that hits every bar they set, and they do it five more times before lunch.\n\nSame model, same day, a week of work done by lunch. The gap was never the AI. It was the skill of how you hand work to it.\n\nI broke down all four of these prompting skills in detail here: https://natesnewsletter.substack.com/p/a-fictional-recession-just-crashed?r=1z4sm5&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true\n\n\n \nMy Links 🔗 Newsletter: https://natesnewsletter.substack.com/\n👉🏻 X: https://x.com/natebjones\n👉🏻 TikTok: https://www.tiktok.com/@nate.b.jones\n👉🏻 Instagram: https://www.instagram.com/nate.b.jones",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.337Z",
+  "summary": "A 39-second short arguing the highest-leverage AI skill is specification writing, not prompting. Jones contrasts two users of the same chatbot: one fires off a quick request for a slide deck, gets ~80% quality, and spends the morning fixing it; the other spends 11 minutes writing a real spec, treats the model as an autonomous agent, and finishes that deck plus five more before lunch. (No transcript; summary based on title/description.)",
+  "keyPoints": [
+    "The gap was never the AI — it was the skill of how you hand work to it",
+    "11 minutes writing a spec up front beat a morning of fixing an 80%-right output",
+    "Treat the model like an autonomous agent you delegate to, not a chat window"
+  ],
+  "whyItMatters": "Validates the spec-first workflow you already use with Claude Code: invest in the handoff spec, not the chat loop.",
+  "topics": [
+    "skills-and-harnesses"
+  ],
+  "people": [
+    "Nate B Jones"
+  ],
+  "companies": []
+}

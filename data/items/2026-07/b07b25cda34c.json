@@ -1,0 +1,32 @@
+{
+  "id": "b07b25cda34c",
+  "sourceId": "yt-ai-engineer",
+  "sourceType": "youtube",
+  "sourceName": "AI Engineer",
+  "title": "Your LLM Deception Monitor Is Broken. The Fix Is in the Training Data - Sachin Kumar, LexisNexis",
+  "url": "https://www.youtube.com/watch?v=IQkVMvXQKLY",
+  "published": "2026-07-08T08:05:21.000Z",
+  "durationSec": 837,
+  "description": "You fine-tune LLMs and ship them. Your evals are green, your behavioral monitors are green — and a sleeper-agent backdoor can still flip the model to harmful output on a trigger you never tested. Behavioral testing can't reach it, and the interpretability tool people reach for — joint cross-model features (crosscoders) — dilutes the signal until it sits at the noise floor.\n\nThe fix is in what the training data changed. A backdoor is a directional shift that fine-tuning writes into the model's activations, so you isolate it by watching the difference between the base and fine-tuned model. In a controlled SQL-injection backdoor, a sparse autoencoder trained on that difference flags it with 40× the signal of joint features, perfect precision, and zero false positives — from a single cheap layer. You'll leave knowing how to wire a \"delta monitor\" into your fine-tuning pipeline as a quiet CI gate. Based on my peer-reviewed paper accepted at IJCNN.\n\nSpeakers:\n- Sachin Kumar (LexisNexis): Sachin Kumar is a Senior Data Scientist III and Tech Lead at LexisNexis, building agentic AI for the legal domain. His independent AI-safety and interpretability research has been accepted at top-tier venues including ACL, AAAI, and IJCNN.\n  LinkedIn: https://www.linkedin.com/in/techsachinkumar/\n  GitHub: https://github.com/techsachinkr",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.850Z",
+  "summary": "AI Engineer talk by Sachin Kumar (LexisNexis): sleeper-agent backdoors written in by fine-tuning evade behavioral evals and monitors, and crosscoder (joint cross-model) features dilute the signal to the noise floor. His fix trains a sparse autoencoder on the activation difference between base and fine-tuned models — a 'delta monitor'. On a SQL-injection backdoor it gets 40x the signal of joint features, perfect precision, zero false positives from one cheap layer; proposed as a CI gate. Based on an IJCNN-accepted paper. (Description-based.)",
+  "keyPoints": [
+    "A backdoor is a directional activation shift written by fine-tuning — visible in the base-vs-fine-tuned delta, not in behavior",
+    "SAE trained on the activation difference: 40x the signal of crosscoders, perfect precision, zero false positives on a SQL-injection backdoor",
+    "Cheap enough to wire into fine-tuning pipelines as a quiet CI gate — a single layer suffices"
+  ],
+  "whyItMatters": "If you ever fine-tune models for products, this is a cheap CI-stage check against poisoned training data.",
+  "topics": [
+    "ai-security",
+    "ai-research"
+  ],
+  "people": [
+    "Sachin Kumar"
+  ],
+  "companies": [
+    "LexisNexis"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "b437cfcb8f40",
+  "sourceId": "blog-simon-willison",
+  "sourceType": "blog",
+  "sourceName": "Simon Willison",
+  "title": "sqlite-utils 4.0rc3",
+  "url": "https://simonwillison.net/2026/Jul/6/sqlite-utils",
+  "published": "2026-07-06T05:40:08.000Z",
+  "durationSec": null,
+  "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/sqlite-utils/releases/tag/4.0rc3\">sqlite-utils 4.0rc3</a></p>\n        <p>I hoped to release <code>sqlite-utils 4.0</code> stable this weekend, but as I worked through the backlog of issues and PRs with a combination of Claude Fable 5 and GPT-5.5 the changelog since rc2 <a href=\"https://sqlite-utils.datasette.io/en/latest/changelog.html#rc3-2026-07-05\">kept getting bigger</a>.</p>\n<p>The biggest new feature is support for introspecting and creating compound foreign keys - a feature that involves a subtle breaking change to <a href=\"https://sqlite-utils.datasette.io/en/latest/python-api.html#foreign-keys\">table.foreign_keys</a> and hence needed to land for the 4.0 stable release.</p>\n<p><code>sqlite-utils</code> also now follows SQLite's convention for case insensitive column names, which turned out to touch <a href=\"https://sqlite-utils.datasette.io/en/latest/changelog.html#case-insensitive-column-matching\">a bunch of different places at once</a>.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/projects\">projects</a>, <a href=\"https://simonwillison.net/tags/sqlite\">sqlite</a>, <a href=\"https://simonwillison.net/tags/sqlite-utils\">sqlite-utils</a>, <a href=\"https://simonwillison.net/tags/annotated-release-notes\">annotated-release-notes</a>, <a href=\"https://simonwillison.net/tags/gpt\">gpt</a>, <a href=\"https://simonwillison.net/tags/claude-mythos-fable\">claude-mythos-fable</a></p>",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.745Z",
+  "summary": "Simon Willison shipped sqlite-utils 4.0rc3 instead of the planned 4.0 stable: working the issue backlog with Claude Fable 5 and GPT-5.5 kept growing the changelog. Headline changes: introspecting and creating compound foreign keys (a subtle breaking change to table.foreign_keys that had to land before 4.0), and adopting SQLite's case-insensitive column-name convention, which touched many parts of the codebase at once.",
+  "keyPoints": [
+    "Compound foreign key support required a breaking change to table.foreign_keys, forcing it into 4.0 rather than later",
+    "Column names now follow SQLite's case-insensitive convention — a change that touched many places at once",
+    "Backlog was worked through with a combination of Claude Fable 5 and GPT-5.5"
+  ],
+  "whyItMatters": "A live example of running two frontier models against a real OSS backlog — the multi-model workflow your routing skill targets.",
+  "topics": [
+    "agentic-coding",
+    "engineering-practice"
+  ],
+  "people": [
+    "Simon Willison"
+  ],
+  "companies": []
+}

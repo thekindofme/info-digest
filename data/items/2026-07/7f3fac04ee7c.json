@@ -1,0 +1,25 @@
+{
+  "id": "7f3fac04ee7c",
+  "sourceId": "yt-theo",
+  "sourceType": "youtube",
+  "sourceName": "Theo (t3.gg)",
+  "title": "I need to rant about local models",
+  "url": "https://www.youtube.com/watch?v=wnfxSxP8pGs",
+  "published": "2026-07-07T20:44:25.000Z",
+  "durationSec": 1691,
+  "description": "GLM 5.2 might be the best open-weight model ever released, but \"running it yourself\" means 400GB of VRAM, a $75,000 GPU box, and about $2,000 a year in electricity that you didn't account for when trying to build a \"free\" model for your personal work\n\nThank you General Translation for sponsoring! Check them out at: https://soydev.link/gt\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏\n\n#ai #coding #programming #localmodels",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.729Z",
+  "summary": "Theo argues the economics of self-hosting frontier open-weight models don't add up: GLM 5.2 may be the best open-weight model ever released, but running it locally requires roughly 400GB of VRAM, a $75,000 GPU box, and about $2,000 a year in electricity — hidden costs people ignore when chasing a 'free' model for personal work. A ~28-minute rant; summary is based on the description, no transcript available.",
+  "keyPoints": [
+    "GLM 5.2 is framed as possibly the best open-weight model released so far",
+    "Self-hosting it means ~400GB VRAM, a ~$75,000 GPU box, and ~$2,000/year in electricity",
+    "The 'free local model' framing ignores capital and operating costs that dwarf API pricing for personal use"
+  ],
+  "whyItMatters": "Useful cost math for your model-routing skill: hosted APIs usually beat self-hosted open weights for individual workloads.",
+  "topics": ["ai-infra", "model-releases"],
+  "people": ["Theo Browne"],
+  "companies": []
+}

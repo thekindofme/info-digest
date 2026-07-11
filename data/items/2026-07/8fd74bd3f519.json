@@ -1,0 +1,28 @@
+{
+  "id": "8fd74bd3f519",
+  "sourceId": "blog-openai-news",
+  "sourceType": "blog",
+  "sourceName": "OpenAI News",
+  "title": "GPT-5.5 Bio Bug Bounty",
+  "url": "https://openai.com/index/bio-bug-bounty",
+  "published": "2026-07-09T10:00:00.000Z",
+  "durationSec": null,
+  "description": "Details about the OpenAI Bio Bounty program",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:54.186Z",
+  "summary": "OpenAI announcement of a 'GPT-5.5 Bio Bug Bounty'. The page was unreachable (HTTP 403) and the feed description says only 'Details about the OpenAI Bio Bounty program', so this is title/description-based: a bounty program inviting external researchers to probe GPT-5.5's biosecurity safeguards. Reward amounts, eligibility, and timeline could not be extracted.",
+  "keyPoints": [
+    "OpenAI is running a bio-focused bug bounty against GPT-5.5's safeguards",
+    "Page unreachable; rewards, eligibility, and timeline not extracted"
+  ],
+  "whyItMatters": "Frontier labs are paying externals to red-team bio safeguards — a signal of where pre-release model-safety pressure sits.",
+  "topics": [
+    "ai-security"
+  ],
+  "people": [],
+  "companies": [
+    "OpenAI"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "6eff38d4d5a5",
+  "sourceId": "blog-ai-hero",
+  "sourceType": "blog",
+  "sourceName": "AI Hero (Matt Pocock)",
+  "title": "How To Kill The Bloat In Claude Code's System Prompt",
+  "url": "https://www.aihero.dev/how-to-kill-the-bloat-in-claude-codes-system-prompt",
+  "published": "2026-07-07T12:00:53.000Z",
+  "durationSec": null,
+  "description": "",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.703Z",
+  "summary": "Pocock shows Claude Code carries tens of thousands of hidden system-prompt tokens per turn — tool definitions, skill catalogs, feature instructions — billed whether used or not. His method: baseline with /context, run a logging proxy (proxy.mjs) to rank which tools cost most, then strip via settings.json using feature flags (disableBundledSkills, disableWorkflows, disableArtifact, etc.) and bare tool names in permissions.deny. Caveat: background jobs and multi-agent runs depend on some of that machinery.",
+  "keyPoints": [
+    "Bare tool names in permissions.deny remove definitions from the payload; scoped rules like Bash(rm *) only block execution",
+    "Feature flags: disableBundledSkills, disableWorkflows, disableRemoteControl, disableClaudeAiConnectors, disableArtifact",
+    "Rank actual per-tool token cost with a logging proxy before cutting; measure with /context before and after",
+    "Removing task/Workflow machinery breaks background jobs and multi-agent workflows"
+  ],
+  "whyItMatters": "Direct per-turn token savings for your Claude Code sessions and an input to your model-routing cost work.",
+  "topics": [
+    "agentic-coding",
+    "skills-and-harnesses"
+  ],
+  "people": [
+    "Matt Pocock"
+  ],
+  "companies": [
+    "Anthropic"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "d69f8316fa33",
+  "sourceId": "yt-nate-b-jones",
+  "sourceType": "youtube",
+  "sourceName": "Nate B Jones",
+  "title": "You Can't Compete on Cheap Models Anymore",
+  "url": "https://www.youtube.com/watch?v=1cSNE-ZkDLQ",
+  "published": "2026-07-05T16:00:08.000Z",
+  "durationSec": 939,
+  "description": "Full post:\nhttps://natesnewsletter.substack.com/p/beyond-model-routing?r=1z4sm5&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true\n\nEveryone in AI is saying the same thing right now: route your work to cheaper models. It's the right call — and it's about to be table stakes, which means the real advantage is moving to a layer almost nobody is budgeting for.\n\nMy Links 🔗\n👉🏻 Newsletter: https://natesnewsletter.substack.com/\n👉🏻 X: https://x.com/natebjones\n👉🏻 TikTok: https://www.tiktok.com/@nate.b.jones\n👉🏻 Instagram: https://www.instagram.com/nate.b.jones\n\nWhat's really happening when AI makes execution cheap but everything starts to feel the same?\n\nThe common story is that cheap models turn good work into a commodity — but the real question is who can imagine the work that isn't on anyone's list yet.\n\nIn this video, I share the inside scoop on where AI value moves once execution gets cheap:\n\n - Why a $1 model now ties a $9 model on routine work\n - How one engineer's $40 job reveals where value moved\n - What separated Apple from BlackBerry with equal execution\n - Where your real leverage lives once routing is table stakes\n\nKeep routing execution to cheap models — but if your task list hasn't changed in a year, your constraint on AI returns is imagination and permission, not price.\n\nChapters:\n00:00 Better tools, the same results\n00:49 The $40 test: one buck ties nine\n01:39 Everyone says route to cheaper models\n02:26 The test the cheap models couldn't touch\n04:06 Cheap engine, frontier steering\n05:38 BlackBerry, Apple, and the multiplier\n06:37 Has your task list actually changed\n08:07 The Fable 5 porch marketing example\n11:30 Electrification and redesigning the building\n12:28 How Stripe earned its one-day migration\n13:31 You can't hire your way out of this\n14:50 The blackout, and where your 10x comes from\n\nListen to this video as a podcast.\n\nSpotify: https://open.spotify.com/show/0gkFdjd1wptEKJKLu9LbZ4\nApple Podcasts: https://podcasts.apple.com/us/podcast/ai…",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.339Z",
+  "summary": "Jones argues routing execution to cheap models is correct but about to be table stakes, citing Mitchell Hashimoto's tests: three models produced equally acceptable output on routine feature work (under $1 vs ~$1.50 vs $9/40min for Fable 5), but only the frontier model could optimize Hashimoto's own systems code — 2 hours, $40, past what he could do himself, a task on nobody's backlog. Once execution commoditizes, value moves to 'technical imagination': fingertip knowledge of the capability frontier plus permission to spend on new questions. Stripe's 50M-line one-day migration worked only because years of test coverage and review infrastructure came first.",
+  "keyPoints": [
+    "Hashimoto: a sub-$1 model tied a $9 Fable 5 run on routine work; the $40 job — optimizing his own systems code beyond his ability — existed on no backlog until an expert imagined it",
+    "When everyone in AI says the same thing (route to cheap models), ask where value moves once it's table stakes",
+    "Test: has your AI task list changed in the last 12/6/3 months? If not, the constraint is imagination and permission, not tooling",
+    "Stripe's one-day 50M-line migration was harvest, not magic — years of test coverage and review systems were built first",
+    "Ask who on your team can pose a $400 question to a model without approval; if almost nobody, that's the real constraint"
+  ],
+  "whyItMatters": "The sharpest counterweight to your model-routing skill: routing is table stakes — budget frontier spend for questions that change the task list itself.",
+  "topics": [
+    "agentic-coding",
+    "ai-business"
+  ],
+  "people": [
+    "Nate B Jones",
+    "Mitchell Hashimoto"
+  ],
+  "companies": []
+}

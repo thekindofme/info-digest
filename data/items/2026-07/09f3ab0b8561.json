@@ -1,0 +1,26 @@
+{
+  "id": "09f3ab0b8561",
+  "sourceId": "yt-data-driven-nyc",
+  "sourceType": "youtube",
+  "sourceName": "Data Driven NYC",
+  "title": "The \"Token Heist\" Wiping Out AI Startups | Emily Sands (Stripe)",
+  "url": "https://www.youtube.com/watch?v=6opo7LnZajM",
+  "published": "2026-07-09T12:30:17.000Z",
+  "durationSec": 4505,
+  "description": "Is the internet ready for AI agents to take over our wallets and run their own businesses? In this episode of The MAD Podcast, Stripe's Emily Sands reveals how agentic commerce is rapidly shifting from a hypothetical concept to deployed financial infrastructure. From combating the rising existential threat of token theft to solving the bottleneck of \"vibe deployment\", Emily unpacks the shared payment tokens and real-time billing systems required to securely scale autonomous digital buyers and highlights a near future where agents operate as independent, end-to-end micro-firms.\n\nEmily Sands\nLinkedIn - https://www.linkedin.com/in/egsands\nX/Twitter - https://x.com/emilygsands\n\nStripe\nWebsite - https://stripe.com\nX/Twitter - https://x.com/stripe\n\nMatt Turck (Managing Director)\nBlog - https://mattturck.com\nLinkedIn - https://www.linkedin.com/in/turck/\nX/Twitter - https://x.com/mattturck\n\nFirstMark\nWebsite - https://firstmark.com\nX/Twitter - https://x.com/FirstMarkCap\n\nListen on:\nSpotify - https://open.spotify.com/show/7yLATDSaFvgJG80ACcRJtq\nApple - https://podcasts.apple.com/us/podcast/the-mad-podcast-with-matt-turck/id168623872\n\n00:00 — Cold open & Intro\n01:24 — The rise of agentic e-commerce\n02:11 — The spectrum of agent-led purchases\n03:16 — How merchants adapt to AI-driven commerce\n05:50 — Defining the levels of autonomy in AI shopping\n07:08 — What is the Agent E-Commerce Protocol (AEP)?\n08:49 — Shared payment tokens and secure AI transactions\n09:58 — Who is adopting the Agent E-Commerce Protocol?\n11:38 — Can agents negotiate and sell products?\n13:32 — The macroeconomic impact of AI agents\n14:46 — The boom of solopreneurs and AI-driven business creation\n16:56 — Why building trust is the biggest roadblock for AI commerce\n20:19 — How link wallets improve payment security\n21:21 — Improving the user experience in AI shopping apps\n23:16 — How the Link Wallet sets guardrails for AI agents\n25:40 — One-time use virtual cards vs flexible AI wallets\n28:03 — Unpacking the shar…",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "summary": "75-minute MAD Podcast interview with Stripe's Emily Sands on agentic commerce becoming deployed financial infrastructure. Covers token theft framed as an existential threat to AI startups, the Agent E-Commerce Protocol (AEP), shared payment tokens, Stripe's Link Wallet guardrails, one-time virtual cards vs. flexible agent wallets, and real-time billing for autonomous buyers. Sands also sketches agents operating as independent end-to-end micro-firms. No transcript available; summary based on the episode description and chapters.",
+  "keyPoints": [
+    "Token theft is presented as a rising existential threat to AI startups, with real-time billing systems part of the defense",
+    "The Agent E-Commerce Protocol (AEP) and shared payment tokens are Stripe's mechanism for secure agent-led purchases",
+    "Link Wallet sets guardrails for AI agents; the episode contrasts one-time virtual cards with flexible AI wallets",
+    "Sands predicts a boom in AI-driven solopreneurship, with agents operating as end-to-end micro-firms; trust is called the biggest roadblock"
+  ],
+  "whyItMatters": "If your agents ever purchase or bill autonomously, AEP and shared payment tokens are the payments layer you would build on.",
+  "topics": ["agents", "ai-business"],
+  "people": ["Emily Sands", "Matt Turck"],
+  "companies": ["Stripe"],
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.279Z"
+}

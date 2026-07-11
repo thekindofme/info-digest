@@ -1,0 +1,25 @@
+{
+  "id": "d5b34ccc12a2",
+  "sourceId": "yt-ai-engineer",
+  "sourceType": "youtube",
+  "sourceName": "AI Engineer",
+  "title": "Think You Can Build a Game with AI? Think Again! - Danielle An & David Hoe, Meta",
+  "url": "https://www.youtube.com/watch?v=grdoOC1BT1s",
+  "published": "2026-07-08T15:00:06.000Z",
+  "durationSec": 1080,
+  "description": "With the recent development of AI, either you or your friend probably vibe coded a game using Gemini, on Three.js. But that is old news now. If everyone can do that, what is next? The next massive hit, the one that millions of people across the world will play, is just about to be born. Wanna know more? Come see this talk!",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "summary": "18-minute AI Engineer talk by Danielle An and David Hoe of Meta on building games with AI beyond the now-commonplace vibe-coded Three.js demo. The listing is a teaser only — it claims vibe-coded games are \"old news\" and hints at what makes an AI-built game a genuine hit, but gives no concrete methods or results. No transcript available, so the talk's actual content is thin here; summary is title/description-based.",
+  "keyPoints": [
+    "Premise: anyone can vibe-code a Three.js game with AI now, so that baseline is no longer interesting",
+    "Speakers are Danielle An and David Hoe from Meta; the description promises but does not state what comes next",
+    "Description is promotional with no concrete claims; no transcript available"
+  ],
+  "whyItMatters": "Marks where the bar has moved for AI-built products: shipping a vibe-coded demo is table stakes, differentiation is the open question.",
+  "topics": ["agentic-coding", "ai-products"],
+  "people": ["Danielle An", "David Hoe"],
+  "companies": ["Meta"],
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.847Z"
+}

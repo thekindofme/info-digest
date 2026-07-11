@@ -1,0 +1,30 @@
+{
+  "id": "b3dd400e1f5f",
+  "sourceId": "blog-pragmatic-engineer",
+  "sourceType": "blog",
+  "sourceName": "Pragmatic Engineer Newsletter",
+  "title": "Tech jobs market in 2026, part 3: hiring managers & job seekers",
+  "url": "https://newsletter.pragmaticengineer.com/p/tech-jobs-market-in-2026-part-3-hiring",
+  "published": "2026-07-07T17:25:41.000Z",
+  "durationSec": null,
+  "description": "The market where nobody finds each other, the hottest market for AI-related positions, tough for engineering leaders, and more. Based on details from 50+ hiring managers & job seekers",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.593Z",
+  "summary": "From 50+ hiring managers and job seekers (paywalled; preview only): a catch-22 market where one CEO gets '1,000 applications a day' with 'two even relevant' while senior engineers get no responses, so hiring collapses into referrals ('a lifeline'; some recruiters deem ~98% of inbound unqualified). AI-polished resumes mask weak candidates, interview fraud is rising, and the market splits: AI/ML/FDE roles draw 2-3 recruiter pings daily while generalists send 30-40 applications for zero replies.",
+  "keyPoints": [
+    "One CEO: 1,000 applications a day, 'two even relevant' — with ~98% of inbound deemed unqualified, hiring collapses into networks",
+    "'CVs are high-quality, but the people behind them are not' — AI resume inflation and keyword stuffing are rampant",
+    "Interview fraud is growing, including AI-fed answers and a reported North Korean scammer running questions through an LLM",
+    "Bifurcated market: AI/ML and forward-deployed engineers get 2-3 recruiter messages daily; general SWEs apply to 30-40 roles with zero response"
+  ],
+  "whyItMatters": "Useful hiring-market signal: inbound screening is broken, referrals dominate, and AI-role framing drives recruiter attention.",
+  "topics": [
+    "engineering-practice"
+  ],
+  "people": [
+    "Gergely Orosz"
+  ],
+  "companies": []
+}

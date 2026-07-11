@@ -1,0 +1,34 @@
+{
+  "id": "3eba1aa3e463",
+  "sourceId": "yt-dwarkesh",
+  "sourceType": "youtube",
+  "sourceName": "Dwarkesh Patel",
+  "title": "General relativity from first principles – Adam Brown",
+  "url": "https://www.youtube.com/watch?v=QbdbAhaJoCQ",
+  "published": "2026-07-10T16:34:06.000Z",
+  "durationSec": 5904,
+  "description": "Adam Brown is back! General relativity is said to be the most beautiful idea the human mind has ever produced. Most of us will never get to fully appreciate its elegance by taking the 20-lecture graduate course Adam taught on it at Stanford. But in this episode, Adam distills the key idea at its heart so clearly and compellingly that even I could keep up lol.\n\nAt the core of general relativity, Einstein is trying to figure out the principle behind a particular coincidence: that the mass that resists acceleration and the mass that gravity pulls on just happen to be exactly the same. Adam then leads us through the path of insight which Einstein called his “happiest thought.”\n\nThen Adam lectures on black holes. First, by showing how even under special relativity you could create a perpetual motion machine if black holes weren’t truly black. And then, by explaining why the observations of an infalling observer and a distant bystander to the black hole would be so radically different\n\nAdam leads Blueshift, the team at Google DeepMind cracking science and reasoning, which gave us the opportunity to discuss at the very end how close we are to AIs that could rediscover general relativity from scratch. Stay till the close for some philosophy of science.\n\n𝐄𝐏𝐈𝐒𝐎𝐃𝐄 𝐋𝐈𝐍𝐊𝐒\n* Transcript: https://www.dwarkesh.com/p/adam-brown-gr\n\n𝐒𝐏𝐎𝐍𝐒𝐎𝐑𝐒\n• Jane Street has traders from all sorts of different backgrounds. For example, I recently got to speak with Jed Thompson, a trader who started his career in particle physics. Jed told me how the habits he built as a physicist (like never running a calculation without first having a good guess at the answer) helped him build good trading intuition. So no matter what field you’re working in right now, your experience may be more applicable than you think. Check out open positions at https://janestreet.com/dwarkesh\n\n• Crusoe gave me early access to their new serverless fine-tuning product, so I decided to try fine-tuning a Dwark…",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.666Z",
+  "summary": "Adam Brown, who leads Blueshift (Google DeepMind's science-and-reasoning team), distills general relativity's core: the exact equality of inertial and gravitational mass, and Einstein's 'happiest thought' that followed. He then lectures on black holes — why even special relativity would permit a perpetual motion machine if black holes weren't truly black, and why infalling and distant observers see radically different things — closing on whether AI could rediscover GR from scratch. Transcript unavailable; based on the episode description.",
+  "keyPoints": [
+    "GR starts from a coincidence: the mass that resists acceleration and the mass gravity pulls on are exactly the same — Einstein's 'happiest thought'",
+    "If black holes weren't truly black, even special relativity would allow a perpetual motion machine",
+    "An infalling observer and a distant bystander give radically different accounts of the same black hole",
+    "Brown leads Blueshift at Google DeepMind; the episode closes on how close AIs are to rediscovering general relativity from scratch"
+  ],
+  "whyItMatters": "Brown runs DeepMind's reasoning team — his take on AI rediscovering physics is a useful barometer for frontier-model science claims.",
+  "topics": [
+    "ai-research",
+    "physics"
+  ],
+  "people": [
+    "Adam Brown",
+    "Dwarkesh Patel"
+  ],
+  "companies": [
+    "Google DeepMind"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "4be9833ab175",
+  "sourceId": "blog-langchain",
+  "sourceType": "blog",
+  "sourceName": "LangChain Blog",
+  "title": "Improving Agents is a Data Mining Problem",
+  "url": "https://www.langchain.com/blog/improving-agents-is-a-data-mining-problem",
+  "published": "2026-07-08T22:35:23.000Z",
+  "durationSec": null,
+  "description": "How LangChain mines agent traces to find failures, fine-tune judge models cheaper than frontier LLMs, and hill-climb performance with evals.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:54.484Z",
+  "summary": "LangChain argues agent improvement is fundamentally trace mining: deploy the agent, collect traces, mine them for failure signals, curate evals from the patterns, then iterate via a harness-engineering / fine-tuning sandwich. They report a 13.7% lift on Terminal Bench 2.0 from harness engineering alone, and fine-tuned trace-judge models (via Fireworks AI) at roughly 100x lower cost than frontier models for trace evaluation. LangSmith Engine deploys specialized agents that read traces, flag issues, propose fixes, and generate evals.",
+  "keyPoints": [
+    "Improvement funnel: collect traces, mine for failure signals, curate evals, experiment via harness engineering then fine-tuning",
+    "13.7% lift on Terminal Bench 2.0 from harness engineering alone — 'harness engineering is often enough for most teams'",
+    "Fine-tuned judge models for trace evaluation run ~100x cheaper than frontier LLMs; open models are now good enough for this",
+    "'Traces are the currency of long horizon agent improvement' and 'evals are training data for agents'"
+  ],
+  "whyItMatters": "A concrete playbook for hill-climbing agent quality from production traces — directly applicable to your Claude Code skills and routing work.",
+  "topics": ["evals", "agents", "skills-and-harnesses"],
+  "people": [],
+  "companies": ["LangChain", "Fireworks AI"]
+}

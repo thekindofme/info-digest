@@ -1,0 +1,29 @@
+{
+  "id": "f73867330878",
+  "sourceId": "yt-how-i-ai",
+  "sourceType": "youtube",
+  "sourceName": "How I AI (Claire Vo)",
+  "title": "Context offloading is an underrated AI use case",
+  "url": "https://www.youtube.com/shorts/vJjiPJ4wHp0",
+  "published": "2026-07-09T13:15:18.000Z",
+  "durationSec": 45,
+  "description": "Alessio's email monitoring setup gave him the certainty that nothing important was slipping through, which removed a low-grade background anxiety. The same logic applies to personal finance, inventory, and any domain where staying on top of information is taking cognitive bandwidth you'd rather spend elsewhere.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.112Z",
+  "summary": "A 45-second clip arguing 'context offloading' is undervalued: guest Alessio's email-monitoring agent gave him certainty that nothing important was slipping through, which removed a low-grade background anxiety. The same logic applies to personal finance, inventory, and any domain where staying on top of information consumes cognitive bandwidth. Based on the clip description; transcript unavailable.",
+  "keyPoints": [
+    "The payoff of monitoring agents is certainty, not just saved time — it removes low-grade background anxiety",
+    "Any domain where staying current eats cognitive bandwidth (email, finance, inventory) is a candidate for offloading to an agent"
+  ],
+  "whyItMatters": "Your info-digest is exactly this pattern — the anxiety-removal framing is a good way to pitch monitoring agents.",
+  "topics": [
+    "agents"
+  ],
+  "people": [
+    "Alessio Fanelli",
+    "Claire Vo"
+  ],
+  "companies": []
+}

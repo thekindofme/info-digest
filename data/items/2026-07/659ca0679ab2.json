@@ -1,0 +1,28 @@
+{
+  "id": "659ca0679ab2",
+  "sourceId": "yt-dwarkesh",
+  "sourceType": "youtube",
+  "sourceName": "Dwarkesh Patel",
+  "title": "The Real Effects of the Six Day War - Sarah Paine",
+  "url": "https://www.youtube.com/shorts/WQIdiMbpBVI",
+  "published": "2026-07-09T22:16:16.000Z",
+  "durationSec": 72,
+  "description": "",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.667Z",
+  "summary": "Sarah Paine on the Six Day War's strategic (vs operational) effect: Egypt sank blockships to deny Israel the Suez Canal, closing it from 1967 to about 1972. Before the war ~90% of ships were 50,000 deadweight tons or less so they could transit the canal; by 1972 almost 30% of ships were huge vessels that never existed before and can't fit even the widened canal. Shipping oil from the Persian Gulf to Rotterdam in a big ship around Africa costs roughly a third of sending it in a small ship through the canal — overhead scales with ship size, not distance.",
+  "keyPoints": [
+    "Closing Suez (1967–~1972) triggered the shift to supertankers: from ~90% of ships under 50k DWT pre-war to ~30% of ships being canal-incompatible giants by 1972",
+    "Persian Gulf to Rotterdam oil in a large ship the long way around Africa costs about a third of a small ship via the canal — shipping cost is about ship size, not distance"
+  ],
+  "whyItMatters": "A clean example of second-order effects: blocking a chokepoint permanently redesigned the system around it rather than preserving its value.",
+  "topics": [
+    "geopolitics"
+  ],
+  "people": [
+    "Sarah Paine"
+  ],
+  "companies": []
+}

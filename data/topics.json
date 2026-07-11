@@ -1,0 +1,18 @@
+{
+  "_comment": "Canonical topic registry. Skill assigns item topics FROM this list when one fits, may add new canonical topics when a genuine cluster emerges (3+ items), and records merges in aliases so old tags map to canonical ones.",
+  "topics": [
+    { "id": "agentic-coding", "label": "Agentic coding", "aliases": ["ai-coding", "coding-agents", "claude-code", "ai-assisted-coding"] },
+    { "id": "agents", "label": "AI agents", "aliases": ["ai-agents", "autonomous-agents", "agent-architecture"] },
+    { "id": "skills-and-harnesses", "label": "Skills & harnesses", "aliases": ["agent-skills", "agent-harness", "prompting"] },
+    { "id": "evals", "label": "Evals & verification", "aliases": ["evaluation", "benchmarks", "testing-ai", "verification"] },
+    { "id": "model-releases", "label": "Model releases", "aliases": ["new-models", "frontier-models", "model-launch"] },
+    { "id": "ai-security", "label": "AI security", "aliases": ["prompt-injection", "llm-security", "jailbreaks"] },
+    { "id": "ai-infra", "label": "AI infrastructure", "aliases": ["gpus", "inference", "training-infra", "semiconductors", "compute"] },
+    { "id": "ai-business", "label": "AI business & funding", "aliases": ["funding", "startups", "venture-capital", "ai-economics"] },
+    { "id": "ai-products", "label": "AI product building", "aliases": ["product", "ai-ux", "product-management"] },
+    { "id": "engineering-practice", "label": "Engineering practice", "aliases": ["software-engineering", "engineering-culture", "developer-productivity"] },
+    { "id": "ai-research", "label": "AI research", "aliases": ["research-papers", "scaling-laws", "interpretability"] },
+    { "id": "typescript", "label": "TypeScript", "aliases": ["javascript", "web-dev"] },
+    { "id": "ai-policy", "label": "AI policy & society", "aliases": ["regulation", "ai-safety-policy", "societal-impact"] }
+  ]
+}

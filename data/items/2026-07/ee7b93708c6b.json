@@ -1,0 +1,25 @@
+{
+  "id": "ee7b93708c6b",
+  "sourceId": "yt-wes-roth",
+  "sourceType": "youtube",
+  "sourceName": "Wes Roth",
+  "title": "Grok 4.5 just COOKED Claude and OpenAI",
+  "url": "https://www.youtube.com/watch?v=CMjTfpTd-NY",
+  "published": "2026-07-09T01:41:16.000Z",
+  "durationSec": 2119,
+  "description": "Try Genspark here:  \n👉 https://www.genspark.ai/?utm_source=yt&utm_campaign=WesRoth03\n\nUse the above link to get free credits in Genspark.\n\nGenspark is an all-in-one AI workspace that brings chat, spreadsheets, slide creation, design, and automation into one place. Instead of bouncing between different apps for each step of a project, you can use Genspark to research, create, organize, and finish the whole workflow in a single platform.\n\nPaid users also get unlimited AI chat and AI image generation in 2026, subject to abuse guardrails.\n\n#Genspark #WorkWithGenspark\n\n\n______________________________________________\nMy Links 🔗\n➡️ Twitter: https://x.com/WesRoth\n➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe\n\nWant to work with me?\nBrand, sponsorship & business inquiries: wesroth@smoothmedia.co\n\nCheck out my AI Podcast where me and Dylan interview AI experts:\nhttps://www.youtube.com/playlist?list=PLb1th0f6y4XSKLYenSVDUXFjSHsZTTfhk\n______________________________________________\n\n\n00:00 Grok 4.5 is live\n04:08 GenSpark (sponsor)\n09:04 3d sailing game\n15:22 TES RPG game\n21:53 other test, SVGs etc\n24:41 Cursors role in Grok\n27:05 the Ultimate test...\n30:50 what this means...",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.697Z",
+  "summary": "Wes Roth runs xAI's newly released Grok 4.5 through informal hands-on tests: building a 3D sailing game, an Elder Scrolls-style RPG, SVG generation, and an unspecified 'ultimate test', plus a segment on Cursor's role in Grok. The title claims it beats Claude and OpenAI, but only the chapter list is available — no transcript — so the actual results and any benchmark numbers are not captured here.",
+  "keyPoints": [
+    "Hands-on Grok 4.5 tests: a 3D sailing game, a TES-style RPG, and SVG generation, ending with an 'ultimate test'",
+    "Includes a segment on Cursor's role in Grok, suggesting coding-agent integration is part of the story",
+    "Title claims Grok 4.5 'cooked' Claude and OpenAI; the video is vibe-testing, not formal benchmarks"
+  ],
+  "whyItMatters": "Grok 4.5's coding showing (and a Cursor tie-in) is competitive intel for where xAI stands against the Claude models you build on.",
+  "topics": ["model-releases", "evals"],
+  "people": ["Wes Roth"],
+  "companies": ["xAI"]
+}

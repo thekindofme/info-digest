@@ -1,0 +1,30 @@
+{
+  "id": "8337a3c409e7",
+  "sourceId": "blog-ai-hero",
+  "sourceType": "blog",
+  "sourceName": "AI Hero (Matt Pocock)",
+  "title": "The /grill-me Skill",
+  "url": "https://www.aihero.dev/skills-grill-me",
+  "published": "2026-07-08T11:13:02.000Z",
+  "durationSec": null,
+  "description": "A guide to Matt Pocock's grill-me skill for resolving design decisions before implementation.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.705Z",
+  "summary": "The /grill-me skill interviews you about a plan one question at a time, each with a recommended answer, until the design decision tree is resolved; it reads the codebase instead of asking about things already answered there. Pocock now positions it as the lighter interview option — for planning workflows he recommends starting with domain-model (domain-model → to-prd → to-issues → tdd) and /grill-with-docs for coding alignment.",
+  "keyPoints": [
+    "Asks one question at a time with a suggested answer until the decision tree is resolved",
+    "Explores the codebase rather than making the user re-explain what is already documented",
+    "Use it for pushback before committing to data models, API designs, or PRDs; domain-model is now his preferred heavier default"
+  ],
+  "whyItMatters": "A cheap way to force out interlocking design decisions before agents start building — useful ahead of taskboard-style phase work.",
+  "topics": [
+    "skills-and-harnesses",
+    "agentic-coding"
+  ],
+  "people": [
+    "Matt Pocock"
+  ],
+  "companies": []
+}

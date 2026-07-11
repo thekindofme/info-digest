@@ -1,0 +1,31 @@
+{
+  "id": "de4ab49ba79c",
+  "sourceId": "yt-primeagen",
+  "sourceType": "youtube",
+  "sourceName": "ThePrimeTimeagen",
+  "title": "4 words triggered a war",
+  "url": "https://www.youtube.com/watch?v=k13q6ecZLrw",
+  "published": "2026-07-09T13:00:09.000Z",
+  "durationSec": 903,
+  "description": "Having trouble finding the right developer for your team? Get a 7-day free trial + $1,500 off with The Prime’s discount:  https://trm.sh/g2i\n\nSources:\n\n- https://x.com/mitchellh/status/2072738025344565262?s=20\n\nTopics Covered:\n\n- Agentic Engineering\n- Reading Code in 2026\n- Loop Talk\n- Are we Doomed?\n\nhttps://twitch.tv/ThePrimeagen - I Stream on Twitch\n\nhttps://twitter.com/terminaldotshop - Want to order coffee over SSH?\nssh terminal.shop\n\nBecome Backend Dev: https://boot.dev/prime\n(plus i make courses for them)\n\nThis is also the best way to support me is to support yourself becoming a better backend engineer.\n\nGreat News?  Want me to research and create video????: https://www.reddit.com/r/ThePrimeagen\n\n#theprimeagen #programming #computerscience #ai #chatgippty #terminaldotshop",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.766Z",
+  "summary": "Fifteen-minute reaction video to a four-word post by Mitchell Hashimoto that set off a dev-community argument. Per the description, topics are agentic engineering, reading code in 2026, 'loop talk', and whether developers are doomed. Transcript unavailable, so this is title/description-based — the actual four words and Prime's specific arguments couldn't be extracted.",
+  "keyPoints": [
+    "Sparked by a Mitchell Hashimoto post on X; the four-word statement triggered a debate about agentic engineering",
+    "Covers 'reading code in 2026' and 'are we doomed', per the description",
+    "Transcript unavailable; Prime's actual arguments not extractable"
+  ],
+  "whyItMatters": "Tracks the live debate over whether engineers still read code in agentic workflows — adjacent to your review and routing practices.",
+  "topics": [
+    "agentic-coding",
+    "engineering-practice"
+  ],
+  "people": [
+    "ThePrimeagen",
+    "Mitchell Hashimoto"
+  ],
+  "companies": []
+}

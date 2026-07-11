@@ -1,0 +1,32 @@
+{
+  "id": "33f596b1fc08",
+  "sourceId": "blog-simon-willison",
+  "sourceType": "blog",
+  "sourceName": "Simon Willison",
+  "title": "Introducing GPT‑Live",
+  "url": "https://simonwillison.net/2026/Jul/8/introducing-gptlive",
+  "published": "2026-07-08T23:20:48.000Z",
+  "durationSec": null,
+  "description": "<p><strong><a href=\"https://openai.com/index/introducing-gpt-live/\">Introducing GPT‑Live</a></strong></p>\nOpenAI <em>finally</em> upgraded the model used by ChatGPT voice mode!</p>\n<p>I've had preview access for a few weeks in the iPhone app, and the new model is very impressive. It also has the ability to spin off harder tasks to GPT-5.5:</p>\n<blockquote>\n<p>For questions that require web search, deeper reasoning, or more complex work, it delegates to our latest frontier model behind the scenes and brings the result back into the conversation when it’s ready. While it works, GPT‑Live can keep talking with you and maintain the flow of conversation. At launch, GPT‑Live will use GPT‑5.5 in the background. As we release new frontier models, we’ll continuously update the model used by GPT‑Live.</p>\n</blockquote>\n<p>The previous voice mode in the ChatGPT app was based on a GPT-4o era model, with a knowledge cut-off some time in 2024. I had mostly stopped using voice mode because the age and relative weakness of the model greatly limited how useful it was as a brainstorming partner.</p>\n<p>During the preview period I encountered a pretty obscure bug: the model was interrupting me to laugh at things I said, which weren't even intended as jokes! It felt rude and condescending - I reported it to OpenAI and as far as I can tell they made some tweaks and it's now less likely to happen.</p>\n<p>From looking back at my transcripts I think it was this bit that triggered the interrupting laugh:</p>\n<blockquote>\n<p>so where are the owls when they're not, like before dusk? The owls exist, right? Are they hiding in holes? Where are they hiding?</p>\n</blockquote>\n<p>My longest conversation with the new model has been a full hour while walking the dog (and <a href=\"https://simonwillison.net/elsewhere/sighting/\">taking photos of pelicans</a>). I have not yet managed to take a photo of an owl.\n\n    <p><small></small>Via <a href=\"https://news.ycombinator.com/item?id=48834405\">Hacker News<…",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.744Z",
+  "summary": "OpenAI replaced ChatGPT voice mode's GPT-4o-era model with GPT-Live, which hands harder questions (web search, deeper reasoning) to GPT-5.5 in the background while keeping the spoken conversation flowing, then merges the result back in. Willison, after weeks of preview access, calls it very impressive — he'd abandoned old voice mode over its 2024 cutoff and weakness — and recounts a bug where the model interrupted to laugh at things that weren't jokes, tweaked after he reported it.",
+  "keyPoints": [
+    "GPT-Live delegates hard tasks to GPT-5.5 in the background while continuing to talk; OpenAI will keep swapping in newer frontier models",
+    "Previous voice mode was GPT-4o-era with a 2024 knowledge cutoff, which Willison says made it nearly useless for brainstorming",
+    "Preview bug: the model interrupted him to laugh at non-jokes — 'rude and condescending' — mitigated after he reported it to OpenAI"
+  ],
+  "whyItMatters": "Fast model talking while a frontier model works in the background is the same cheap-router architecture you're building for code tasks.",
+  "topics": [
+    "ai-products",
+    "model-releases"
+  ],
+  "people": [
+    "Simon Willison"
+  ],
+  "companies": [
+    "OpenAI"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "a197fd47f592",
+  "sourceId": "yt-theo",
+  "sourceType": "youtube",
+  "sourceName": "Theo (t3.gg)",
+  "title": "Why Can't We Commit .env Files?",
+  "url": "https://www.youtube.com/shorts/vgdpLKxS8dY",
+  "published": "2026-07-07T16:00:14.000Z",
+  "durationSec": 22,
+  "description": "This question sounds really stupid until you think about it. It's not that we shouldn't be careful with our .env files but rather why do we have to build an entire separate system to share them within a team?\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏\n\n#ai #coding #programming",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "summary": "22-second short posing one question: given how careful teams already are with .env files, why does sharing them within a team require building an entire separate system? Theo frames it as a tooling gap rather than advocacy for committing secrets. Content is a single provocation; no transcript available, summary based on the description.",
+  "keyPoints": [
+    "The question isn't whether to be careful with .env files — it's why team-sharing them requires an entire separate system",
+    "Framed as a developer-tooling gap around secrets distribution, not a call to commit secrets to git"
+  ],
+  "whyItMatters": "Secrets distribution is a recurring friction point in team repos and agent environments; worth noting the gap Theo is pointing at.",
+  "topics": ["engineering-practice"],
+  "people": ["Theo Browne"],
+  "companies": [],
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.729Z"
+}

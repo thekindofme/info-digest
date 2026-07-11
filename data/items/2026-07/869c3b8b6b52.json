@@ -1,0 +1,32 @@
+{
+  "id": "869c3b8b6b52",
+  "sourceId": "yt-pragmatic-engineer",
+  "sourceType": "youtube",
+  "sourceName": "The Pragmatic Engineer",
+  "title": "Dario is wrong about software engineering",
+  "url": "https://www.youtube.com/shorts/xFzFUW7Cs1I",
+  "published": "2026-07-07T16:00:15.000Z",
+  "durationSec": 51,
+  "description": "With @KentLBeck creator of Extreme Programming & TDD, co-author of the Agile Manifesto. \n\nSee the full episode on The Pragmatic Engineer Podcast",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.954Z",
+  "summary": "(Title/description-based; 51-second short with no transcript — content is thin.) A clip from The Pragmatic Engineer Podcast in which Kent Beck, creator of Extreme Programming and TDD and Agile Manifesto co-author, pushes back on Dario Amodei's claims about AI and software engineering. The specific argument is not recoverable from the clip metadata; the full episode carries the substance.",
+  "keyPoints": [
+    "Kent Beck disputes Dario Amodei's position on where AI takes software engineering",
+    "Clip from a full Pragmatic Engineer Podcast episode with Gergely Orosz"
+  ],
+  "whyItMatters": "Beck is the most credible practitioner voice countering lab-CEO timelines on AI replacing engineers — the full episode may be worth queueing.",
+  "topics": [
+    "engineering-practice",
+    "ai-policy"
+  ],
+  "people": [
+    "Kent Beck",
+    "Gergely Orosz"
+  ],
+  "companies": [
+    "Anthropic"
+  ]
+}

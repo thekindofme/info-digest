@@ -1,0 +1,32 @@
+{
+  "id": "51402d881c64",
+  "sourceId": "yt-ai-engineer",
+  "sourceType": "youtube",
+  "sourceName": "AI Engineer",
+  "title": "Everything we knew about software has changed — Theo Browne, @t3dotgg ​",
+  "url": "https://www.youtube.com/watch?v=xUnRQ9vLXxo",
+  "published": "2026-07-08T19:59:33.000Z",
+  "durationSec": 961,
+  "description": "For the closing keynote of AIEWF2026, Theo provokes you to think wider, not just bigger.\n\nIn this keynote from the AI Engineer World's Fair, developer and YouTuber Theo Browne (@t3dotgg) argues that the rapid evolution of AI models—moving from tool-calling (Sonnet 3.5) to long-running task execution (Opus 4.5) and now orchestration (Mythos)—requires software engineers to fundamentally change how they build products.\n\nKey Themes:\nRejecting Skeuomorphism: Browne compares the current state of software development to the design shift in iOS 7, urging developers to move away from legacy mental models and tools (like Git or terminal-centric workflows) that prioritize familiarity over actual utility (6:08 - 8:32).\nThe New Tier System: Traditional categorizations of \"side project,\" \"startup,\" and \"too big\" have shifted. He highlights that tasks once requiring a dedicated startup can now be managed by simple automated systems, such as a Markdown file running on a cron job (10:33 - 12:20).\nThinking Bigger: Rather than just building depth in a narrow feature set, Browne encourages builders to cover a wider spectrum of product functionality. Because AI agents can now handle significant parts of implementation, it is becoming viable for smaller teams to build products that compete with industry giants like AWS or Salesforce by architecting them for extensibility (13:12 - 15:30).\n\nTakeaway: The barrier to entry for building complex, wide-reaching platforms has collapsed. Engineers should stop limiting themselves by legacy constraints and start building much more ambitious projects.\n\nTimestamps\n0:00 – Introduction and the \"AI psychosis\" experience\n0:50 – Evolution of AI models: Sonnet 3.5, Opus 4.5, and Mythos\n3:04 – The imperative to \"go bigger\" and push model capabilities\n3:35 – Overcoming legacy constraints and developer habits\n6:08 – Moving past our \"skeuomorphic\" phase in software development\n9:30 – Personal project evolution: side projects, startups, and the \"Markdown tier\"…",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.847Z",
+  "summary": "AIEWF 2026 closing keynote. Theo argues model evolution — tool-calling (Sonnet 3.5) to long-running tasks (Opus 4.5) to orchestration (Mythos) — demands dropping 'skeuomorphic' habits like Git- and terminal-centric workflows, comparing the moment to iOS 7's design reset. The side-project/startup/too-big tiering has collapsed: tasks that once needed a startup now run as 'a Markdown file on a cron job', and small teams can build wide, extensible products competing with AWS or Salesforce. Summarized from the detailed video description; transcript unavailable.",
+  "keyPoints": [
+    "Model eras: Sonnet 3.5 (tool-calling) → Opus 4.5 (long-running tasks) → Mythos (orchestration)",
+    "Software is in its 'skeuomorphic phase' — clinging to Git/terminal workflows for familiarity over utility",
+    "'Markdown tier': jobs that once required a dedicated startup now run as a Markdown file on a cron job",
+    "Go wider, not deeper: agents absorb implementation cost, so small teams can build AWS/Salesforce-scale surface area if architected for extensibility"
+  ],
+  "whyItMatters": "Endorses exactly your pattern — cron-driven Markdown/skill automations — and argues for widening product scope since agents absorb implementation.",
+  "topics": [
+    "agentic-coding",
+    "agents",
+    "ai-products"
+  ],
+  "people": [
+    "Theo Browne"
+  ],
+  "companies": []
+}

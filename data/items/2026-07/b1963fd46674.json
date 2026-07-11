@@ -1,0 +1,32 @@
+{
+  "id": "b1963fd46674",
+  "sourceId": "yt-r-amjad",
+  "sourceType": "youtube",
+  "sourceName": "Amjad Masad (channel)",
+  "title": "I Spent a Day With Anthropic Engineers. Here's Their REAL Workflow.",
+  "url": "https://www.youtube.com/watch?v=hMgB1bjkI7o",
+  "published": "2026-07-05T04:46:52.000Z",
+  "durationSec": 1232,
+  "description": "🚀 Become a top 1% agentic coder: https://www.agentengineer.pro/?utm_source=youtube&utm_campaign=hMgB1bjkI7o\n\nStay ahead with my newsletter 👉 https://www.agentengineer.pro/newsletter?utm_source=youtube&utm_campaign=hMgB1bjkI7o\n\nTo avoid bias, I've never accepted sponsor; my videos are made possible by my own products...\n\n—— MY CLASSES ——\n\n🚀 Become a top 1% agentic coder: https://www.agentengineer.pro/?utm_source=youtube&utm_campaign=hMgB1bjkI7o\n\n—— MY APPS ——\n\n💬 AgentStack, build AI agents for customer support: https://www.agentstack.build/?utm_source=youtube&utm_campaign=hMgB1bjkI7o\n\n🎙️ HyperWhisper, write 5x faster with your voice on MacOS & Windows:\n- https://www.hyperwhisper.com/?utm_source=youtube&utm_campaign=hMgB1bjkI7o\n- https://github.com/ray-amjad/hyperwhisper-app\n- 100% FREE & OPEN SOURCE\n\n📲 Tensor AI, never miss the AI News:\n- on iOS: https://apps.apple.com/us/app/ai-news-tensor-ai/id6746403746\n- on Android: https://play.google.com/store/apps/details?id=app.tensorai.tensorai\n- 100% FREE\n\n📹 VidTempla, let AI agents manage your YouTube channel: http://vidtempla.com/?utm_source=youtube&utm_campaign=hMgB1bjkI7o\n- OPEN SOURCE\n\n—————\n\nCONNECT WITH ME\n🐦 X: https://x.com/@theramjad\n👥 LinkedIn: https://www.linkedin.com/in/rayamjad/\n📸 Instagram: https://www.instagram.com/theramjad/\n🌍 My website/blog: https://www.rayamjad.com/\n\n—————\n\n00:00 - Intro\n00:28 - Four Futures\n01:52 - Transcript Vault\n02:51 - The Class\n03:35 - Spec Frameworks\n04:47 - Map vs Territory\n05:32 - Raw Fable 5\n06:24 - Verification Environments\n09:11 - Loopy AI Class\n09:44 - Code Review Loop\n12:23 - Loopify Everything\n14:34 - Codex Chronicle\n15:40 - Junior vs Senior\n17:23 - Seed Thinking\n20:21 - Outro",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.367Z",
+  "summary": "The creator (Ray Amjad — not Replit's Amjad Masad) recounts spending a day with Anthropic engineers and distills their claimed workflow. Chapters cover spec frameworks, 'map vs territory,' running raw Fable 5, building verification environments, a code-review loop, 'loopify everything,' junior-vs-senior differences, and 'seed thinking.' Transcript unavailable, so this is based on the description and chapter list, which are padded with heavy self-promotion for the creator's courses and apps.",
+  "keyPoints": [
+    "Claimed Anthropic-engineer workflow themes: spec frameworks, verification environments, code-review loops, 'loopify everything'",
+    "Chapters contrast junior vs senior agent use and pitch 'seed thinking' for kicking off agent work",
+    "Description is dominated by promotion for the creator's paid course and apps; treat claims about Anthropic's internal workflow with caution"
+  ],
+  "whyItMatters": "Verification environments and review loops echo your own workflow, but this is a creator video, not Anthropic — source claims carefully.",
+  "topics": [
+    "agentic-coding",
+    "engineering-practice"
+  ],
+  "people": [
+    "Ray Amjad"
+  ],
+  "companies": [
+    "Anthropic"
+  ]
+}

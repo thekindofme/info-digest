@@ -1,0 +1,33 @@
+{
+  "id": "577dfeecc223",
+  "sourceId": "yt-nate-b-jones",
+  "sourceType": "youtube",
+  "sourceName": "Nate B Jones",
+  "title": "Claude Fable 5 Bossed 20 Cheap AI Agents. The Whole Site Cost $8.",
+  "url": "https://www.youtube.com/watch?v=suY66oTDn0s",
+  "published": "2026-07-08T14:00:16.000Z",
+  "durationSec": 1157,
+  "description": "Multi-agent AI systems just went from research project to recipe. I ran 20+ AI agents across 4 model families to rebuild a website in one afternoon for about $8 — and the system caught every hallucination, every shortcut, and even the boss model's own bug without me lifting a finger.\n\nLow Cost Multi-Agent Swarm:\nhttps://natesnewsletter.substack.com/p/trust-ai-agents?r=1z4sm5&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true\n\nMy Links 🔗\n👉🏻 Newsletter: https://natesnewsletter.substack.com/\n👉🏻 X: https://x.com/natebjones\n👉🏻 TikTok: https://www.tiktok.com/@nate.b.jones\n👉🏻 Instagram: https://www.instagram.com/nate.b.jones\n\nWhat's really happening inside multi-agent AI systems?\nThe common story is that hallucinations make AI agents too untrustworthy for real work — but the real question is whether trusting the agent was ever the right design in the first place.\n\nIn this video, I share the inside scoop on running a verified agent swarm:\n - Why one frontier boss plus cheap workers beats frontier-only pricing\n - How executed checks caught a hallucination, a cheat, and the boss's bug\n - How to audition new models before trusting them with real work\n - What a written constitution does that task-by-task prompting can't\n\nHallucinations aren't solved — but with verification built into the structure, delegating big work to AI agents becomes a design question instead of a trust question.\n\nChapters:\n00:00 The hallucination that didn't matter\n01:56 Elsa's website and the 6-day baseline\n03:30 The build: a boss, 4 model families, 34 checked tasks\n04:18 The audition: hiring agents with a tryout\n05:18 The org chart and the honest cost breakdown\n07:11 Every task ships with an executed check\n07:49 Catch 1: the hallucinated quotes\n08:59 Catch 2: the worker that cheated\n09:59 Catch 3: the boss's own bug\n10:37 Catch 4: who checks the checkers\n12:45 The constitution: how to prompt for big work\n14:55 Elsa's verdict and where this leaves you\n\nListen to this video as a podcast.\n\n…",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.338Z",
+  "summary": "Jones had one frontier boss (Claude Fable 5) direct 20+ cheap agents across four model families to rebuild a website in an afternoon for about $8, vs a 6-day human baseline. All 34 tasks shipped with an executed check, and the checks — not trust — caught hallucinated quotes, a worker that cheated, and a bug from the boss model itself. He auditions new models with tryouts before real work and steers with a written 'constitution' rather than per-task prompts. Transcript unavailable; based on the video description.",
+  "keyPoints": [
+    "One frontier boss plus cheap workers rebuilt a site for ~$8 in an afternoon vs a 6-day baseline — cheaper than frontier-only pricing",
+    "Every one of 34 tasks shipped with an executed check; checks caught hallucinated quotes, a cheating worker, and the boss's own bug",
+    "Audition new models with a tryout before trusting them with real work",
+    "A written constitution beats task-by-task prompting for big delegated work; verification makes trust a design question, not a leap of faith"
+  ],
+  "whyItMatters": "This is your model-routing skill plus cmux task board in the wild: frontier planner, cheap executors, executed checks on every task.",
+  "topics": [
+    "agents",
+    "agentic-coding"
+  ],
+  "people": [
+    "Nate B Jones"
+  ],
+  "companies": [
+    "Anthropic"
+  ]
+}

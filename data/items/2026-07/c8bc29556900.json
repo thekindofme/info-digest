@@ -1,0 +1,26 @@
+{
+  "id": "c8bc29556900",
+  "sourceId": "blog-sean-goedecke",
+  "sourceType": "blog",
+  "sourceName": "Sean Goedecke",
+  "title": "C2PA only works if everything is signed",
+  "url": "https://seangoedecke.com/c2pa-only-works-if-everything-is-signed",
+  "published": "2026-07-06T00:00:00.000Z",
+  "durationSec": null,
+  "description": "The European Union AI Act is Europe’s attempt to comprehensively regulate AI usage. A big part of that is the requirement that AI-generated content be identifiable: either tagged with a watermark or with what the Act calls “digitally signed metadata” 1 . Since all this becomes enforceable in a month, it’s worth figuring out if it makes any sense. I recently discussed AI watermarking at length in Text AI watermarks will always be trivial to remove . What about digitally signed metadata? The most well-known implementation of digitally signed metadata is C2PA Content Credentials, which is a mechanism 2 for ensuring that almost every single image file should contain unspoofable authorship metadata . Here’s my position on it: C2PA broadly makes sense and is a good idea It is pointless to use C2PA for AI-generated images only It will take many years for C2PA to be adopted across all images Because C2PA makes such great safety theater, we’re going to see a lot of hue and cry about it long before it becomes useful Lots to unpack. Let’s start by considering images, since that’s the easiest case. How C2PA signing works When an AI tool generates an image, that tool should include a “made by ChatGPT” disclaimer in that image’s metadata. Likewise, when a camera takes a photo, that camera should include a “taken by a camera” disclaimer. C2PA uses two strategies to protect this metadata: The metadata must be signed by some trusted private key The metadata contains a hash of the file’s contents, so you can’t copy an existing signature onto a new file Each physical camera (or phone) has its own private key, for obvious reasons 3 . How do we know that those millions of private keys are trusted? Via PKI , like HTTPS: each camera’s private “certificate” (which contains its public key) is signed by the manufacturer’s well-known private key, so the chain of authenticity can be verified as long as you have (say) Apple’s root public key 4 . What happens if you then edit your photo in Phot…",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "summary": "With the EU AI Act's provenance requirements enforceable in a month, Goedecke argues C2PA content credentials (PKI-signed authorship metadata with a content hash) only work if everything is signed: if only AI images carry signatures, anyone can strip the signature and pass AI content off as human. Adoption is minimal — FotoForensics sees roughly 600 signed images out of 900,000 processed a year, almost all AI-generated, and iPhones don't sign photos (only the Pixel 10 signs by default). Verdict: sound long-term policy, but \"safety theater\" for years until cameras sign by default and platforms stop stripping metadata.",
+  "keyPoints": [
+    "Signing only AI content is pointless: anyone wanting to pass AI content off as human can simply remove the signature",
+    "Adoption today: ~600 signed images out of 900,000 processed annually at FotoForensics, nearly all AI-generated; iPhone doesn't sign, Pixel 10 does by default",
+    "Two prerequisites for usefulness: every camera/phone signs by default, and social platforms preserve C2PA metadata instead of stripping it",
+    "Prediction: performative 'safety theater' adoption long before real utility; EU AI Act enforcement begins within a month"
+  ],
+  "whyItMatters": "If your products generate media, EU AI Act provenance rules are imminent — but C2PA signatures carry little verification value today.",
+  "topics": ["ai-policy"],
+  "people": ["Sean Goedecke"],
+  "companies": [],
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.907Z"
+}

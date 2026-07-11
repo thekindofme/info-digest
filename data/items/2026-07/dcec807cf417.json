@@ -1,0 +1,31 @@
+{
+  "id": "dcec807cf417",
+  "sourceId": "yt-ai-engineer",
+  "sourceType": "youtube",
+  "sourceName": "AI Engineer",
+  "title": "Building an ACP-Compatible Agent Live — Bennet Fenner, Zed",
+  "url": "https://www.youtube.com/watch?v=HsxQICTLF84",
+  "published": "2026-07-08T12:00:07.000Z",
+  "durationSec": 1099,
+  "description": "In this session, we'll be building a coding agent that implements ACP — covering protocol design, session lifecycle management, and handling tool calls. The session ends with a live demo of the finished agent running inside Zed, showing what ACP looks like in practice from both sides of the protocol.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.847Z",
+  "summary": "An AI Engineer conference session in which Zed's Bennet Fenner live-builds a coding agent that implements ACP (Agent Client Protocol), covering protocol design, session lifecycle management, and tool-call handling, and ends with a live demo of the finished agent running inside Zed to show both sides of the protocol. Transcript unavailable, so this is based on the session description; no further specifics captured.",
+  "keyPoints": [
+    "Live implementation of an ACP-compatible coding agent: protocol design, session lifecycle, and tool-call handling",
+    "Demo runs the finished agent inside Zed, showing what ACP looks like from both the client and agent sides"
+  ],
+  "whyItMatters": "ACP is the emerging standard for plugging agents into editors — relevant if cmux agents should surface inside clients like Zed.",
+  "topics": [
+    "agents",
+    "agentic-coding"
+  ],
+  "people": [
+    "Bennet Fenner"
+  ],
+  "companies": [
+    "Zed"
+  ]
+}

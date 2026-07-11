@@ -1,0 +1,31 @@
+{
+  "id": "b7959d6ec7a6",
+  "sourceId": "yt-ai-engineer",
+  "sourceType": "youtube",
+  "sourceName": "AI Engineer",
+  "title": "Your coding agent doesn't always follow your rules — Talha Sheikh, Checkout.com",
+  "url": "https://www.youtube.com/watch?v=MpZzWMdmQCE",
+  "published": "2026-07-08T08:31:41.000Z",
+  "durationSec": 607,
+  "description": "Your coding agent doesn't always follow your rules. An agent harness makes sure it does, in real-time, every time.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.847Z",
+  "summary": "(Title/description-based; no transcript available and the description is thin.) A ~10-minute AI Engineer talk by Talha Sheikh of Checkout.com arguing that coding agents do not reliably follow rules files, and that an agent harness should enforce rules in real time on every run rather than relying on the agent to remember instructions. Specific techniques from the talk are not available without the transcript.",
+  "keyPoints": [
+    "Premise: rules files (CLAUDE.md-style instructions) are followed inconsistently by coding agents",
+    "Proposed fix: a harness layer that enforces rules in real time, every run, instead of trusting instruction-following"
+  ],
+  "whyItMatters": "Validates the hooks-over-prompts approach — enforcement in the harness, not the prompt — which is how you already configure Claude Code.",
+  "topics": [
+    "skills-and-harnesses",
+    "agentic-coding"
+  ],
+  "people": [
+    "Talha Sheikh"
+  ],
+  "companies": [
+    "Checkout.com"
+  ]
+}

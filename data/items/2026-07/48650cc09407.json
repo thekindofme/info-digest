@@ -1,0 +1,30 @@
+{
+  "id": "48650cc09407",
+  "sourceId": "blog-ai-hero",
+  "sourceType": "blog",
+  "sourceName": "AI Hero (Matt Pocock)",
+  "title": "The /tdd Skill",
+  "url": "https://www.aihero.dev/skills-tdd",
+  "published": "2026-07-06T15:19:07.000Z",
+  "durationSec": null,
+  "description": "A guide to Matt Pocock's tdd skill for implementing features one behavior at a time.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.704Z",
+  "summary": "Pocock's /tdd skill drives implementation through strict red-green cycles: one failing test, minimal code to pass, repeat — the first cycle a tracer bullet proving end-to-end wiring. Its rules for durable tests: target public interfaces so tests read like specs and survive refactors, and derive expected values from independent sources rather than recomputing the implementation's own logic, which avoids tautological tests. Refactoring happens only on green; if behavior is undefined, run /to-spec first.",
+  "keyPoints": [
+    "Vertical slices: one test, minimal code to pass, next test — first cycle is a tracer bullet proving end-to-end flow",
+    "Expected values come from independent sources (specs, literals), never from recomputing implementation logic",
+    "Tests target public interfaces and read like specifications, so they survive refactors; refactor only on green"
+  ],
+  "whyItMatters": "The tautological-test rule fixes a common failure mode in agent-written tests — worth folding into your skills.",
+  "topics": [
+    "skills-and-harnesses",
+    "engineering-practice"
+  ],
+  "people": [
+    "Matt Pocock"
+  ],
+  "companies": []
+}

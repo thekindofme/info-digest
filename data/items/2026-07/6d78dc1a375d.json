@@ -1,0 +1,31 @@
+{
+  "id": "6d78dc1a375d",
+  "sourceId": "yt-data-driven-nyc",
+  "sourceType": "youtube",
+  "sourceName": "Data Driven NYC",
+  "title": "The Agentic Commerce Spectrum #ai #podcast",
+  "url": "https://www.youtube.com/shorts/ZgHpuJ0nTNk",
+  "published": "2026-07-10T16:00:27.000Z",
+  "durationSec": 37,
+  "description": "Watch the Full Episode with Emily Sands",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.278Z",
+  "summary": "A 37-second teaser clip from a Data Driven NYC conversation with Emily Sands: a year ago agents-as-buyers was hypothetical; now real infrastructure is deployed with companies building on it. She sketches a spectrum from agents autonomously discovering, deciding, and transacting with no human in the loop, to humans asking an AI service for product advice and getting an answer that increasingly ships with a buy button. Thin clip — one framing, no specifics.",
+  "keyPoints": [
+    "Agentic commerce moved from hypothetical to deployed infrastructure with real companies building on it in about a year",
+    "The spectrum runs from fully autonomous agent purchases (no human in the loop) to AI answers that come with a buy button attached"
+  ],
+  "whyItMatters": "The buy-button-in-AI-answers end of the spectrum is arriving first — relevant if my products ever sit inside an AI answer surface.",
+  "topics": [
+    "agents",
+    "ai-business"
+  ],
+  "people": [
+    "Emily Sands"
+  ],
+  "companies": [
+    "Stripe"
+  ]
+}

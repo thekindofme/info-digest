@@ -1,0 +1,23 @@
+{
+  "id": "c92d291a1b06",
+  "sourceId": "yt-how-i-ai",
+  "sourceType": "youtube",
+  "sourceName": "How I AI (Claire Vo)",
+  "title": "Stop prompting your AI agents. Start managing them.",
+  "url": "https://www.youtube.com/shorts/h4xKrMnzsow",
+  "published": "2026-07-08T12:15:39.000Z",
+  "durationSec": 51,
+  "description": "The shift from \"agent prompter\" to \"agent manager\" is the unlock most people are still missing.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.113Z",
+  "summary": "51-second short making one claim: the productivity unlock most people miss is shifting from 'agent prompter' — hand-crafting each request — to 'agent manager', treating agents like reports you delegate to and supervise. Content is thin; only the one-line description was available, no transcript.",
+  "keyPoints": [
+    "The unlock is moving from 'agent prompter' to 'agent manager' — delegation and supervision over per-task prompting"
+  ],
+  "whyItMatters": "Matches the operating model behind your task-board and model-routing work: manage fleets of agents rather than prompt them one at a time.",
+  "topics": ["agents"],
+  "people": ["Claire Vo"],
+  "companies": []
+}

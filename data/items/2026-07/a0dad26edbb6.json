@@ -1,0 +1,16 @@
+{
+  "id": "a0dad26edbb6",
+  "sourceId": "yt-lennys-podcast",
+  "sourceType": "youtube",
+  "sourceName": "Lenny's Podcast",
+  "title": "How Codex learnt to edit videos",
+  "url": "https://www.youtube.com/shorts/MBQLYAWhlO4",
+  "published": "2026-07-05T11:00:31.000Z",
+  "durationSec": 42,
+  "description": "#codex #chatgpt #openai #ai",
+  "discoveredVia": "feed",
+  "status": "skipped",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.231Z",
+  "skipReason": "42-second short with no transcript and a hashtag-only description; no substance available to summarize"
+}

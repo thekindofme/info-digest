@@ -1,0 +1,26 @@
+{
+  "id": "c64b740a5686",
+  "sourceId": "blog-ai-hero",
+  "sourceType": "blog",
+  "sourceName": "AI Hero (Matt Pocock)",
+  "title": "AI Skills for Real Engineers",
+  "url": "https://www.aihero.dev/skills-catalog",
+  "published": "2026-07-06T16:04:48.000Z",
+  "durationSec": null,
+  "description": "A practical skill system for engineers who want to use AI without giving up their standards.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "summary": "Landing page for Pocock's open-source skills catalog: focused, repeatable workflows for Claude agents stored as markdown files in ~/.claude, installed in one command (npx skills add mattpocock/skills -y -g; drop -g for per-project). The pitch: skills encode \"the exact moves I'd make for a given problem so the agent runs them the same way I would, every time\" — covering workflows like interrogating vague specs, domain modeling, PRD writing, backlog breakdown, and test-driving features. Overview page only; individual skills are documented separately.",
+  "keyPoints": [
+    "Install the full catalog with: npx skills add mattpocock/skills -y -g",
+    "Skills are markdown workflows in ~/.claude — \"how I keep my taste and standards intact while the agent does the work\"",
+    "Covers spec interrogation, domain modeling, PRD writing, backlog breakdown, and test-driving features",
+    "Open source at github.com/mattpocock/skills, accepting community contributions"
+  ],
+  "whyItMatters": "An installable public skills catalog to borrow patterns from — directly comparable to the skills you're building for Claude Code.",
+  "topics": ["skills-and-harnesses", "agentic-coding"],
+  "people": ["Matt Pocock"],
+  "companies": [],
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.700Z"
+}

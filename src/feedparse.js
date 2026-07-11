@@ -3,11 +3,26 @@ import { XMLParser } from 'fast-xml-parser';
 const parser = new XMLParser({
   ignoreAttributes: false,
   attributeNamePrefix: '@_',
-  // Feeds mix namespaces; keep prefixes as-is and look up both forms.
+  // Entity handling is done ourselves in decodeEntities — the built-in processor
+  // hits its expansion-limit guard on big real-world feeds (Simon Willison, HN).
+  processEntities: false,
 });
 
 const asArray = (x) => (x == null ? [] : Array.isArray(x) ? x : [x]);
-const text = (x) => (x == null ? null : typeof x === 'object' ? (x['#text'] ?? null) : String(x));
+const text = (x) => {
+  const v = x == null ? null : typeof x === 'object' ? (x['#text'] ?? null) : String(x);
+  return v == null ? null : decodeEntities(String(v));
+};
+
+/** Decode standard XML/HTML entities + numeric refs. Applied to every text/attr we read. */
+export function decodeEntities(s) {
+  return String(s)
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+    .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
+    .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
+    .replace(/&apos;/g, "'").replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&');
+}
 
 /**
  * Parse an RSS 2.0 / Atom / YouTube feed XML string into normalized entries:
@@ -29,7 +44,7 @@ export function parseFeed(xml) {
 function parseAtomEntry(e) {
   const links = asArray(e.link);
   const alt = links.find((l) => l['@_rel'] === 'alternate' || !l['@_rel']);
-  const url = alt?.['@_href'] ?? text(e.link) ?? null;
+  const url = alt?.['@_href'] != null ? decodeEntities(alt['@_href']) : text(e.link);
   const title = text(e.title);
   if (!title || !url) return null;
   const published = toIso(text(e.published) ?? text(e.updated));
@@ -50,7 +65,8 @@ function parseAtomEntry(e) {
 
 function parseRssItem(i) {
   const title = text(i.title);
-  const url = text(i.link) ?? asArray(i.link).map((l) => l['@_href']).find(Boolean) ?? null;
+  const rawHref = asArray(i.link).map((l) => l?.['@_href']).find(Boolean);
+  const url = text(i.link) ?? (rawHref ? decodeEntities(rawHref) : null);
   if (!title || !url) return null;
   const published = toIso(text(i.pubDate) ?? text(i['dc:date']));
   const durationSec = parseItunesDuration(text(i['itunes:duration']));

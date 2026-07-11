@@ -1,0 +1,31 @@
+{
+  "id": "e757be508273",
+  "sourceId": "blog-ai-hero",
+  "sourceType": "blog",
+  "sourceName": "AI Hero (Matt Pocock)",
+  "title": "The /wayfinder Skill",
+  "url": "https://www.aihero.dev/skills-wayfinder",
+  "published": "2026-07-08T15:28:41.000Z",
+  "durationSec": null,
+  "description": "",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.700Z",
+  "summary": "/wayfinder targets projects too big for one agent session: it creates a wayfinder:map issue on the tracker with child tickets, each one decision sized to a single session, marked HITL (needs the human) or AFK (agent-only research). Blocking links define a 'frontier' of open unblocked tickets; anticipated-but-vague decisions are 'fog of war'. It produces decisions rather than deliverables, works with GitHub, GitLab, or local markdown trackers, and declines to run if the work is too small to map.",
+  "keyPoints": [
+    "Charts big vague projects as a map of decision tickets on the issue tracker, one decision per agent session",
+    "Tickets tagged HITL vs AFK; blocking links define a frontier of currently workable tickets",
+    "'The map is an index, not a store' — decisions live once and are only linked from the map",
+    "Outputs decisions, not deliverables; the completed map then feeds a spec"
+  ],
+  "whyItMatters": "Nearly the same decomposition model as your cmux Task Board — decision tickets with blocking edges and a workable frontier.",
+  "topics": [
+    "skills-and-harnesses",
+    "agentic-coding"
+  ],
+  "people": [
+    "Matt Pocock"
+  ],
+  "companies": []
+}

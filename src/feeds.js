@@ -25,12 +25,15 @@ export async function resolveYouTubeChannelId(channelUrl, fetchFn = fetch) {
   return extractYouTubeChannelId(html);
 }
 
-/** Pure: pull channelId out of a YouTube channel page's HTML. */
+/** Pure: pull the page's own channelId out of a YouTube channel page's HTML.
+ * Order matters: externalId and the canonical link always refer to THIS channel,
+ * while the first "channelId" occurrence can belong to a featured/related channel. */
 export function extractYouTubeChannelId(html) {
   const m =
-    html.match(/"channelId":"(UC[\w-]{22})"/) ??
+    html.match(/"externalId":"(UC[\w-]{22})"/) ??
+    html.match(/rel="canonical" href="https:\/\/www\.youtube\.com\/channel\/(UC[\w-]{22})"/) ??
     html.match(/channel_id=(UC[\w-]{22})/) ??
-    html.match(/"externalId":"(UC[\w-]{22})"/);
+    html.match(/"channelId":"(UC[\w-]{22})"/);
   return m ? m[1] : null;
 }
 

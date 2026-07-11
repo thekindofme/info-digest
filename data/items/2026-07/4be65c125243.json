@@ -1,0 +1,36 @@
+{
+  "id": "4be65c125243",
+  "sourceId": "yt-lennys-podcast",
+  "sourceType": "youtube",
+  "sourceName": "Lenny's Podcast",
+  "title": "The rise of taste, human authenticity and judgment in an AI world | Adam Mosseri (Head of IG)",
+  "url": "https://www.youtube.com/watch?v=yQ_EWmtfWvQ",
+  "published": "2026-07-09T12:30:32.000Z",
+  "durationSec": 4109,
+  "description": "Adam Mosseri is the Head of Instagram, where he oversees an app used by over 3 billion people. He also leads the team building Threads. Adam has run Instagram for longer than its founders did, after taking over from Kevin Systrom and Mike Krieger in 2018. A designer by training, he spent over 15 years at Meta, starting as a designer on Facebook’s mobile app, rising to lead Facebook’s News Feed, and eventually chosen to lead Instagram. During his tenure, Instagram’s user base has more than tripled.\n\n*In our in-depth conversation, we discuss:*\n1. How the canonical product team structure is changing in 2026, from baker’s-dozen specialist teams to lean pods of four to six generalists\n2. The rise of the “product staff” role—a blending of PM, design, data science, and research into one generalist operator\n3. Why Adam is bullish on designers even as functional boundaries dissolve, and which roles are most at risk\n4. What the Instagram algorithm knows about you, and why it’s only now catching up to what people assumed it knew years ago\n5. Why the rise of AI-generated content is a tailwind for Instagram, and how the company is thinking about creator identity in a synthetic-content world\n6. The two biggest product failures of Adam’s career—Facebook Home and the first version of Reels\n\n*Brought to you by:*\nWorkOS—Make your app enterprise-ready, with SSO, SCIM, RBAC, and more: https://workos.com/lenny\nMercury—Radically different banking, now with Command: https://mercury.com/\n\n*Episode transcript:* https://www.lennysnewsletter.com/p/adam-mosseri-ai-is-a-tailwind-for\n*Archive of all Lenny's Podcast transcripts:* https://www.dropbox.com/scl/fo/yxi4s2w998p1gvtpu4193/AMdNPR8AOw0lMklwtnC0TrQ?rlkey=j06x0nipoti519e0xgm23zsn9&st=ahz0fj11&dl=0\n\n*Where to find Adam Mosseri:*\n• X: https://x.com/mosseri\n• LinkedIn: https://linkedin.com/in/mosseri\n• Instagram: https://www.instagram.com/mosseri\n• Threads: https://www.threads.com/@mosseri\n\n*Where to find Lenny:*\n• Newsletter: https://www.len…",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.227Z",
+  "summary": "(Title/description-based; no transcript available.) Instagram head Adam Mosseri tells Lenny Rachitsky the canonical product team is shifting in 2026 from baker's-dozen specialist teams to lean pods of 4-6 generalists, with a new \"product staff\" role blending PM, design, data science, and research. He is bullish on designers even as functional boundaries dissolve, argues AI-generated content is a tailwind for Instagram (now 3B+ users), and discusses creator identity in a synthetic-content world. He also revisits his two biggest failures: Facebook Home and the first version of Reels.",
+  "keyPoints": [
+    "Product teams shrinking from ~13 specialists to pods of 4-6 generalists; \"product staff\" role merges PM/design/data/research",
+    "Mosseri sees designers as most durable as boundaries dissolve; other specialist roles more at risk",
+    "The Instagram algorithm is only now catching up to what users assumed it knew about them years ago",
+    "AI-generated content framed as a tailwind for Instagram, not a threat; creator identity is the open question",
+    "Named failures: Facebook Home and Reels v1"
+  ],
+  "whyItMatters": "The 4-6 generalist pod with AI leverage is the org shape your agent tooling serves — one person now covers what a specialist team did.",
+  "topics": [
+    "ai-products",
+    "engineering-practice"
+  ],
+  "people": [
+    "Adam Mosseri",
+    "Lenny Rachitsky"
+  ],
+  "companies": [
+    "Meta",
+    "Instagram"
+  ]
+}

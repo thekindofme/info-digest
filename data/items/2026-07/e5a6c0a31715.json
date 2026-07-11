@@ -1,0 +1,25 @@
+{
+  "id": "e5a6c0a31715",
+  "sourceId": "yt-pragmatic-engineer",
+  "sourceType": "youtube",
+  "sourceName": "The Pragmatic Engineer",
+  "title": "The Pragmatic Engineer AMA",
+  "url": "https://www.youtube.com/watch?v=cSIMVYjVF28",
+  "published": "2026-07-08T16:18:51.000Z",
+  "durationSec": 4753,
+  "description": "In this special “ask me anything” episode of Pragmatic Engineer podcast, I am in the hot seat facing questions sent in by subscribers that are read out by guest Volodymyr Giginiak, CTO and cofounder of Wordsmith AI, a legal tech startup (note: I’m an investor).\n\nI tackle your questions on the software industry, AI, hiring, engineering organizations, career growth, the business model of the Pragmatic Engineer, and more. We also discuss where software engineering is headed, and I offer advice on some specific situations. Thanks to everyone who sent questions!\n\n—\nBrought to you by:\n• Antithesis – verify your system’s correctness without human review or traditional integration tests – and avoid bugs or outages https://antithesis.com/pragmatic\n \n—\n*The Pragmatic Engineer deepdives relevant for this episode:*\n• State of the software engineering job market in 2026 https://newsletter.pragmaticengineer.com/p/state-of-the-job-market-2026 \n• The impact of AI on software engineers in 2026: key trends https://newsletter.pragmaticengineer.com/p/the-impact-of-ai-on-software-engineers-2026\n• How 10 tech companies choose the next generation of dev tools https://newsletter.pragmaticengineer.com/p/measuring-ai-dev-tools\n• The reality of tech interviews https://newsletter.pragmaticengineer.com/p/the-reality-of-tech-interviews\n\n—\n*Where to find Gergely Orosz:*\n• X: https://x.com/GergelyOrosz \n• LinkedIn: https://www.linkedin.com/in/gergelyorosz/ \n• Bluesky: https://bsky.app/profile/gergely.pragmaticengineer.com \n• Newsletter and blog: https://www.pragmaticengineer.com/  \n\n*Where to find Volodymyr Giginiak:*\n• LinkedIn: https://www.linkedin.com/in/giginiak \n• Newsletter: https://legalengineer.substack.com \n\n—\n*In this episode, we cover:*\n00:00 Intro\n01:56 From Uber to writing\n09:22 AI-native SDLC\n14:00 AI and hiring\n19:06 Engineers currently thriving\n22:18 Junior roles\n24:44 Meta’s war mode\n27:54 AI at Big Tech vs. startups\n36:46 Tech debt\n41:36 Types of engineering managers\n44:40 Measu…",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "summary": "79-minute AMA where Gergely Orosz answers subscriber questions read out by Volodymyr Giginiak (CTO, Wordsmith AI). Per the chapter list, it covers the AI-native SDLC, AI's effect on hiring and junior roles, which engineers are currently thriving, Meta's \"war mode\", AI at Big Tech vs. startups, tech debt, engineering manager archetypes, and the business model of The Pragmatic Engineer. No transcript available; summary based on the episode description and chapters.",
+  "keyPoints": [
+    "Chapters on AI-native SDLC, AI and hiring, junior roles, and which engineers are currently thriving (09:22-24:44)",
+    "Discusses Meta's \"war mode\" and how AI adoption differs between Big Tech and startups",
+    "Also covers tech debt, types of engineering managers, and how the Pragmatic Engineer business runs"
+  ],
+  "whyItMatters": "A pulse-check on how AI is reshaping engineering orgs, hiring, and junior pipelines from a widely-read industry observer.",
+  "topics": ["engineering-practice"],
+  "people": ["Gergely Orosz", "Volodymyr Giginiak"],
+  "companies": [],
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.954Z"
+}

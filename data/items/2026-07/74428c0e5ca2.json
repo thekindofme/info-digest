@@ -1,0 +1,30 @@
+{
+  "id": "74428c0e5ca2",
+  "sourceId": "blog-simon-willison",
+  "sourceType": "blog",
+  "sourceName": "Simon Willison",
+  "title": "Quoting OpenAI",
+  "url": "https://simonwillison.net/2026/Jul/10/openai",
+  "published": "2026-07-10T01:05:57.000Z",
+  "durationSec": null,
+  "description": "<blockquote cite=\"https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex\"><p>[...] Work on web and mobile runs in the cloud. Work in the desktop app can also use local files and desktop apps with your permission. At launch, cloud Work conversations do not appear in desktop Work; desktop Work threads and local files remain on that computer.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex\">OpenAI</a>, trying (unsuccessfully) to clarify ChatGPT Work</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/chatgpt\">chatgpt</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a></p>",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.743Z",
+  "summary": "Willison quotes OpenAI's help doc attempting to explain ChatGPT Work and Codex data boundaries: cloud Work conversations don't appear in the desktop app, while desktop Work threads and local files stay on that machine. His dry framing — OpenAI 'trying (unsuccessfully) to clarify ChatGPT Work' — is the point: the product's cloud/desktop split is confusing enough that even the official explanation doesn't land.",
+  "keyPoints": [
+    "OpenAI: cloud Work conversations do not appear in desktop Work; desktop threads and local files remain on that computer",
+    "Willison's verdict: the help doc is OpenAI 'trying (unsuccessfully) to clarify ChatGPT Work'"
+  ],
+  "whyItMatters": "A reminder that splitting agent state across cloud and local surfaces confuses users — relevant to cmux cloud/local task design.",
+  "topics": [
+    "ai-products"
+  ],
+  "people": [
+    "Simon Willison"
+  ],
+  "companies": [
+    "OpenAI"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "d7ccf9cc0fa2",
+  "sourceId": "company-anthropic",
+  "sourceType": "blog",
+  "sourceName": "Anthropic Newsroom",
+  "title": "Introducing a way to reflect on how you use Claude",
+  "url": "https://www.anthropic.com/news/reflect-with-claude",
+  "published": "2026-07-09T00:00:00.000Z",
+  "durationSec": null,
+  "description": "Anthropic launches a beta reflection dashboard that visualizes Claude usage patterns, topics, and timing, with quiet hours, break reminders, and a 4D AI Fluency lens.",
+  "discoveredVia": "entity-search",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T13:00:00.000Z",
+  "summary": "Beta dashboard (web + desktop, Free/Pro/Max with Memory on) that visualizes your Claude chat activity over 1-12 months: top topics, task types, when you use it most. Adds quiet hours, break reminders, and reflective prompts like what you want to keep doing yourself even if Claude is faster, scored against the 4D AI Fluency framework (Delegation, Description, Discernment, Diligence). Excludes incognito chats, connected-tool files, and health conversations. Built with MIT Media Lab and Boston Children's Digital Wellness Lab; Cowork support coming.",
+  "keyPoints": [
+    "Usage analytics over 1/3/6/12 months: topics, task types, timing — plus quiet hours and break reminders",
+    "Frames usage via the 4D AI Fluency framework: Delegation, Description, Discernment, Diligence",
+    "Privacy carve-outs: no incognito chats, no connected-tool source files, health conversations omitted entirely; insights stay in the tool",
+    "Requires Memory enabled; built with MIT Media Lab, Boston Children's Hospital, and FOSI"
+  ],
+  "whyItMatters": "First-party usage introspection is becoming an AI product surface — the delegation-vs-discernment framing applies directly to how you meter agent use.",
+  "topics": ["ai-products"],
+  "people": [],
+  "companies": ["Anthropic"]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2407bfb68ba0",
+  "sourceId": "blog-langchain",
+  "sourceType": "blog",
+  "sourceName": "LangChain Blog",
+  "title": "OpenWiki Brains: Proactive Memory for AI Agents",
+  "url": "https://www.langchain.com/blog/introducing-openwiki-brains-general-purpose-wiki-memory-for-agents",
+  "published": "2026-07-10T16:46:35.000Z",
+  "durationSec": null,
+  "description": "OpenWiki Brains turns sources like Gmail, Notion, Git, X, Hacker News, and web search into a local wiki that agents can use as fresh, proactive memory.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:54.484Z",
+  "summary": "LangChain's Brace Sproul introduces OpenWiki Brains, a framework giving agents 'proactive memory' by pulling Gmail, Notion, git repos, X, Hacker News, and web search into a local wiki of plain Markdown files, refreshed by scheduled background jobs on your machine. Two modes: Personal Brain (wikis of your projects, research, saved links) and Code Brain (codebase docs, the original use case). Slack connector is coming; full-text and semantic search are on the roadmap.",
+  "keyPoints": [
+    "Connectors turn Gmail, Notion, git, X, Hacker News, and web search into a local Markdown wiki agents read as memory",
+    "'Built-in memory helps agents remember what you told them; OpenWiki Brain helps agents learn from the places you already work'",
+    "Scheduled background jobs keep the wiki fresh; everything is plain local Markdown on the filesystem",
+    "Two modes: Personal Brain for work sources, Code Brain for codebase documentation"
+  ],
+  "whyItMatters": "Directly overlaps your info-digest architecture — a scheduled local Markdown wiki as agent memory is the same pattern, worth comparing.",
+  "topics": [
+    "agents"
+  ],
+  "people": [
+    "Brace Sproul"
+  ],
+  "companies": [
+    "LangChain"
+  ]
+}

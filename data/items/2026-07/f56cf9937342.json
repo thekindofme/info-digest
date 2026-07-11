@@ -1,0 +1,24 @@
+{
+  "id": "f56cf9937342",
+  "sourceId": "blog-simon-willison",
+  "sourceType": "blog",
+  "sourceName": "Simon Willison",
+  "title": "sqlite-utils 4.0rc4",
+  "url": "https://simonwillison.net/2026/Jul/7/sqlite-utils-2",
+  "published": "2026-07-07T05:36:15.000Z",
+  "durationSec": null,
+  "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/sqlite-utils/releases/tag/4.0rc4\">sqlite-utils 4.0rc4</a></p>\n        <p>The last RC before the 4.0 stable release. Mainly <a href=\"https://github.com/simonw/sqlite-utils/issues/769#issuecomment-4900034150\">implements feedback</a> from a detailed review by Claude Fable 5.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/sqlite-utils\">sqlite-utils</a>, <a href=\"https://simonwillison.net/tags/claude-mythos-fable\">claude-mythos-fable</a></p>",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "summary": "Two-sentence release note: sqlite-utils 4.0rc4 is the last release candidate before the 4.0 stable release, and mainly implements feedback from a detailed code review Willison ran with Claude Fable 5. No changelog specifics in the post itself — it links to the GitHub release and the review issue. Content is thin; an announcement, not an article.",
+  "keyPoints": [
+    "Last RC before sqlite-utils 4.0 stable",
+    "Changes mainly implement feedback from a detailed pre-release review by Claude Fable 5"
+  ],
+  "whyItMatters": "A maintainer using a Fable-class model for pre-release code review — the exact review-heavy role your model-routing skill reserves for Fable.",
+  "topics": ["agentic-coding", "engineering-practice"],
+  "people": ["Simon Willison"],
+  "companies": [],
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.745Z"
+}

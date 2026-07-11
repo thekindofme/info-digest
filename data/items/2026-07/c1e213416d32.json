@@ -1,0 +1,31 @@
+{
+  "id": "c1e213416d32",
+  "sourceId": "blog-simon-willison",
+  "sourceType": "blog",
+  "sourceName": "Simon Willison",
+  "title": "sqlite-utils 4.0, now with database schema migrations",
+  "url": "https://simonwillison.net/2026/Jul/7/sqlite-utils-4",
+  "published": "2026-07-07T19:32:57.000Z",
+  "durationSec": null,
+  "description": "<p>This morning I released <a href=\"https://sqlite-utils.datasette.io/en/stable/changelog.html#v4-0\">sqlite-utils 4.0</a>, the 124th release of that project and the first major version bump since <a href=\"https://sqlite-utils.datasette.io/en/stable/changelog.html#v3-0\">3.0</a> in November 2020. In addition to some small but significant breaking changes (described in <a href=\"https://sqlite-utils.datasette.io/en/stable/upgrading.html\">this upgrade guide</a>), this version introduces three major features: <strong>database migrations</strong>, <strong>nested transactions</strong> (via a new <code>db.atomic()</code> method), and support for <strong>compound foreign keys</strong>.</p>\n<h4 id=\"database-schema-migrations-using-sqlite-utils\">Database schema migrations using sqlite-utils</h4>\n<p>Schema migrations define a sequence of changes to be made to a SQLite database, plus a mechanism for tracking which migrations have been applied and applying any that are found to be pending.</p>\n<p>Migrations are defined in Python files using the <a href=\"https://sqlite-utils.datasette.io/en/stable/python-api.html\">sqlite-utils Python library</a>, which includes a powerful <code>table.transform()</code> method providing <a href=\"https://sqlite-utils.datasette.io/en/stable/python-api.html#transforming-a-table\">enhanced alter table capabilities</a> that are not supported by SQLite's <code>ALTER TABLE</code> statement.</p>\n<p>(<code>table.transform()</code> implements the pattern <a href=\"https://www.sqlite.org/lang_altertable.html#otheralter\">recommended by the SQLite documentation</a> - create a new temporary table with the new schema, copy across the data, then drop the old table and rename the temporary one in its place.)</p>\n<p>Here's an example migration file which creates a table called <code>creatures</code>, adds an additional column to it in a second step, then changes the types of two of the columns in a third:</p>\n<pre><span class=\"pl-k\">from</span> <span class=\"pl-s1\">sql…",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.744Z",
+  "summary": "sqlite-utils 4.0 — the first major bump since 2020 — adds schema migrations (Python functions tracked in a _sqlite_migrations table, building on table.transform()), nested transactions via a new db.atomic() using SQLite savepoints, and compound foreign keys. Breaking changes: db.query() is now SELECT-only (use db.execute() for writes), CSV type detection is default, upserts use INSERT ... ON CONFLICT. Willison notes an AI pre-release review found 4 release blockers plus 10 more issues, and frontier models wrote the upgrade guide and release notes.",
+  "keyPoints": [
+    "Migrations track applied state in _sqlite_migrations and lean on table.transform() for ALTERs SQLite lacks",
+    "db.atomic() gives nested transactions via savepoints; compound foreign keys now supported",
+    "Breaking: db.query() rejects non-SELECT statements, CSV type detection is default, upserts use INSERT ... ON CONFLICT",
+    "AI review before release surfaced 4 release blockers and 10 further issues; release notes and upgrade guide were model-written"
+  ],
+  "whyItMatters": "Useful for SQLite-backed tooling, and a live example of using an AI reviewer as a release gate.",
+  "topics": [
+    "engineering-practice",
+    "agentic-coding"
+  ],
+  "people": [
+    "Simon Willison"
+  ],
+  "companies": []
+}

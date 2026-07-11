@@ -1,0 +1,31 @@
+{
+  "id": "eb6b12c048c8",
+  "sourceId": "yt-theo",
+  "sourceType": "youtube",
+  "sourceName": "Theo (t3.gg)",
+  "title": "Oh no (the new Grok model is good)",
+  "url": "https://www.youtube.com/watch?v=U3uX115I9sY",
+  "published": "2026-07-09T05:04:08.000Z",
+  "durationSec": 1483,
+  "description": "I don't think anyone expected Grok 4.5 to actually be good, much less outperform Opus 4.8 and rival GPT 5.5. But these are strange times and my April prediction is finally coming back full circle and xAI is making their comeback with a model that is neck and neck with GPT-5.5, beats Opus 4.8, and sits just below Fable 5, all at ~1/5 the price and far better token efficiency. It's the best of the previous generation and just that is insanely cool.\n\nThank you Firecrawl for sponsoring! Check them out at: https://soydev.link/firecrawl\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏\n\n#ai #programming #Spacexai #grok",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.729Z",
+  "summary": "(Title/description-based; no transcript available.) Theo reviews xAI's Grok 4.5 and concludes it is unexpectedly strong: neck and neck with GPT-5.5, beats Claude Opus 4.8, and sits just below Fable 5 — at roughly 1/5 the price with notably better token efficiency. He frames it as \"the best of the previous generation\" and a comeback for xAI that fulfills a prediction he made in April.",
+  "keyPoints": [
+    "Grok 4.5 claimed to beat Opus 4.8, rival GPT-5.5, and sit just below Fable 5",
+    "Pricing around 1/5 of comparable frontier models, with better token efficiency",
+    "Theo's framing: not a new-generation leader, but the best of the previous generation at a discount"
+  ],
+  "whyItMatters": "If Grok 4.5 really matches GPT-5.5 at 1/5 price, it belongs in the cheap-capable tier your model-routing skill selects from.",
+  "topics": [
+    "model-releases"
+  ],
+  "people": [
+    "Theo Browne"
+  ],
+  "companies": [
+    "xAI"
+  ]
+}

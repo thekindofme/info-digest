@@ -1,0 +1,29 @@
+{
+  "id": "409b16b3bf3a",
+  "sourceId": "yt-theo",
+  "sourceType": "youtube",
+  "sourceName": "Theo (t3.gg)",
+  "title": "Your Product Could Be A Markdown File",
+  "url": "https://www.youtube.com/shorts/Uq0eyrJ9Fkg",
+  "published": "2026-07-06T17:00:31.000Z",
+  "durationSec": 20,
+  "description": "The fact that what used to be a startup is now a side project is literally insane - from my full talk at AIE 2026\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏\n\n#ai #programming #coding",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.730Z",
+  "summary": "A 20-second clip from Theo's AIE 2026 talk. His point: many companies at the event have products that could be replaced by a markdown file, because you can now \"execute markdown\" by piping it to Codex or Claude — and most people have not internalized what that means. What used to require a startup is now a side project.",
+  "keyPoints": [
+    "\"You can now execute markdown by just piping it to Codex or Claude\" — prompts/skills as executable products",
+    "Claim: whole companies at AIE 2026 have products reducible to a markdown file"
+  ],
+  "whyItMatters": "Direct validation of the skills-as-products thesis — your model-routing skill is literally an executable markdown product.",
+  "topics": [
+    "skills-and-harnesses",
+    "ai-products"
+  ],
+  "people": [
+    "Theo Browne"
+  ],
+  "companies": []
+}

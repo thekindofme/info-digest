@@ -1,0 +1,32 @@
+{
+  "id": "e41c6cb3acbf",
+  "sourceId": "blog-chamath",
+  "sourceType": "blog",
+  "sourceName": "Chamath Substack",
+  "title": "Meta Moves to Sell Its Excess AI Compute",
+  "url": "https://chamath.substack.com/p/what-i-read-this-week-260705",
+  "published": "2026-07-05T14:03:03.000Z",
+  "durationSec": null,
+  "description": "A summary of the interesting content that I consumed this past week…",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:54.553Z",
+  "summary": "Chamath's weekly reader leads with Bloomberg's July 1 report that Meta is building 'Meta Compute', a cloud business selling surplus AI capacity and hosted models, led by Santosh Janardhan, Daniel Gross, and Dina Powell McCormick. Zuckerberg had called the idea 'definitely on the table'; companies reportedly approach Meta weekly to buy compute at a premium. Also flagged: Palantir/Nvidia sovereign-AI work, Together AI's $800M raise at $8.3B, and Venice AI's $65M at $1B.",
+  "keyPoints": [
+    "Meta Compute would sell excess AI capacity and hosted models, joining AWS, Azure, Google Cloud, and Oracle",
+    "Zuckerberg: companies come weekly asking to buy compute 'at some premium to what we've bought it at'",
+    "Together AI raised $800M at $8.3B claiming 80% cost reduction vs closed systems; Venice AI hit $1B, profitable with 3M users"
+  ],
+  "whyItMatters": "Compute oversupply turning into product suggests cheaper inference ahead — good for token-hungry agent workflows.",
+  "topics": [
+    "ai-infra",
+    "ai-business"
+  ],
+  "people": [
+    "Chamath Palihapitiya"
+  ],
+  "companies": [
+    "Meta"
+  ]
+}

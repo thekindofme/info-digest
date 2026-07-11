@@ -1,0 +1,31 @@
+{
+  "id": "1ef1319aff4e",
+  "sourceId": "yt-primeagen",
+  "sourceType": "youtube",
+  "sourceName": "ThePrimeTimeagen",
+  "title": "Don't push daily",
+  "url": "https://www.youtube.com/shorts/jCwdUxZrrCg",
+  "published": "2026-07-09T13:02:09.000Z",
+  "durationSec": 94,
+  "description": "Don't push daily #short",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.766Z",
+  "summary": "Prime reacts to Spotify's 4,500 production deploys a day: for front ends, constant deploys mean constantly cache-busting users — if you ship one big bundle, every change forces mass re-downloads and degrades user experience for no real benefit. Outside genuine production fixes, nothing on a front end needs same-day shipping. Back-end deploy frequency matters much less: as long as the HTTP interface and responses stay identical, swapping the vehicle underneath is fine.",
+  "keyPoints": [
+    "Frequent front-end deploys constantly cache-bust users, forcing large re-downloads for changes nobody needed same-day",
+    "Nothing in a single day is important enough to ship to the front end except real production fixes",
+    "Back-end deploy frequency is fine if the HTTP interface stays identical — the vehicle can swap freely behind a stable contract"
+  ],
+  "whyItMatters": "A caution for agent-driven CI/CD: high deploy counts are a cost to users on the front end, not a virtue metric.",
+  "topics": [
+    "engineering-practice"
+  ],
+  "people": [
+    "ThePrimeagen"
+  ],
+  "companies": [
+    "Spotify"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "27f14f334409",
+  "sourceId": "blog-simon-willison",
+  "sourceType": "blog",
+  "sourceName": "Simon Willison",
+  "title": "tencent/Hy3",
+  "url": "https://simonwillison.net/2026/Jul/6/hy3",
+  "published": "2026-07-06T23:57:35.000Z",
+  "durationSec": null,
+  "description": "<p><strong><a href=\"https://huggingface.co/tencent/Hy3\">tencent/Hy3</a></strong></p>\nNew Apache 2.0 licensed model from Tencent in China:</p>\n<blockquote>\n<p>Hy3 is a 295B-parameter Mixture-of-Experts (MoE) model with 21B active parameters and 3.8B MTP layer parameters, developed by the Tencent Hy Team. Following the Hy3 Preview launch in late April, we gathered feedback from 50+ products and scaled up post-training with higher quality data. Today, we introduce Hy3, which outperforms similar-size models and rivals flagship open-source models with 2-5x parameters. It also shows significant gains in utility across various products and productivity tasks.</p>\n</blockquote>\n<p>The full-sized model is 598GB on Hugging Face, and the FP8 quantized one <a href=\"https://huggingface.co/tencent/Hy3-FP8/tree/main\">is 300GB</a>. The context length is 256K.</p>\n<p>It's available for free <a href=\"https://openrouter.ai/tencent/hy3:free\">on OpenRouter until July 21st</a>. I had it \"Generate an SVG of a pelican riding a bicycle\" there and got this:</p>\n<p><img alt=\"Flat-style cartoon illustration  of a white pelican with a large orange beak riding a red bicycle across a pale blue background, its long orange legs stretched down to the pedals, with gray horizontal motion lines behind it suggesting speed.\" src=\"https://static.simonwillison.net/static/2026/hy3-pelican.png\" /></p>\n<p><strong>Update</strong>: I'd forgotten about this but Max Woolf wrote about an earlier preview of this model back on May 26th: <a href=\"https://minimaxir.com/2026/05/openrouter-hy3/\">The mysterious Hy3 LLM is topping OpenRouter Model Rankings by a large margin</a>. When I <a href=\"https://news.ycombinator.com/item?id=48317294#48318976\">tried that one</a> I got back <a href=\"https://static.simonwillison.net/static/2026/hy3-preview-pelican.html\">this pelican</a> which wasn't as good as today's but did have a \"Change Pelican Color\" button, a first from any model.\n\n\n    <p>Tags: <a href=\"https://simonwillison.n…",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.745Z",
+  "summary": "Tencent released Hy3, an Apache 2.0 MoE model: 295B total parameters with 21B active, 256K context, 598GB full weights (300GB FP8). Tencent claims it outperforms similar-size models and rivals open-source flagships 2-5x its size, after post-training scaled up with feedback from 50+ products. It's free on OpenRouter until July 21; Willison's pelican-SVG test produced a decent result, and an earlier preview had mysteriously topped OpenRouter's model rankings.",
+  "keyPoints": [
+    "295B-param MoE, 21B active, 256K context, Apache 2.0 — 598GB full weights, 300GB FP8",
+    "Claims parity with open-source flagships 2-5x its size; free on OpenRouter until July 21",
+    "An earlier Hy3 preview topped OpenRouter model rankings by a large margin (per Max Woolf)"
+  ],
+  "whyItMatters": "A permissively licensed near-flagship at low cost — a candidate tier for your cost-based model routing.",
+  "topics": [
+    "model-releases"
+  ],
+  "people": [
+    "Simon Willison"
+  ],
+  "companies": [
+    "Tencent"
+  ]
+}

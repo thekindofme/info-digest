@@ -1,0 +1,34 @@
+{
+  "id": "f7ffe7c764e6",
+  "sourceId": "blog-latent-space",
+  "sourceType": "blog",
+  "sourceName": "Latent Space",
+  "title": "[AINews] OpenAI launches GPT 5.6 Sol/Terra/Luna, Codex becomes ChatGPT superapp",
+  "url": "https://www.latent.space/p/ainews-openai-launches-gpt-56-solterraluna",
+  "published": "2026-07-10T06:19:40.000Z",
+  "durationSec": null,
+  "description": "A big day for OpenAI.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:53.073Z",
+  "summary": "OpenAI shipped three GPT-5.6 variants (Sol/Terra/Luna) with five reasoning-effort levels, priced $5/$30, $2.5/$15, and $1/$6 per M tokens. OpenAI claims Sol beats Fable 5 adaptive by 13.1 points on Agents's Last Exam (53.6), while Artificial Analysis scores Sol 59 vs Fable's 60 and notes a higher hallucination rate than GPT-5.5. Codex merged into a revised ChatGPT desktop app with inline diffs and PR review, plus a ChatGPT Work agent spanning Slack/Notion/M365. The \"Sol autonomously post-trained Luna\" claim drew skepticism — consensus is Sol ran bounded model-improvement tasks, not end-to-end training.",
+  "keyPoints": [
+    "GPT-5.6 Sol/Terra/Luna pricing: $5/$30, $2.5/$15, $1/$6 per million tokens; five effort levels each",
+    "OpenAI: Sol 53.6 on Agents' Last Exam, +13.1 over Fable 5 adaptive; Artificial Analysis has Sol at 59 vs Fable 60",
+    "Independent evals flag higher hallucination rate than GPT-5.5 and universal jailbreaks; ARC-AGI-2 at 92.5%",
+    "Codex absorbed into ChatGPT desktop (inline diff editing, PR review panels); Sites beta hosts GPT-built apps",
+    "Critics note the config explosion: 2 modes x 3 models x 5 effort levels = 30 combinations"
+  ],
+  "whyItMatters": "GPT-5.6 Terra/Luna undercut Claude on price for agentic coding — worth benchmarking against your model-routing skill's cost tiers.",
+  "topics": [
+    "model-releases",
+    "agentic-coding"
+  ],
+  "people": [],
+  "companies": [
+    "OpenAI",
+    "Anthropic",
+    "Artificial Analysis"
+  ]
+}

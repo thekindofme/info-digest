@@ -1,0 +1,30 @@
+{
+  "id": "29bf8713badd",
+  "sourceId": "yt-how-i-ai",
+  "sourceType": "youtube",
+  "sourceName": "How I AI (Claire Vo)",
+  "title": "Codex is buying Pokémon cards now",
+  "url": "https://www.youtube.com/shorts/UMmMFj_aWeo",
+  "published": "2026-07-07T14:00:19.000Z",
+  "durationSec": 56,
+  "description": "Finding underpriced PSA-graded cards at $10,000-plus price points was previously a function of having more time, more people, and more domain expertise than competitors. Codex with browser access and a custom pricing skill collapses that advantage to a single well-written prompt.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.113Z",
+  "summary": "A 56-second clip on Codex arbitraging collectibles: finding underpriced PSA-graded Pokemon cards at $10,000+ price points used to require more time, people, and domain expertise than competitors; Codex with browser access plus a custom pricing skill collapses that advantage into a single well-written prompt. Based on the clip description; transcript unavailable.",
+  "keyPoints": [
+    "Codex with browser access and a custom pricing skill can hunt underpriced $10k+ PSA-graded cards from one prompt",
+    "Agents collapse advantages that used to come from time, headcount, and domain expertise into a well-written prompt plus a skill"
+  ],
+  "whyItMatters": "Concrete example of a browser agent plus a domain skill eating an information-asymmetry edge — the skill is the moat.",
+  "topics": [
+    "agents"
+  ],
+  "people": [
+    "Claire Vo"
+  ],
+  "companies": [
+    "OpenAI"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "0b08f600f5aa",
+  "sourceId": "yt-data-driven-nyc",
+  "sourceType": "youtube",
+  "sourceName": "Data Driven NYC",
+  "title": "Why State Space Models Are Better Than Transformers #ai #podcast",
+  "url": "https://www.youtube.com/shorts/ei-tz1xtZGg",
+  "published": "2026-07-08T16:00:07.000Z",
+  "durationSec": 29,
+  "description": "Watch the Full Episode with Bryan Catanzaro",
+  "discoveredVia": "feed",
+  "status": "skipped",
+  "skipReason": "29-second clip promoting the full Bryan Catanzaro episode; no transcript and the description carries no content",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.279Z"
+}

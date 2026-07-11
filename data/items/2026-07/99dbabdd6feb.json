@@ -1,0 +1,29 @@
+{
+  "id": "99dbabdd6feb",
+  "sourceId": "yt-nate-b-jones",
+  "sourceType": "youtube",
+  "sourceName": "Nate B Jones",
+  "title": "THIS is the 2026 AI skill #AI #aiagents #agents #automation #AItools",
+  "url": "https://www.youtube.com/shorts/ld-2pnxuujg",
+  "published": "2026-07-08T03:00:26.000Z",
+  "durationSec": 46,
+  "description": "Prompting was the 2023 skill. Delegation was 2025. The one that actually matters in 2026 is maintenance, because the moment an agent starts doing real work, keeping it honest becomes your job.\n\nHere's the simple test for whether an agent needs an owner: does it read important context, produce work you or your team act on, or touch a workflow other people depend on? If yes, it needs one person's name on it. And if nobody's willing to own it, it probably shouldn't be doing anything important in the first place, so think about shutting it off.\n\nThe one-page owner card and the two prompts that make this easy are on Substack: https://natesnewsletter.substack.com/p/ai-agent-ownership?r=1z4sm5&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true\n\n\nMy Links 🔗 Newsletter: https://natesnewsletter.substack.com/\n👉🏻 X: https://x.com/natebjones\n👉🏻 TikTok: https://www.tiktok.com/@nate.b.jones\n👉🏻 Instagram: https://www.instagram.com/nate.b.jones",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.338Z",
+  "summary": "Jones' thesis in 46 seconds: prompting was the 2023 skill, delegation was 2025, and the 2026 skill is maintenance — once an agent does real work, keeping it honest is your job. His ownership test: if an agent reads important context, produces work people act on, or touches a workflow others depend on, it needs one named owner; if nobody will own it, it shouldn't be doing anything important and should probably be shut off. Based on the clip description.",
+  "keyPoints": [
+    "Prompting (2023) to delegation (2025) to maintenance (2026): once agents do real work, keeping them honest is the job",
+    "Ownership test: reads important context, output gets acted on, or touches shared workflows — then it needs one person's name on it",
+    "If nobody is willing to own an agent, shut it off"
+  ],
+  "whyItMatters": "A crisp governance test for the agents you ship — every scheduled digest or routing agent should have a named owner.",
+  "topics": [
+    "agents"
+  ],
+  "people": [
+    "Nate B Jones"
+  ],
+  "companies": []
+}

@@ -1,0 +1,32 @@
+{
+  "id": "23b24b6b60dc",
+  "sourceId": "blog-ai-hero",
+  "sourceType": "blog",
+  "sourceName": "AI Hero (Matt Pocock)",
+  "title": "The /improve-codebase-architecture Skill",
+  "url": "https://www.aihero.dev/skills-improve-codebase-architecture",
+  "published": "2026-07-06T15:19:14.000Z",
+  "durationSec": null,
+  "description": "A guide to the improve-codebase-architecture skill for finding refactors that make code easier to test, change, and navigate with agents.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.703Z",
+  "summary": "Pocock's /improve-codebase-architecture skill surveys a codebase for 'shallow modules' — interfaces that expose nearly as much complexity as they hide — and emits an interactive HTML report of refactor candidates ranked Strong / Worth exploring / Speculative, each with friction points and before/after diagrams. Every candidate must pass a 'deletion test': would it concentrate complexity behind a smaller interface, or just move it around? A guided 'grilling loop' then develops the top candidate; he suggests running it every few days.",
+  "keyPoints": [
+    "Targets shallow modules: interfaces that expose nearly as much complexity as the implementation they hide",
+    "The deletion test filters advice: only refactors that concentrate complexity behind a smaller interface, not relocate it",
+    "Outputs an HTML report of ranked candidates, then a guided grilling loop on the most promising one",
+    "Meant as periodic maintenance every few days, paired with a separate codebase-design skill for detailed design work"
+  ],
+  "whyItMatters": "A ready-made pattern for an architecture-review skill in your lineup — the deletion test is a good anti-slop filter for agent refactors.",
+  "topics": [
+    "skills-and-harnesses",
+    "engineering-practice",
+    "agentic-coding"
+  ],
+  "people": [
+    "Matt Pocock"
+  ],
+  "companies": []
+}

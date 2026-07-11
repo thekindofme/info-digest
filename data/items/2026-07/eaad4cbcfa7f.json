@@ -1,0 +1,26 @@
+{
+  "id": "eaad4cbcfa7f",
+  "sourceId": "blog-openai-news",
+  "sourceType": "blog",
+  "sourceName": "OpenAI News",
+  "title": "Separating signal from noise in coding evaluations",
+  "url": "https://openai.com/index/separating-signal-from-noise-coding-evaluations",
+  "published": "2026-07-08T13:00:00.000Z",
+  "durationSec": null,
+  "description": "A new analysis from OpenAI reveals issues in SWE-Bench Pro, a popular coding benchmark, raising concerns about reliability and accuracy in evaluating AI models.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "summary": "OpenAI audited SWE-Bench Pro — the benchmark it recommended after dropping SWE-bench Verified — and estimates ~30% of its tasks are broken: an automated analysis pipeline flagged 200 tasks (27.4%) and a human annotation campaign 249 (34.1%). Correct solutions fail due to hidden requirements, contradictory instructions, overly strict tests, and incomplete grading criteria, because tasks are sourced programmatically from repo changes where problem text, merged code, and tests don't align. OpenAI is retracting its recommendation to use SWE-Bench Pro as a leading coding eval.",
+  "keyPoints": [
+    "~30% of SWE-Bench Pro tasks are broken: OpenAI's pipeline flagged 200 (27.4%), human annotators 249 (34.1%)",
+    "Failure modes: hidden requirements, contradictory instructions, overly strict tests, incomplete grading criteria",
+    "Root cause: tasks are auto-sourced from feature changes in repos, so problem descriptions, merged code, and unit tests don't always align",
+    "OpenAI retracts its recommendation of SWE-Bench Pro; flagged tasks were verified via investigator-agent passes plus review by five engineers"
+  ],
+  "whyItMatters": "Discount SWE-Bench Pro deltas when comparing coding models — with ~30% broken tasks, leaderboard gaps can be noise.",
+  "topics": ["evals"],
+  "people": [],
+  "companies": ["OpenAI"],
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:54.186Z"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "5e689a649359",
+  "sourceId": "company-anthropic",
+  "sourceType": "blog",
+  "sourceName": "Anthropic Newsroom",
+  "title": "Inviting hard questions",
+  "url": "https://www.anthropic.com/news/hard-questions",
+  "published": "2026-07-09T00:00:00.000Z",
+  "durationSec": null,
+  "description": "Anthropic asks the public for their hardest questions about AI and commits to publicly tracking and reporting the actions it takes in response.",
+  "discoveredVia": "entity-search",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T13:00:00.000Z",
+  "summary": "Anthropic opens a public channel for people to submit their hardest questions about AI (jobs, families, society, science) and commits to transparently reporting the actions it takes in response, including where it falls short. Groundwork cited: 52,000 Americans surveyed via the Anthropic Public Record, 81,000 Claude users across 159 countries interviewed with the Anthropic Interviewer tool, plus focus groups and anonymized usage analysis. A new Anthropic Institute and LTBT oversight back the effort.",
+  "keyPoints": [
+    "Public question intake with a commitment to publish what Anthropic does in response — and to name shortfalls explicitly",
+    "Backed by large-scale research: 52k-person US survey and 81k Claude user interviews across 159 countries run by an AI interviewer tool",
+    "Creates the Anthropic Institute to work on AI's societal challenges, with the Long-Term Benefit Trust overseeing public-benefit progress"
+  ],
+  "whyItMatters": "Signals where Anthropic will publicly commit on AI's societal effects — context for the platform norms your agent products inherit.",
+  "topics": ["ai-policy"],
+  "people": [],
+  "companies": ["Anthropic"]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "aabd64391d50",
+  "sourceId": "yt-r-amjad",
+  "sourceType": "youtube",
+  "sourceName": "Amjad Masad (channel)",
+  "title": "You Only Have 1 Day Left With Fable 5. Maximize It.",
+  "url": "https://www.youtube.com/watch?v=B1sYKOWVHR0",
+  "published": "2026-07-05T14:30:12.000Z",
+  "durationSec": 948,
+  "description": "🚀 Become a top 1% agentic coder: https://www.agentengineer.pro/?utm_source=youtube&utm_campaign=B1sYKOWVHR0\n\nStay ahead with my newsletter 👉 https://www.agentengineer.pro/newsletter?utm_source=youtube&utm_campaign=B1sYKOWVHR0\n\nTo avoid bias, I've never accepted sponsor; my videos are made possible by my own products...\n\n—— MY CLASSES ——\n\n🚀 Become a top 1% agentic coder: https://www.agentengineer.pro/?utm_source=youtube&utm_campaign=B1sYKOWVHR0\n\n—— MY APPS ——\n\n💬 AgentStack, build AI agents for customer support: https://www.agentstack.build/?utm_source=youtube&utm_campaign=B1sYKOWVHR0\n\n🎙️ HyperWhisper, write 5x faster with your voice on MacOS & Windows:\n- https://www.hyperwhisper.com/?utm_source=youtube&utm_campaign=B1sYKOWVHR0\n- https://github.com/ray-amjad/hyperwhisper-app\n- 100% FREE & OPEN SOURCE\n\n📲 Tensor AI, never miss the AI News:\n- on iOS: https://apps.apple.com/us/app/ai-news-tensor-ai/id6746403746\n- on Android: https://play.google.com/store/apps/details?id=app.tensorai.tensorai\n- 100% FREE\n\n📹 VidTempla, let AI agents manage your YouTube channel: http://vidtempla.com/?utm_source=youtube&utm_campaign=B1sYKOWVHR0\n- OPEN SOURCE\n\n—————\n\nCONNECT WITH ME\n🐦 X: https://x.com/@theramjad\n👥 LinkedIn: https://www.linkedin.com/in/rayamjad/\n📸 Instagram: https://www.instagram.com/theramjad/\n🌍 My website/blog: https://www.rayamjad.com/\n\n—————\n\nLinks:\n- Simon's Posts: https://simonwillison.net/2026/Jul/3/judgement/\n- Daniel's Prompts: https://danielmiessler.com/blog/prompts-to-run-when-fable-comes-back\n\nTimestamps:\n00:00 - Intro\n00:53 - HyperWhisper\n01:14 - Steps Ahead\n02:04 - Backlog Prompts\n03:20 - Geological Layers\n04:25 - Impact x Opportunity\n04:54 - The Class\n05:19 - Churn x Complexity\n06:46 - Rebuild Skills\n09:13 - Golden References\n10:20 - Daniel's Prompts\n11:51 - Expiration Tags\n12:22 - Fable On API\n12:38 - Orchestrator & Subagents\n13:43 - One-Way Doors\n14:06 - Dynamic Workflows\n14:49 - Harness Class\n15:05 - Outro",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.366Z",
+  "summary": "With Claude Fable 5 access ending in a day, Ray Amjad lists ways to extract maximum value before cutoff: queueing backlog prompts, mining 'geological layers' of old projects, prioritizing by impact x opportunity and churn x complexity, rebuilding skills, creating 'golden reference' implementations, expiration-tagging outputs, using Fable via API, and orchestrator/subagent workflows. Transcript unavailable — reconstructed from the chapter list and linked posts (Simon Willison's 'judgement', Daniel Miessler's prompts). Note: the channel is Ray Amjad, not Replit's Amjad Masad.",
+  "keyPoints": [
+    "Queue high-leverage 'backlog prompts' so a departing frontier model burns down your hardest tasks first",
+    "Prioritize scarce Fable time by impact x opportunity and churn x complexity",
+    "Build 'golden references' and rebuild skills now so cheaper models can imitate them later",
+    "Chapters also cover Fable on API, orchestrator + subagents, one-way doors, and dynamic workflows"
+  ],
+  "whyItMatters": "Maps onto your model-routing skill: harvest a top model's judgment into skills and reference implementations cheaper models can reuse.",
+  "topics": [
+    "agentic-coding",
+    "skills-and-harnesses"
+  ],
+  "people": [
+    "Ray Amjad"
+  ],
+  "companies": []
+}

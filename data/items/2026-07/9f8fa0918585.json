@@ -1,0 +1,28 @@
+{
+  "id": "9f8fa0918585",
+  "sourceId": "yt-theo",
+  "sourceType": "youtube",
+  "sourceName": "Theo (t3.gg)",
+  "title": "Stop Being Scared of Deleting Code",
+  "url": "https://www.youtube.com/shorts/v85waTtzdm0",
+  "published": "2026-07-08T18:30:14.000Z",
+  "durationSec": 847,
+  "description": "Why are we so scared of deleting code? It's time to start having those conversations because we need to rethink how we treat code as sacred when it's one of the most important things we do as Software Engineers.\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏\n\n#ai #programming #coding",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.729Z",
+  "summary": "14-minute Theo video arguing engineers should stop treating existing code as sacred and get comfortable deleting it, framing deletion as one of the most important things software engineers do. Transcript unavailable; based on the video description, so no specific arguments or examples are captured.",
+  "keyPoints": [
+    "Thesis: fear of deleting code is a cultural problem engineers need to confront",
+    "Deleting code is framed as among the most important activities in software engineering"
+  ],
+  "whyItMatters": "Supports aggressive pruning in agent-heavy codebases where the cost of regenerating code keeps falling.",
+  "topics": [
+    "engineering-practice"
+  ],
+  "people": [
+    "Theo Browne"
+  ],
+  "companies": []
+}

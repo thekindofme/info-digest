@@ -1,0 +1,26 @@
+{
+  "id": "d376dfd17fbe",
+  "sourceId": "blog-ai-hero",
+  "sourceType": "blog",
+  "sourceName": "AI Hero (Matt Pocock)",
+  "title": "grill-with-docs: Align Before You Build",
+  "url": "https://www.aihero.dev/grill-with-docs",
+  "published": "2026-07-06T15:18:58.000Z",
+  "durationSec": null,
+  "description": "Learn /grill-with-docs: combine AI interviewing with domain-driven design to build better codebases with shared language and less repetition.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.704Z",
+  "summary": "Matt Pocock's /grill-with-docs skill runs a structured AI interview about a design or plan — one question at a time — while documenting outcomes as it goes: resolved terminology lands in a CONTEXT.md glossary and genuinely irreversible trade-offs become ADRs. The pitch is that a plain interview 'sharpens your thinking and then evaporates'; this captures each term the moment it's resolved. Use it early when domain language is unsettled; it feeds the pipeline grill-with-docs, to-spec, to-tickets, implement, code-review.",
+  "keyPoints": [
+    "AI interview that persists its outputs: terminology into a CONTEXT.md glossary, irreversible trade-offs into ADRs",
+    "'A plain interview sharpens your thinking and then evaporates when the session ends; this one captures each term the moment it's resolved'",
+    "Success criteria: questions asked one at a time, the codebase answers its own questions where possible, ADRs stay rare",
+    "First stage of the pipeline: grill-with-docs then to-spec, to-tickets, implement, code-review"
+  ],
+  "whyItMatters": "A skill pattern that turns pre-build alignment into persistent artifacts — directly applicable to your PRD-driven cmux task-board workflow.",
+  "topics": ["skills-and-harnesses", "agentic-coding"],
+  "people": ["Matt Pocock"],
+  "companies": []
+}

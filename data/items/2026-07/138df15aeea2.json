@@ -1,0 +1,33 @@
+{
+  "id": "138df15aeea2",
+  "sourceId": "yt-how-i-ai",
+  "sourceType": "youtube",
+  "sourceName": "How I AI (Claire Vo)",
+  "title": "Theoretically Intelligent vs. Practically Effective: Why GPT-5.6 Sol Beats Fable for Product Work",
+  "url": "https://www.youtube.com/shorts/WSqWNLnvLt0",
+  "published": "2026-07-10T13:15:30.000Z",
+  "durationSec": 44,
+  "description": "I ran a five-category benchmark across PRDs, prototypes, wireframes, debugging, and agentic voice, and Sol had the highest taste score by a significant margin on the 70% Claire / 30% machine split. That gap between \"hyper-intelligent\" and \"actually ships\" is real, and for product work Sol wins.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.111Z",
+  "summary": "A 44-second short in which Claire Vo claims GPT-5.6 Sol beats Fable for product work. She ran a five-category benchmark — PRDs, prototypes, wireframes, debugging, and agentic voice — scored 70% her judgment / 30% machine, and says Sol had the highest 'taste score' by a significant margin. Her framing: 'hyper-intelligent' and 'actually ships' are different axes. (No transcript; summary based on title/description.)",
+  "keyPoints": [
+    "Five-category benchmark: PRDs, prototypes, wireframes, debugging, agentic voice",
+    "Scoring split 70% Claire / 30% machine; Sol took the highest taste score by a significant margin",
+    "Claim: theoretical intelligence and practical shipping ability diverge — pick models per task"
+  ],
+  "whyItMatters": "Counterpoint for your model-routing skill — per-task taste evals can favor non-Fable models for product artifacts.",
+  "topics": [
+    "evals",
+    "ai-products"
+  ],
+  "people": [
+    "Claire Vo"
+  ],
+  "companies": [
+    "OpenAI",
+    "Anthropic"
+  ]
+}

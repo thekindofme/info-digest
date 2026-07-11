@@ -1,0 +1,26 @@
+{
+  "id": "a3bcef265443",
+  "sourceId": "blog-ai-hero",
+  "sourceType": "blog",
+  "sourceName": "AI Hero (Matt Pocock)",
+  "title": "The /research Skill",
+  "url": "https://www.aihero.dev/skills-research",
+  "published": "2026-07-08T15:28:42.000Z",
+  "durationSec": null,
+  "description": "",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.703Z",
+  "summary": "Matt Pocock documents his /research skill: a background agent that answers questions by consulting primary sources (official docs, source code, specs, first-party APIs) instead of secondary summaries, and outputs a cited Markdown file tracing claims to their origins. It runs while you keep working, and its output feeds downstream skills — grilling for plan refinement, prototype for exploratory coding. Install via `npx skills add mattpocock/skills --skill=research`.",
+  "keyPoints": [
+    "/research is a background agent that reads primary sources and produces a cited Markdown file, not conclusions",
+    "Framing: research is 'legwork you delegate, not thinking you outsource'",
+    "Sits upstream in the skill ecosystem — output feeds grilling, planning, and design; use prototype for exploratory coding instead",
+    "Install: npx skills add mattpocock/skills --skill=research"
+  ],
+  "whyItMatters": "A concrete skill design pattern — background delegation with cited output feeding downstream skills — worth borrowing for your own Claude Code skills.",
+  "topics": ["skills-and-harnesses", "agentic-coding"],
+  "people": ["Matt Pocock"],
+  "companies": []
+}

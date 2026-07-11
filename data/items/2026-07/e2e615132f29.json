@@ -1,0 +1,16 @@
+{
+  "id": "e2e615132f29",
+  "sourceId": "yt-data-driven-nyc",
+  "sourceType": "youtube",
+  "sourceName": "Data Driven NYC",
+  "title": "The Physics of 4-Bit AI Quantization #ai #podcast",
+  "url": "https://www.youtube.com/shorts/NrHdEn8Y9lE",
+  "published": "2026-07-07T16:00:34.000Z",
+  "durationSec": 33,
+  "description": "Watch the Full Episode with Bryan Catanzaro",
+  "discoveredVia": "feed",
+  "status": "skipped",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.279Z",
+  "skipReason": "33-second teaser clip for a full Bryan Catanzaro episode; no transcript and no substantive description"
+}

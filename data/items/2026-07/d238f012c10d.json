@@ -1,0 +1,31 @@
+{
+  "id": "d238f012c10d",
+  "sourceId": "yt-nate-b-jones",
+  "sourceType": "youtube",
+  "sourceName": "Nate B Jones",
+  "title": "Fable 5 doesn't want your prompt. It wants the whole job. #ClaudeFable5 #Fable5 #Claude #AI",
+  "url": "https://www.youtube.com/shorts/_qiFCABxvpo",
+  "published": "2026-07-05T03:00:39.000Z",
+  "durationSec": 31,
+  "description": "Everyone who got burned asking AI for big things in 2023 trained themselves to ask small, and almost nobody has updated that habit since, which means most people are quietly underusing the most capable model available right now.\n\nThe way through is not better prompting. It is picking one gnarly job nobody on your team owns, assembling the data it needs, writing down what done looks like, and handing the whole thing over. That takes a few hours of prep and can save you weeks, and it is a completely different way of working than anything you have done with a chatbot.\n\nFable 5 is back, and it is only generally available for a few more days before it moves to paid credits, so this is the window to actually try this.\n\nFull breakdown: https://natesnewsletter.substack.com/p/claude-fable-5-how-to-use?r=1z4sm5&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true\n\n\nMy Links 🔗 Newsletter: https://natesnewsletter.substack.com/\n👉🏻 X: https://x.com/natebjones\n👉🏻 TikTok: https://www.tiktok.com/@nate.b.jones\n👉🏻 Instagram: https://www.instagram.com/nate.b.jones",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.339Z",
+  "summary": "A 31-second clip: people who got burned asking AI for big things in 2023–24 (lost threads, invented sources, confident wrong numbers) trained themselves to ask small and never updated, so they underuse Fable 5. Bigger now means the model can pick up and carry a whole job — think a full consulting engagement — with you reviewing at the end. The task is imagining something large enough; the description adds a few hours assembling data and defining done can save weeks, and notes Fable 5's free window before it moves to paid credits.",
+  "keyPoints": [
+    "The ask-small habit is a 2023 scar, not a current constraint — most people are quietly underusing frontier models",
+    "Give Fable 5 a consulting-engagement-scale job: assemble the data, write down what done looks like, hand the whole thing over, review at the end"
+  ],
+  "whyItMatters": "Echoes how you already work: scope whole jobs with defined done-criteria for Fable rather than incremental prompts.",
+  "topics": [
+    "agentic-coding",
+    "agents"
+  ],
+  "people": [
+    "Nate B Jones"
+  ],
+  "companies": [
+    "Anthropic"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "2ea3e1eaebc3",
+  "sourceId": "blog-simon-willison",
+  "sourceType": "blog",
+  "sourceName": "Simon Willison",
+  "title": "llm-meta-ai 0.1",
+  "url": "https://simonwillison.net/2026/Jul/9/llm-meta-ai",
+  "published": "2026-07-09T16:12:20.000Z",
+  "durationSec": null,
+  "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-meta-ai/releases/tag/0.1\">llm-meta-ai 0.1</a></p>\n        <p>Let's LLM run prompts against the new <a href=\"https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/\">muse-spark-1.1</a> model.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/llm\">llm</a>, <a href=\"https://simonwillison.net/tags/meta\">meta</a></p>",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "summary": "One-line release note: llm-meta-ai 0.1 is a new plugin for Willison's LLM CLI that runs prompts against Meta's new muse-spark-1.1 model via the Meta AI API. The post is just a link to the GitHub release — no benchmarks, pricing, or usage details. Content is thin; an announcement, not an article.",
+  "keyPoints": [
+    "llm-meta-ai 0.1 adds Meta's muse-spark-1.1 model to the LLM command-line tool",
+    "Announcement-only post linking to the GitHub release; no performance or pricing details given"
+  ],
+  "whyItMatters": "Meta's muse-spark-1.1 is now scriptable from the LLM CLI if you want to benchmark it against Claude on your own tasks.",
+  "topics": ["model-releases"],
+  "people": ["Simon Willison"],
+  "companies": ["Meta"],
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.744Z"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "801c24ae61d4",
+  "sourceId": "yt-matt-pocock",
+  "sourceType": "youtube",
+  "sourceName": "Matt Pocock",
+  "title": "New Skills! v1.1 brings /wayfinder, /research, /implement, /to-spec, /to-tickets",
+  "url": "https://www.youtube.com/watch?v=A8mokin_YOs",
+  "published": "2026-07-08T14:26:10.000Z",
+  "durationSec": 911,
+  "description": "Skills v1.1 is here with major updates including renamed flow skills (/to-spec, /to-tickets), improved grilling, a complete development lifecycle, and the new Wayfinder skill for planning large projects.\n\n0:00 v1.1 Is Ready!\n0:37 /to-spec, /to-tickets\n2:34 Grilling skill improvements\n4:06 Complete development lifecycle flow\n6:45 Code review with refactoring smells\n7:52 Introducing Wayfinder for large plans\n11:21 Supporting skills: research and prototype\n12:12 TDD skill updates\n13:15 Migration guide and closing thoughts\n13:59 AI Coding Crash Course announcement\n\nTo update your skills, run: npx skills add mattpocock/skills\n\nMy Skills Repo: https://github.com/mattpocock/skills\n\nKeep up to date with my skills here:\n\nhttps://aihero.dev/skills/subscribe\n\nFollow Matt on Twitter\n\nhttps://twitter.com/mattpocockuk\n\nJoin the Discord:\n\nhttps://aihero.dev/discord",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.661Z",
+  "summary": "Matt Pocock releases v1.1 of his open skills repo (mattpocock/skills). Flow skills are renamed to /to-spec and /to-tickets, the grilling skill is improved, code review gains refactoring smells, TDD gets updates, and the skills now form a complete development lifecycle. The headline addition is Wayfinder, a skill for planning large projects, plus supporting /research and /prototype skills; update via `npx skills add mattpocock/skills`. Based on the video description and chapters; no transcript available.",
+  "keyPoints": [
+    "Skills v1.1 renames flow skills to /to-spec and /to-tickets and improves the grilling skill",
+    "New Wayfinder skill targets planning large projects; /research and /prototype are supporting skills",
+    "The set now covers a complete development lifecycle: spec, tickets, implement, code review with refactoring smells, TDD",
+    "Update with `npx skills add mattpocock/skills`; repo at github.com/mattpocock/skills"
+  ],
+  "whyItMatters": "Pocock's skills repo is the closest public analogue to your own skill-building work — v1.1's lifecycle structure and Wayfinder are worth studying.",
+  "topics": ["skills-and-harnesses", "agentic-coding"],
+  "people": ["Matt Pocock"],
+  "companies": []
+}

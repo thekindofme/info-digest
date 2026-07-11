@@ -1,0 +1,25 @@
+{
+  "id": "d015b138db17",
+  "sourceId": "company-anthropic",
+  "sourceType": "blog",
+  "sourceName": "Anthropic Newsroom",
+  "title": "Ben Bernanke appointed to Anthropic's Long-Term Benefit Trust",
+  "url": "https://www.anthropic.com/news/ben-bernanke",
+  "published": "2026-07-09T00:00:00.000Z",
+  "durationSec": null,
+  "description": "Former Federal Reserve Chair and Nobel laureate Ben Bernanke joins Anthropic's Long-Term Benefit Trust, the independent body with power to appoint board members.",
+  "discoveredVia": "entity-search",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T13:00:00.000Z",
+  "summary": "Ben Bernanke — Fed Chair 2006-2014 and 2022 economics Nobel laureate — joins Anthropic's Long-Term Benefit Trust, the independent governance body that can appoint Anthropic board members. Trustees hold no equity and share no profits. Anthropic frames the pick around AI's economic and workforce effects, citing Bernanke's crisis-management and economic-disruption background. He joins chair Neil Buddy Shah, Richard Fontaine, and Mariano-Florentino Cuellar.",
+  "keyPoints": [
+    "The LTBT is Anthropic's independent oversight body with authority to appoint board members; trustees are equity-free",
+    "Bernanke's mandate maps to AI's economic and labor-market impact, a growing Anthropic research and policy focus",
+    "Fellow trustees: Neil Buddy Shah (chair), Richard Fontaine, Mariano-Florentino Cuellar — health, security, law, policy coverage"
+  ],
+  "whyItMatters": "Anthropic elevating a macroeconomist to its board-appointing trust shows how seriously it treats AI labor-market disruption — the market your agent tools sell into.",
+  "topics": ["ai-policy", "ai-business"],
+  "people": ["Ben Bernanke"],
+  "companies": ["Anthropic"]
+}

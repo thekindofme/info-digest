@@ -1,0 +1,30 @@
+{
+  "id": "3cbf0a1f3161",
+  "sourceId": "blog-sean-goedecke",
+  "sourceType": "blog",
+  "sourceName": "Sean Goedecke",
+  "title": "In defense of not understanding your codebase",
+  "url": "https://seangoedecke.com/in-defense-of-not-understanding-your-codebase",
+  "published": "2026-07-11T00:00:00.000Z",
+  "durationSec": null,
+  "description": "As a software engineer, how well do you have to understand your own codebase? My guess is that people who work on small codebases with low-turnover teams (say, Redis or games like The Witness ) would say “obviously you have to understand it completely, otherwise you can’t do good work”. I’d also guess that people who work on large codebases with high-turnover teams (say, the Google web search backend or GitHub) would say “obviously you can’t understand it completely, you just have to do the best you can in your local area”. These are two largely different ways of programming with different methods, practices and cultures 1 . However, the first group is over-represented in online discussion about software engineering 2 . I want to defend the second group against the first. In many software engineering environments, there’s nothing wrong with being in a state of partial understanding. In fact, in large systems a partial understanding is the best you can do. Against “programming as theory building” The best articulation of the “you have to understand your codebase” side is Peter Naur’s famous paper Programming as Theory Building . I like this paper, but I think it goes too far in that direction. Naur’s core point is that when programmers work on a program, the code is really just a by-product, and the main product they’re working on is their “theory of the program”. That’s made up of their intuitive sense of what’s happening and why, which can only be partially captured by code or documentation. If they lost the code, they could rewrite the program easily. If they lost their understanding (say, if the team experienced 100% turnover), they would struggle to make sense of the code. So far, so good, but Naur goes further than this. He says that the theory should not be reconstructed from the code. According to Naur, you’re better off scrapping the program entirely and having a new team rebuild it from scratch , building up a new theory in the process 3 : reestablishing t…",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.906Z",
+  "summary": "Argues partial understanding of a codebase is normal and often optimal in large systems, pushing back on Peter Naur's 'Programming as Theory Building.' Naur said lost theory can't be rebuilt from code and programs should be rewritten from scratch; Goedecke counters that abandoned codebases get resurrected successfully and full rewrites at modern scale are impossible (GCC: ~100k lines in 1987 to 14M+ by 2015). Theory-building is one tradeoff among speed, compliance, and team flexibility.",
+  "keyPoints": [
+    "Naur's claim that a program's 'theory' can't be reconstructed from code no longer holds — new teams resurrect abandoned codebases by tracing flows end-to-end",
+    "GCC grew from ~100k lines (1987) to 14M+ (2015); at that scale nobody holds a complete theory and everyone operates with a partially incorrect one",
+    "'To be effective, you have to figure out a way to work with a merely partially-correct theory'",
+    "Maintaining mental models competes with speed, security patches, and dependency use — and often legitimately loses"
+  ],
+  "whyItMatters": "If partial understanding works for humans in large systems, it legitimizes agent workflows where you don't fully read the code being written.",
+  "topics": [
+    "engineering-practice"
+  ],
+  "people": [
+    "Sean Goedecke"
+  ],
+  "companies": []
+}

@@ -1,0 +1,30 @@
+{
+  "id": "fff38a0433d1",
+  "sourceId": "blog-ai-hero",
+  "sourceType": "blog",
+  "sourceName": "AI Hero (Matt Pocock)",
+  "title": "The /teach Skill",
+  "url": "https://www.aihero.dev/skills-teach",
+  "published": "2026-07-08T15:28:44.000Z",
+  "durationSec": null,
+  "description": "",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.700Z",
+  "summary": "Pocock's /teach skill turns Claude into a stateful multi-session tutor instead of a one-off explainer. It creates a dedicated workspace directory holding a learning mission, a vetted resource list, numbered HTML lessons, reference sheets, and progress records, and grounds teaching in high-trust citations rather than model knowledge. Pedagogy is deliberate: spaced repetition, interleaving, and retrieval practice targeting the learner's zone of proximal development, distinguishing storage strength from momentary fluency. Install via npx skills add mattpocock/skills --skill=teach.",
+  "keyPoints": [
+    "Stateful workspace: mission statement, vetted resources, numbered lessons, reference sheets, learning records tracked across sessions",
+    "Teaching grounded in high-trust citations, not the model's own recall",
+    "Uses desirable difficulty — spaced repetition and interleaving — and tracks progress to pick what to teach next",
+    "Distinguishes storage strength (retention) from fluency (momentary recall)"
+  ],
+  "whyItMatters": "A worked example of a skill that persists structured state across sessions — a pattern reusable in your own skill designs.",
+  "topics": [
+    "skills-and-harnesses"
+  ],
+  "people": [
+    "Matt Pocock"
+  ],
+  "companies": []
+}

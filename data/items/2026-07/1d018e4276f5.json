@@ -1,0 +1,30 @@
+{
+  "id": "1d018e4276f5",
+  "sourceId": "blog-ai-hero",
+  "sourceType": "blog",
+  "sourceName": "AI Hero (Matt Pocock)",
+  "title": "The /writing-great-skills Skill",
+  "url": "https://www.aihero.dev/skills-writing-great-skills",
+  "published": "2026-07-08T15:28:46.000Z",
+  "durationSec": null,
+  "description": "",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.700Z",
+  "summary": "Matt Pocock's reference guide for authoring agent skills, framed as wrangling determinism out of a stochastic system — the goal is a repeatable process, not identical output. It weighs context load (model-invoked skills keep descriptions in the window) against cognitive load (user-invoked skills must be remembered; most skills should be user-invoked), and gives four design levers: leading words, information hierarchy via progressive disclosure, pruning, and diagnosing failure modes like premature completion, duplication, and sprawl.",
+  "keyPoints": [
+    "A skill's job is to wrangle determinism out of a stochastic system — predictability over cleverness",
+    "Model-invoked skills cost context tokens; user-invoked skills cost user memory — most skills should be user-invoked",
+    "Four levers: leading words (compact pre-trained concepts), progressive disclosure to references, pruning, and named failure modes"
+  ],
+  "whyItMatters": "A concrete rubric for the skills you author — including the model-routing skill — on when a skill should be model- vs user-invoked.",
+  "topics": [
+    "skills-and-harnesses",
+    "agentic-coding"
+  ],
+  "people": [
+    "Matt Pocock"
+  ],
+  "companies": []
+}

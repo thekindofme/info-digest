@@ -1,0 +1,32 @@
+{
+  "id": "b1619a08a4e2",
+  "sourceId": "blog-latent-space",
+  "sourceType": "blog",
+  "sourceName": "Latent Space",
+  "title": "[AINews] Lilian Weng summarizes 35 papers on Harness Engineering for RSI",
+  "url": "https://www.latent.space/p/ainews-lilian-weng-summarizes-35",
+  "published": "2026-07-08T02:20:25.000Z",
+  "durationSec": null,
+  "description": "a quiet day lets us read some condensed insight",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:53.073Z",
+  "summary": "AINews issue anchored by Lilian Weng's recap of 35 papers on harness engineering for recursive self-improvement: gains today come from external harnesses (ACE, Meta-Harnesses, Darwin Gödel Machine lineage) rather than weight updates, and 'the need to specify goals and context will not disappear.' Other items: Meta's Muse image/video models rank #2/#3 on arenas, Claude Cowork expands to mobile/web with Fable 5 access extended through July 12, and Liquid AI's Antidoom cuts reasoning-loop failures (LFM2.5: 10.2% to 1.4%).",
+  "keyPoints": [
+    "Weng: self-improvement today is harness engineering — scaffolds and loops around models, not weight modification",
+    "'The need to specify goals and context will not disappear' even as improvements get internalized into core models",
+    "Cites ACE, Meta-Harnesses, The AI Scientist, ShinkaEvolve, and Darwin Gödel Machine as the RSI-harness lineage",
+    "Sidebar news: Claude Fable 5 access extended through July 12; Liquid AI Antidoom cut LFM2.5 loop failures from 10.2% to 1.4%"
+  ],
+  "whyItMatters": "Harness engineering is literally your job — Weng's 35-paper synthesis is a reading map for designing better agent scaffolds.",
+  "topics": [
+    "ai-research",
+    "skills-and-harnesses",
+    "agents"
+  ],
+  "people": [
+    "Lilian Weng"
+  ],
+  "companies": []
+}

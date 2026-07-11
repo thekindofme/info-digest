@@ -1,0 +1,31 @@
+{
+  "id": "d9aedbf9734e",
+  "sourceId": "blog-latent-space",
+  "sourceType": "blog",
+  "sourceName": "Latent Space",
+  "title": "[AINews] SpaceXAI launches Grok 4.5, first Opus-class model post Cursor acquisition",
+  "url": "https://www.latent.space/p/ainews-spacexai-launches-grok-45",
+  "published": "2026-07-09T06:05:41.000Z",
+  "durationSec": null,
+  "description": "SpaceXAI continues to move faster than any other frontier lab on earth.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:53.073Z",
+  "summary": "SpaceXAI launched Grok 4.5 with Cursor: 1.5T parameters (3x Grok 4.3), 500K context (1M promised), priced $2/$6 per 1M tokens with a 75% cache discount, pitched as Opus-class but faster and cheaper. Artificial Analysis ranks it 4th overall (54) behind Fable 5, GPT-5.5, and Opus 4.8, with a Coding Agent Index of 76 and average output tokens ~60% lower than Opus 4.8. Cursor doubled usage limits for the first week, with day-zero support on OpenRouter, Grok Build, and Hermes Agent.",
+  "keyPoints": [
+    "1.5T params, 500K context, $2/$6 per 1M tokens with 75% cache discount — Opus-class positioning at lower cost",
+    "Artificial Analysis: 4th overall at 54, Coding Agent Index 76, $0.31 per Intelligence Index task",
+    "Output tokens average ~60% lower than Opus 4.8; first Opus-class release since the Cursor acquisition"
+  ],
+  "whyItMatters": "A cheap Opus-class coding model is exactly the kind of routing target your model-routing skill should track.",
+  "topics": [
+    "model-releases",
+    "agentic-coding"
+  ],
+  "people": [],
+  "companies": [
+    "SpaceXAI",
+    "Cursor"
+  ]
+}

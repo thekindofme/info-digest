@@ -15,6 +15,7 @@ export async function fetchYouTubeTranscript(url, { timeoutMs = 120_000 } = {}) 
   try {
     const { stdout } = await execFileP('yt-dlp', [
       '--skip-download',
+      '--no-simulate', // --print alone implies simulate, which suppresses subtitle writing
       '--write-auto-subs', '--write-subs',
       '--sub-langs', 'en.*,en',
       '--sub-format', 'vtt',

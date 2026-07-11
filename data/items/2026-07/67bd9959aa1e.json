@@ -1,0 +1,32 @@
+{
+  "id": "67bd9959aa1e",
+  "sourceId": "yt-ai-engineer",
+  "sourceType": "youtube",
+  "sourceName": "AI Engineer",
+  "title": "GTM Is You - Victoria Melnikova, Evil Martians",
+  "url": "https://www.youtube.com/watch?v=G6IlDzj8OjA",
+  "published": "2026-07-07T23:32:05.000Z",
+  "durationSec": 755,
+  "description": "In this talk, Victoria Melnikova revisits interviews with successful developer tool founders (Sam Lambert, David Cramer, Paul Copplestone, Ivan Burazin, Zeno Rocha, Jason Bosco) in San Francisco to derive optimal Go-To-Market tactics for developer tools and AI startups focusing on personal brand.\n\nSpeakers:\n- Victoria Melnikova (Evil Martians): Victoria run new business at Evil Martians and hosts Dev Propulsion Labs podcast\n  X/Twitter: https://x.com/vmelnikova_en\n  LinkedIn: https://www.linkedin.com/in/vmelnikova/\n  GitHub: https://github.com/vicamelnikova",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.851Z",
+  "summary": "(Title/description-based; no transcript available.) In this ~12-minute AI Engineer talk, Victoria Melnikova of Evil Martians distills go-to-market tactics for developer tools and AI startups from her interviews with founders including Sam Lambert (PlanetScale), David Cramer (Sentry), Paul Copplestone (Supabase), Ivan Burazin (Daytona), Zeno Rocha (Resend), and Jason Bosco (Typesense). The core thesis, per the title: for devtools, the founder's personal brand is the go-to-market motion.",
+  "keyPoints": [
+    "Thesis: in devtools GTM, the founder's personal brand does the selling — \"GTM is you\"",
+    "Tactics derived from interviews with founders of PlanetScale, Sentry, Supabase, Daytona, Resend, and Typesense",
+    "Melnikova runs new business at Evil Martians and hosts the Dev Propulsion Labs podcast"
+  ],
+  "whyItMatters": "If you ship devtools like the model-routing skill publicly, founder-brand-as-GTM is the distribution playbook these founders converged on.",
+  "topics": [
+    "ai-business",
+    "ai-products"
+  ],
+  "people": [
+    "Victoria Melnikova"
+  ],
+  "companies": [
+    "Evil Martians"
+  ]
+}

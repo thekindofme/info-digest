@@ -1,0 +1,30 @@
+{
+  "id": "da314e96ddef",
+  "sourceId": "blog-ai-hero",
+  "sourceType": "blog",
+  "sourceName": "AI Hero (Matt Pocock)",
+  "title": "The /implement Skill",
+  "url": "https://www.aihero.dev/skills-implement",
+  "published": "2026-07-08T15:28:39.000Z",
+  "durationSec": null,
+  "description": "",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.701Z",
+  "summary": "Pocock's /implement skill turns finalized specs and tickets into code: TDD with continuous typechecking, full test suite, then hand-off to code review before committing. Its core rule is building against pre-agreed 'seams' — stable interfaces settled before coding — rather than inventing interfaces mid-build, so tests target durable boundaries while implementation stays flexible. It is 'the hands, not the head': it executes the plan from the to-spec/to-tickets chain rather than reopening design decisions.",
+  "keyPoints": [
+    "implement only runs after specs are settled; if no spec exists, run to-spec or to-tickets first",
+    "It doesn't invent seams mid-build; it uses the ones already picked — tests target agreed stable interfaces",
+    "Pipeline: grill-with-docs → to-spec → to-tickets → implement → code-review; internally drives a tdd skill"
+  ],
+  "whyItMatters": "A clean plan/execute split for agent pipelines — the same shape as your route-cheap-models-for-execution, Fable-for-planning setup.",
+  "topics": [
+    "skills-and-harnesses",
+    "agentic-coding"
+  ],
+  "people": [
+    "Matt Pocock"
+  ],
+  "companies": []
+}

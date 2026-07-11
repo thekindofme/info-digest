@@ -1,0 +1,25 @@
+{
+  "id": "9e984bfcf377",
+  "sourceId": "yt-theo",
+  "sourceType": "youtube",
+  "sourceName": "Theo (t3.gg)",
+  "title": "The unexpected death of Codex",
+  "url": "https://www.youtube.com/watch?v=zl_Z5TNJB3U",
+  "published": "2026-07-11T05:07:16.000Z",
+  "durationSec": 1610,
+  "description": "Codex is gone and has been renamed to ChatGPT Codex and ChatGPT Work under a single unified app, and I have thoughts.\n\nThank you Blacksmith & DNSimple for sponsoring! \n- Blacksmith: https://soydev.link/Blacksmith \n- DNSimple: https://soydev.link/dnsimple\n\nSOURCES:\n- https://openai.com/chatgpt-work/\n- https://x.com/OpenAI/status/2075274271845404744\n- https://x.com/ajambrosino/status/2075274385645298157\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏\n\n#ai #coding #programming",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.728Z",
+  "summary": "Theo reacts to OpenAI retiring Codex as a standalone brand: it has been renamed ChatGPT Codex and folded, together with ChatGPT Work, into a single unified app announced on openai.com/chatgpt-work. He gives his takes on the rebrand and consolidation over a ~27-minute video. Summary is based on the title and description; no transcript was available.",
+  "keyPoints": [
+    "OpenAI has renamed Codex to ChatGPT Codex and merged it with ChatGPT Work into one unified app",
+    "The announcement came via openai.com/chatgpt-work and OpenAI's official X account",
+    "Theo frames the move as the 'death' of Codex as a standalone coding-agent product"
+  ],
+  "whyItMatters": "OpenAI consolidating Codex into ChatGPT reshapes the coding-agent landscape you compete in and compare Claude Code against.",
+  "topics": ["agentic-coding", "ai-products"],
+  "people": ["Theo Browne"],
+  "companies": ["OpenAI"]
+}

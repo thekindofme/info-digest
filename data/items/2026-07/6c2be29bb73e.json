@@ -1,0 +1,30 @@
+{
+  "id": "6c2be29bb73e",
+  "sourceId": "blog-ai-hero",
+  "sourceType": "blog",
+  "sourceName": "AI Hero (Matt Pocock)",
+  "title": "The /domain-modeling Skill",
+  "url": "https://www.aihero.dev/skills-domain-modeling",
+  "published": "2026-07-08T15:28:48.000Z",
+  "durationSec": null,
+  "description": "",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.701Z",
+  "summary": "Pocock's /domain-modeling skill actively builds a project's ubiquitous language: it challenges imprecise terms, stress-tests relationships with concrete scenarios, and records outcomes in a CONTEXT.md glossary (kept free of implementation detail) plus docs/adr/ for hard-to-reverse, genuinely traded-off decisions. Its key move is cross-referencing what you say against the codebase to surface contradictions between stated intent and implementation. For when words are the problem, not module structure.",
+  "keyPoints": [
+    "Two artifacts: CONTEXT.md as the canonical glossary (no implementation details) and docs/adr/ for high-bar, hard-to-reverse decisions",
+    "The critical move: cross-reference stated vocabulary against the codebase to surface contradictions",
+    "Trigger on overloaded or conflicting terms ('account', 'cancellation'); skip when the problem is module structure"
+  ],
+  "whyItMatters": "A CONTEXT.md glossary skill slots neatly into cmux, where multiple agents need one shared vocabulary for the task board domain.",
+  "topics": [
+    "skills-and-harnesses",
+    "agentic-coding"
+  ],
+  "people": [
+    "Matt Pocock"
+  ],
+  "companies": []
+}

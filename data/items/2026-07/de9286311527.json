@@ -1,0 +1,28 @@
+{
+  "id": "de9286311527",
+  "sourceId": "blog-openai-news",
+  "sourceType": "blog",
+  "sourceName": "OpenAI News",
+  "title": "Helping K–12 educators build practical AI skills",
+  "url": "https://openai.com/index/k-12-educators-practical-skills",
+  "published": "2026-07-08T10:00:00.000Z",
+  "durationSec": null,
+  "description": "OpenAI Academy and the Walton Family Foundation are bringing hands-on AI Skills Jams to help K–12 educators build practical AI skills for the classroom.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:54.187Z",
+  "summary": "OpenAI announcement that OpenAI Academy, with the Walton Family Foundation, is running hands-on 'AI Skills Jams' to help K-12 educators build practical classroom AI skills. Page unreachable (HTTP 403), so this is description-based; participant numbers, funding, and format details could not be extracted.",
+  "keyPoints": [
+    "OpenAI Academy and the Walton Family Foundation are running 'AI Skills Jams' for K-12 educators",
+    "Page unreachable; scale and funding details not extracted"
+  ],
+  "whyItMatters": "Minor for you — signals OpenAI's education outreach push; little engineering relevance.",
+  "topics": [
+    "ai-policy"
+  ],
+  "people": [],
+  "companies": [
+    "OpenAI"
+  ]
+}

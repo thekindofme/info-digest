@@ -1,0 +1,30 @@
+{
+  "id": "4631b0e8b93c",
+  "sourceId": "blog-ai-hero",
+  "sourceType": "blog",
+  "sourceName": "AI Hero (Matt Pocock)",
+  "title": "The /code-review Skill",
+  "url": "https://www.aihero.dev/skills-code-review",
+  "published": "2026-07-08T15:28:40.000Z",
+  "durationSec": null,
+  "description": "",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.703Z",
+  "summary": "Pocock's /code-review skill judges a diff against a fixed reference point along two deliberately separate axes, each run as its own sub-agent: Standards (repo conventions plus ~12 baseline code smells like Mysterious Name and Duplicated Code) and Spec (does the change fulfill the referenced issue or spec). Findings land under separate headings with no blended verdict, because 'a change can pass one axis and fail the other, and a single blended verdict lets one mask the other.'",
+  "keyPoints": [
+    "Two independent sub-agents: Standards (conventions + ~12 baseline code smells) and Spec (does the diff meet requirements)",
+    "No blended verdict: 'a change can pass one axis and fail the other, and a single blended verdict lets one mask the other'",
+    "Sits at the review stage of his build chain — after the implement skill, before final commits"
+  ],
+  "whyItMatters": "The standards/spec axis split is a cheap upgrade to your own review skills and cmux task verification steps.",
+  "topics": [
+    "skills-and-harnesses",
+    "agentic-coding"
+  ],
+  "people": [
+    "Matt Pocock"
+  ],
+  "companies": []
+}

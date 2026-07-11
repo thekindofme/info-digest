@@ -1,0 +1,30 @@
+{
+  "id": "306611bff08a",
+  "sourceId": "blog-chamath",
+  "sourceType": "blog",
+  "sourceName": "Chamath Substack",
+  "title": "The New Private Asset",
+  "url": "https://chamath.substack.com/p/privacy-tokens",
+  "published": "2026-07-09T16:42:02.000Z",
+  "durationSec": null,
+  "description": "Privacy tokens were delisted from exchanges 73 times in 2025, yet they became crypto's best-performing sector. Here's why.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:54.552Z",
+  "summary": "Chamath argues privacy tokens became crypto's best-performing sector (+127.3% in a year) despite 73 exchange delistings in 2025, because they fix Bitcoin's fungibility problem: transparent ledgers create 'tainted' coins that trade at a discount. Zero-knowledge proofs let networks verify transactions while hiding sender, receiver, and amounts. He maps three approaches — Monero (mandatory privacy), Zcash (optional), and emerging private digital dollars — and a compliance split across the sector.",
+  "keyPoints": [
+    "Privacy tokens gained 127.3% over the past year while other crypto categories declined, despite 73 exchange delistings in 2025",
+    "Bitcoin's transparent ledger breaks fungibility — 'one bitcoin doesn't necessarily have the same market value as another'",
+    "Zero-knowledge proofs verify transaction validity while hiding sender, receiver, and amounts",
+    "Sector splits into mandatory privacy (Monero), optional privacy (Zcash), and private digital dollars"
+  ],
+  "whyItMatters": "Outside your core beat, but a clean explainer of why ZK-proof privacy is gaining market traction despite regulatory pressure.",
+  "topics": [
+    "crypto"
+  ],
+  "people": [
+    "Chamath Palihapitiya"
+  ],
+  "companies": []
+}

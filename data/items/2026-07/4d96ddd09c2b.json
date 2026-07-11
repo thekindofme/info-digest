@@ -1,0 +1,32 @@
+{
+  "id": "4d96ddd09c2b",
+  "sourceId": "yt-nate-b-jones",
+  "sourceType": "youtube",
+  "sourceName": "Nate B Jones",
+  "title": "This time ... the rumors are true. #ClaudeFable5 #Fable5 #Claude #AI #aitools",
+  "url": "https://www.youtube.com/shorts/zs-2gPbQNQ4",
+  "published": "2026-07-06T03:00:32.000Z",
+  "durationSec": 18,
+  "description": "I know. There are always rumors, and every release comes with the same breathless script — terrifying, speechless, best ever — so tuning it out became the smart move. I tune it out too. But this time Claude Fable 5 actually clears the bar.\n\nHere is where it shows up, minus the adjectives: Fable 5 is a much bigger pre-trained model, and the jump is in how much work you can hand it at once, not in a benchmark chart. Most of your day still feels the same until you change the size of what you ask for — and that part is on you, not the model.\n\nIt is back, and only generally available for a few more days before it moves to paid credits, so this is the week to see if the rumors hold up for your own work.\n\nFull breakdown: https://natesnewsletter.substack.com/p/claude-fable-5-how-to-use?r=1z4sm5&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true\n\nMy Links 🔗 Newsletter: https://natesnewsletter.substack.com/\n👉🏻 X: https://x.com/natebjones\n👉🏻 TikTok: https://www.tiktok.com/@nate.b.jones\n👉🏻 Instagram: https://www.instagram.com/nate.b.jones",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.338Z",
+  "summary": "18-second short whose description carries the argument: Jones says he normally tunes out release hype, but Claude Fable 5 clears the bar. The gain isn't a benchmark chart — Fable 5 is a much bigger pre-trained model, and the jump shows up in how much work you can hand it at once; daily use feels the same until you change the size of what you ask for. He notes general availability ends within days before it moves to paid credits. No transcript; description-based.",
+  "keyPoints": [
+    "Fable 5's jump is in how much work you can hand it at once, not in a benchmark chart",
+    "'Most of your day still feels the same until you change the size of what you ask for — and that part is on you'",
+    "GA window closing: free general availability ends within days, then paid credits"
+  ],
+  "whyItMatters": "Argues for scaling up task size per prompt with Fable 5 — aligns with your routing skill reserving Fable for big work.",
+  "topics": [
+    "model-releases",
+    "agentic-coding"
+  ],
+  "people": [
+    "Nate B Jones"
+  ],
+  "companies": [
+    "Anthropic"
+  ]
+}

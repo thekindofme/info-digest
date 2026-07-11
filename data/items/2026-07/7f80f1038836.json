@@ -1,0 +1,27 @@
+{
+  "id": "7f80f1038836",
+  "sourceId": "blog-simon-willison",
+  "sourceType": "blog",
+  "sourceName": "Simon Willison",
+  "title": "sqlite-utils 4.0",
+  "url": "https://simonwillison.net/2026/Jul/7/sqlite-utils",
+  "published": "2026-07-07T15:42:43.000Z",
+  "durationSec": null,
+  "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/sqlite-utils/releases/tag/4.0\">sqlite-utils 4.0</a></p>\n        <p>See <a href=\"https://simonwillison.net/2026/Jul/7/sqlite-utils-4/\">sqlite-utils 4.0, now with database schema migrations</a> for details.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/sqlite-utils\">sqlite-utils</a></p>",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.745Z",
+  "summary": "sqlite-utils 4.0 — the 124th release and first major bump since 2020 — adds database schema migrations: sequential Python migration files tracked in a _sqlite_migrations table, built on table.transform(). Also new: nested transactions via db.atomic() and compound foreign keys. Breaking changes include CSV/TSV type detection by default and native upsert syntax. Claude Fable 5 reviewed the release candidates, writing 12 test scripts that found 4 blockers and 10 other issues (versus 5 scripts and minimal findings from GPT-5.5); the upgrade guide and release notes were written entirely by AI and verified by Willison.",
+  "keyPoints": [
+    "First major sqlite-utils release since 2020; migrations move from the experimental sqlite-migrate package into core",
+    "Migrations are sequential Python files tracked in _sqlite_migrations, using table.transform() for changes SQLite ALTER can't do; rollbacks deliberately omitted",
+    "Breaking: CSV/TSV imports detect column types by default, db.query() executes immediately, upserts use native INSERT ... ON CONFLICT",
+    "Claude Fable 5's pre-release review produced 12 test scripts finding 4 blockers + 10 issues, far outperforming GPT-5.5's 5 scripts",
+    "Release notes and upgrade guide were entirely AI-written, then verified by Willison"
+  ],
+  "whyItMatters": "A concrete example of Fable doing release QA that beats GPT-5.5 — a pattern (AI-written test scripts against RCs) you can copy for your own releases.",
+  "topics": ["engineering-practice", "agentic-coding"],
+  "people": ["Simon Willison"],
+  "companies": ["Anthropic"]
+}

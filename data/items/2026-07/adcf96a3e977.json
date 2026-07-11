@@ -1,0 +1,30 @@
+{
+  "id": "adcf96a3e977",
+  "sourceId": "yt-sequoia",
+  "sourceType": "youtube",
+  "sourceName": "Sequoia Capital",
+  "title": "Every Startup Has a Hole in the Ship — Kalshi's Tarek Mansour on the Problem You Can't Delegate",
+  "url": "https://www.youtube.com/shorts/D45jOrlzslA",
+  "published": "2026-07-09T16:58:50.000Z",
+  "durationSec": 86,
+  "description": "Every company has one leak the founder can't hand off. Tarek Mansour explains why most CEOs throw a rug over theirs — and why Kalshi's is proving what separates regulated prediction markets from the offshore players.\n\n#shorts #ceo #entrepreneur",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.306Z",
+  "summary": "Kalshi CEO Tarek Mansour's metaphor: every startup is a ship with a hole leaking water. Founders either stare at the hole all day — brutal but honest — or delegate it and throw a rug over it, and the covered hole eventually sinks the ship (Google vs AI being his example of a big company's hole). Kalshi's hole as of January: differentiating regulated onshore prediction markets from offshore operators, since polled users can't tell the difference; he says significant progress has been made but the hole isn't covered yet.",
+  "keyPoints": [
+    "The one leak a founder can't hand off: delegating it means someone rugs over it, and the rugged hole eventually sinks the ship",
+    "Kalshi's hole is reputational: users can't distinguish regulated onshore prediction markets from offshore players, so Kalshi has to clean up the industry's image"
+  ],
+  "whyItMatters": "Useful founder heuristic: name the hole in your ship explicitly and keep staring at it rather than delegating it away.",
+  "topics": [
+    "ai-business"
+  ],
+  "people": [
+    "Tarek Mansour"
+  ],
+  "companies": [
+    "Kalshi"
+  ]
+}

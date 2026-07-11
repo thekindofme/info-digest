@@ -1,0 +1,33 @@
+{
+  "id": "e6bc4973a2a6",
+  "sourceId": "blog-langchain",
+  "sourceType": "blog",
+  "sourceName": "LangChain Blog",
+  "title": "Tuning the harness, not the model: a Nemotron 3 Ultra playbook",
+  "url": "https://www.langchain.com/blog/tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook",
+  "published": "2026-07-08T22:35:23.000Z",
+  "durationSec": null,
+  "description": "We tuned an Nemotron 3 Ultra's harness to match Opus 4.8's best agent run at ~8x lower cost, changing only the scaffolding around it.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:54.485Z",
+  "summary": "LangChain tuned only the scaffolding around NVIDIA's Nemotron 3 Ultra on their Deep Agents suite: 0.80 baseline to 0.84 typical (0.86 best run) vs Opus 4.8's 0.87 best, at roughly 10x lower cost ($4.48 vs $43.48 per run) and latency parity. Wins came from targeted single-purpose instruction blocks, call caps, moving file-read guidance from tool descriptions into tool results, and injecting review prompts mid-conversation. Summarization improved most; conversation stayed flat — a model limit, not a harness one.",
+  "keyPoints": [
+    "Harness-only tuning took Nemotron 3 Ultra from 0.80 to 0.86 best-run vs Opus 4.8's 0.87, at $4.48 vs $43.48 per run",
+    "Biggest lever: put guidance where the model processes data — file-read instructions moved from tool descriptions into tool results",
+    "Playbook: evaluate, read traces, cluster failing trajectories, make targeted harness changes, re-screen cheaply before full runs",
+    "'Evals are the training data for harness engineering' — and flat scores after tuning mean the gap is in the weights, not the harness"
+  ],
+  "whyItMatters": "Strongest published evidence for your routing thesis: harness tuning lets a ~10x cheaper model nearly match a frontier agent.",
+  "topics": [
+    "skills-and-harnesses",
+    "evals",
+    "agents"
+  ],
+  "people": [],
+  "companies": [
+    "LangChain",
+    "NVIDIA"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "c067d73f47ec",
+  "sourceId": "blog-ai-hero",
+  "sourceType": "blog",
+  "sourceName": "AI Hero (Matt Pocock)",
+  "title": "The /to-tickets Skill",
+  "url": "https://www.aihero.dev/skills-to-tickets",
+  "published": "2026-07-06T15:19:04.000Z",
+  "durationSec": null,
+  "description": "A guide to the to-issues skill for turning plans and PRDs into tracer-bullet implementation issues.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.704Z",
+  "summary": "Pocock's /to-tickets skill turns a finalized spec or PRD into implementation tickets sliced as tracer bullets — thin vertical slices through schema, API, UI, and tests that are each independently demoable, making them safe for agents to execute in parallel (versus horizontal layer-slicing where nothing works until everything lands). It quizzes you on granularity, orders tickets blockers-first, and publishes either to local .scratch/<feature>/issues/ files or native GitHub/Linear issues with blocking links. Wide mechanical refactors get an expand-contract exception: add new form, migrate in batches with CI green, delete old form.",
+  "keyPoints": [
+    "Tracer-bullet tickets = thin vertical end-to-end slices, each independently verifiable — the unit that makes parallel agent execution safe",
+    "Publishes blockers-first with explicit blocking edges, to local files or GitHub/Linear",
+    "Expand-contract carve-out for wide mechanical refactors instead of one giant ticket",
+    "Designed to chain after /to-spec: spec first, then tickets"
+  ],
+  "whyItMatters": "This is essentially the task-board decomposition your cmux Task Board needs — tracer-bullet slicing is the ticket-granularity answer for parallel agents.",
+  "topics": [
+    "skills-and-harnesses",
+    "agentic-coding",
+    "ai-products"
+  ],
+  "people": [
+    "Matt Pocock"
+  ],
+  "companies": []
+}

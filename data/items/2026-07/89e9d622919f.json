@@ -1,0 +1,30 @@
+{
+  "id": "89e9d622919f",
+  "sourceId": "blog-simon-willison",
+  "sourceType": "blog",
+  "sourceName": "Simon Willison",
+  "title": "github-code Web Component",
+  "url": "https://simonwillison.net/2026/Jul/7/github-code-component",
+  "published": "2026-07-07T16:18:16.000Z",
+  "durationSec": null,
+  "description": "<p><strong>Tool:</strong> <a href=\"https://tools.simonwillison.net/github-code-component\">github-code Web Component</a></p>\n        <p>An experimental Web Component built using GPT-5.5 and <a href=\"https://gist.github.com/simonw/0e3db21947b5ae7e29e8a4f69a0b0617\">the following prompt</a>:</p>\n<blockquote>\n<p><code>let's build a Web Component for embedding code from GitHub</code></p>\n<p><code>&lt;github-code href=\"https://github.com/simonw/sqlite-ast/blob/437c759129154f05296324a7f82aa1246340dd14/sqlite_ast/parser.py#L9-L18\"&gt;&lt;/github-code&gt;</code></p>\n<p><code>It takes URLs like that, converts them to https://raw.githubusercontent.com/simonw/sqlite-ast/437c759129154f05296324a7f82aa1246340dd14/sqlite_ast/parser.py, then uses fetch() to fetch them and displays the specified range of lines - with line numbers, no syntax highlighting though</code></p>\n<p><code>Show me a preview web browser so I can see your work</code></p>\n</blockquote>\n<p>Here's what it looks like embedded on this page:</p>\n<p><github-code href=\"https://github.com/simonw/sqlite-ast/blob/437c759129154f05296324a7f82aa1246340dd14/sqlite_ast/parser.py#L9-L18\"></github-code></p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/github\">github</a>, <a href=\"https://simonwillison.net/tags/web-components\">web-components</a>, <a href=\"https://simonwillison.net/tags/gpt\">gpt</a></p>",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.745Z",
+  "summary": "Simon Willison built an experimental <github-code> Web Component with GPT-5.5 from a three-line prompt: it takes a GitHub blob URL with line anchors (#L9-L18), rewrites it to raw.githubusercontent.com, fetches it client-side, and renders the specified line range with line numbers (deliberately no syntax highlighting). He embeds a working example in the post and shares the full prompt as a gist.",
+  "keyPoints": [
+    "Whole component came from a ~3-sentence prompt to GPT-5.5, ending with 'Show me a preview web browser so I can see your work'",
+    "Converts github.com blob URLs with #L ranges into raw.githubusercontent.com URLs and fetches client-side",
+    "Deliberately minimal: line numbers, no syntax highlighting"
+  ],
+  "whyItMatters": "A prompt-to-widget velocity example, and a drop-in way to embed live GitHub code snippets in your digest site.",
+  "topics": [
+    "agentic-coding",
+    "typescript"
+  ],
+  "people": [
+    "Simon Willison"
+  ],
+  "companies": []
+}

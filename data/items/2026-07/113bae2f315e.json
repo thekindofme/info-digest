@@ -1,0 +1,25 @@
+{
+  "id": "113bae2f315e",
+  "sourceId": "yt-how-i-ai",
+  "sourceType": "youtube",
+  "sourceName": "How I AI (Claire Vo)",
+  "title": "My taste and the automated benchmark disagreed almost completely",
+  "url": "https://www.youtube.com/shorts/61-SoYQNewE",
+  "published": "2026-07-05T13:00:28.000Z",
+  "durationSec": 57,
+  "description": "I had both GPT-5.5 and Opus 4.8 judge the outputs, and neither was spiky enough. They missed things I flagged immediately on a visual pass, like broken prototypes and ignored wireframe constraints. Models can't yet see what a human eye catches in the first screenshot.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "summary": "57-second clip: the speaker had both GPT-5.5 and Opus 4.8 act as judges over generated outputs, and the LLM judges' rankings disagreed almost completely with their own taste. The judges missed defects a human flagged instantly on a visual pass — broken prototypes and ignored wireframe constraints. Claim: models can't yet see what a human eye catches in the first screenshot. No transcript; based on the description.",
+  "keyPoints": [
+    "GPT-5.5 and Opus 4.8 as LLM judges were \"not spiky enough\" — their scores diverged almost completely from human taste",
+    "Judges missed broken prototypes and ignored wireframe constraints that a human caught on the first screenshot",
+    "Visual QA remains a gap for LLM-as-judge evaluation of UI output"
+  ],
+  "whyItMatters": "Caution for LLM-as-judge evals on UI work — automated judges can miss exactly the visual defects your users see first.",
+  "topics": ["evals"],
+  "people": ["Claire Vo"],
+  "companies": [],
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.113Z"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "41b85c9cdb7a",
+  "sourceId": "blog-openai-news",
+  "sourceType": "blog",
+  "sourceName": "OpenAI News",
+  "title": "Our approach to government and national security partnerships",
+  "url": "https://openai.com/index/government-national-security-partnerships",
+  "published": "2026-07-08T13:30:00.000Z",
+  "durationSec": null,
+  "description": "Learn how OpenAI approaches government and national security partnerships, with principles for responsible AI use, democratic accountability, and public safety.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:54.186Z",
+  "summary": "OpenAI post outlining its approach to government and national security partnerships. Page unreachable (HTTP 403); per the feed description it lays out principles for responsible AI use, democratic accountability, and public safety in such partnerships. Specific partners, programs, or commitments could not be extracted.",
+  "keyPoints": [
+    "Frames OpenAI's national-security work around responsible use, democratic accountability, and public safety",
+    "Page unreachable; concrete partnerships and commitments not extracted"
+  ],
+  "whyItMatters": "Background on frontier labs formalizing government ties — context for policy constraints on the models you build on.",
+  "topics": [
+    "ai-policy"
+  ],
+  "people": [],
+  "companies": [
+    "OpenAI"
+  ]
+}

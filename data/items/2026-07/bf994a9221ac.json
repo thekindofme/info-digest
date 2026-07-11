@@ -1,0 +1,32 @@
+{
+  "id": "bf994a9221ac",
+  "sourceId": "blog-simon-willison",
+  "sourceType": "blog",
+  "sourceName": "Simon Willison",
+  "title": "sqlite-utils 4.0rc2",
+  "url": "https://simonwillison.net/2026/Jul/5/sqlite-utils",
+  "published": "2026-07-05T00:47:38.000Z",
+  "durationSec": null,
+  "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/sqlite-utils/releases/tag/4.0rc2\">sqlite-utils 4.0rc2</a></p>\n        <p>See <a href=\"https://simonwillison.net/2026/Jul/5/sqlite-utils-fable/\">sqlite-utils 4.0rc2, mostly written by Claude Fable (for about $149.25)</a>.</p>",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.745Z",
+  "summary": "sqlite-utils 4.0rc2 ships breaking transaction-semantics changes — auto-committing writes, eager db.query(), ValueError over AssertionError, safer delete_where() — and was mostly written by Claude Fable across 37 prompts touching 30 files, at an estimated $149.25 API cost. Fable found real bugs Simon hadn't, including delete_where() never committing (silent data loss). Workflow: a comprehensive review prompt, iterative fixes, GPT-5.5 cross-review, and reading documentation edits first.",
+  "keyPoints": [
+    "37 prompts, 30 files, ~$149.25 estimated unsubsidized API cost for a release candidate mostly written by Fable",
+    "Fable caught a silent data-loss bug: delete_where() never committed its changes",
+    "Cross-model review — GPT-5.5 auditing Fable's work — plus docs-first review to build understanding",
+    "Release notes suit agents: the writing needs to be 'boring, predictable and accurate'"
+  ],
+  "whyItMatters": "A worked example of Fable-led library maintenance with real costs — a template for your agentic release workflow.",
+  "topics": [
+    "agentic-coding"
+  ],
+  "people": [
+    "Simon Willison"
+  ],
+  "companies": [
+    "Anthropic"
+  ]
+}

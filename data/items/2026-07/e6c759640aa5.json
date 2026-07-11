@@ -1,0 +1,29 @@
+{
+  "id": "e6c759640aa5",
+  "sourceId": "yt-primeagen",
+  "sourceType": "youtube",
+  "sourceName": "ThePrimeTimeagen",
+  "title": "Postgres for Agents",
+  "url": "https://www.youtube.com/shorts/pTewOt0Lxyo",
+  "published": "2026-07-07T13:01:46.000Z",
+  "durationSec": 21,
+  "description": "Postgres for Agents #short",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.767Z",
+  "summary": "A 21-second clip of Prime reacting to Y Combinator's Garry Tan saying he wants his new project, GBrain, to be 'the Postgres for agents.' Prime's entire point is that nobody can explain what that phrase means: 'Can somebody please tell me what that means? I'm pretty sure it's just markdown.' Content is thin — one joke about agent-memory branding.",
+  "keyPoints": [
+    "Garry Tan pitches GBrain as 'the Postgres for agents'; Prime's response: 'I'm pretty sure it's just markdown'",
+    "Captures the skepticism that agent-memory products are rebranded markdown files"
+  ],
+  "whyItMatters": "A reminder that much 'agent memory infrastructure' is markdown context files — evaluate such products against that baseline.",
+  "topics": [
+    "agents"
+  ],
+  "people": [
+    "ThePrimeagen",
+    "Garry Tan"
+  ],
+  "companies": []
+}

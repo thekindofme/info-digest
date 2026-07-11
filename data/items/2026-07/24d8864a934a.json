@@ -1,0 +1,16 @@
+{
+  "id": "24d8864a934a",
+  "sourceId": "yt-data-driven-nyc",
+  "sourceType": "youtube",
+  "sourceName": "Data Driven NYC",
+  "title": "The Real Reason Enterprises Need Open Source AI #ai #podcast",
+  "url": "https://www.youtube.com/shorts/Xh88iBU7j0c",
+  "published": "2026-07-05T16:00:38.000Z",
+  "durationSec": 35,
+  "description": "Watch the Full Episode with Bryan Catanzaro",
+  "discoveredVia": "feed",
+  "status": "skipped",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.279Z",
+  "skipReason": "35-second teaser clip; no transcript and the description only points to the full Bryan Catanzaro episode — no substance to summarize"
+}

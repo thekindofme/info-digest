@@ -1,0 +1,26 @@
+{
+  "id": "15a5eaa7b7cd",
+  "sourceId": "blog-ai-hero",
+  "sourceType": "blog",
+  "sourceName": "AI Hero (Matt Pocock)",
+  "title": "The /diagnosing-bugs Skill",
+  "url": "https://www.aihero.dev/skills-diagnosing-bugs",
+  "published": "2026-07-08T15:28:43.000Z",
+  "durationSec": null,
+  "description": "",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "summary": "Pocock documents his /diagnosing-bugs skill for Claude agents (install: npx skills add mattpocock/skills --skill=diagnosing-bugs). Its core rule: refuse to hypothesize until there is a tight feedback loop — a reproducible command that currently fails on the bug. Then tighten the loop toward ~2-second deterministic runs, rank falsifiable hypotheses before testing any, instrument with tagged debug output, and finish with a fix plus regression test, removing debug tags at the end.",
+  "keyPoints": [
+    "Non-negotiable first step: a runnable repro command that fails before any theorizing — \"the tight loop is the skill\"",
+    "Tighten the loop for speed and determinism: target 2-second runs instead of 30-second flaky ones",
+    "Rank falsifiable hypotheses, instrument systematically with tagged debug output, verify with a regression test",
+    "Aimed at hard cases: intermittent failures, regressions between known states, bugs resisting quick diagnosis"
+  ],
+  "whyItMatters": "A ready-made Claude Code skill encoding repro-first debugging discipline — directly installable into your setup.",
+  "topics": ["skills-and-harnesses", "agentic-coding"],
+  "people": ["Matt Pocock"],
+  "companies": [],
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.702Z"
+}

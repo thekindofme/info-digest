@@ -1,0 +1,26 @@
+{
+  "id": "208f9ca266b3",
+  "sourceId": "yt-ai-engineer",
+  "sourceType": "youtube",
+  "sourceName": "AI Engineer",
+  "title": "From fork() to Fleet: Designing an Agent Sandbox Cloud — Abhishek Bhardwaj, OpenAI",
+  "url": "https://www.youtube.com/watch?v=OqM67QG_Ikk",
+  "published": "2026-07-08T02:50:16.000Z",
+  "durationSec": null,
+  "description": "Sandboxes unleash agents by giving them secure, fully functional computers where they can tackle diverse tasks with minimal setup. This talk explores the architectural challenges of building an agent sandbox cloud. We compare runtime isolation technologies and their trade-offs, examine persistence and storage as the next major unlock for agent capabilities, and discuss the key decisions involved in orchestrating and scaling sandboxes.\n\nAbhishek Bhardwaj works on Agent and Reinforcement Learning Infrastructure at OpenAI. He builds systems that enable large-scale model training in RL environments, as well as secure and scalable cloud sandboxes for OpenAI’s agents. Before joining OpenAI, he created Arrakis, an open-source sandbox for AI agents. Previously, he worked at Google on ChromeOS and foundational microVM technologies, and at Replit on core infrastructure and early versions of Replit Agent.",
+  "discoveredVia": "feed",
+  "status": "skipped",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.851Z",
+  "skipReason": "content unavailable — the video is a scheduled YouTube premiere that airs in 2 days; no transcript or content exists yet",
+  "topics": [
+    "agents",
+    "ai-infra"
+  ],
+  "people": [
+    "Abhishek Bhardwaj"
+  ],
+  "companies": [
+    "OpenAI"
+  ]
+}

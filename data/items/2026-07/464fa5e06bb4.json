@@ -1,0 +1,30 @@
+{
+  "id": "464fa5e06bb4",
+  "sourceId": "yt-theo",
+  "sourceType": "youtube",
+  "sourceName": "Theo (t3.gg)",
+  "title": "The Eras of AI Agents",
+  "url": "https://www.youtube.com/shorts/5d--YJIflSc",
+  "published": "2026-07-10T16:00:18.000Z",
+  "durationSec": 33,
+  "description": "As much as I don't like Anthropic, we can still infer the different 'eras' of agentic coding by a few of their model releases, and here's how I think about them\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏\n\n#ai #programming #coding",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.728Z",
+  "summary": "A 33-second short in which Theo sketches the 'eras' of agentic coding, delimited by Anthropic model releases. Transcript unavailable, so this is title/description-based; beyond the framing that major Claude releases each defined a new era of agent capability, no specifics could be extracted from so short a clip.",
+  "keyPoints": [
+    "Theo frames agentic coding history as eras marked by successive Anthropic model releases",
+    "Transcript unavailable; only the description's framing is known — content is thin"
+  ],
+  "whyItMatters": "Background signal on how the dev community periodizes agent capability jumps by Claude releases; no actionable detail.",
+  "topics": [
+    "agentic-coding"
+  ],
+  "people": [
+    "Theo Browne"
+  ],
+  "companies": [
+    "Anthropic"
+  ]
+}

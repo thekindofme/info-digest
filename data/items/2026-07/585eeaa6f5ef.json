@@ -1,0 +1,30 @@
+{
+  "id": "585eeaa6f5ef",
+  "sourceId": "blog-ai-hero",
+  "sourceType": "blog",
+  "sourceName": "AI Hero (Matt Pocock)",
+  "title": "The /triage Skill",
+  "url": "https://www.aihero.dev/skills-triage",
+  "published": "2026-07-08T15:28:44.000Z",
+  "durationSec": null,
+  "description": "",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.701Z",
+  "summary": "Matt Pocock documents his /triage skill: a state machine for issue trackers that gives each item exactly one category (bug or enhancement) and one state (needs-triage, needs-info, ready-for-agent, ready-for-human, wontfix). It verifies before labeling — reproducing bugs from reporter steps, checking out and testing PRs, consulting an .out-of-scope/ directory for prior rejections — and recommends-and-waits rather than acting autonomously. ready-for-agent items require a verified claim plus a detailed brief.",
+  "keyPoints": [
+    "One category and one lifecycle state per issue; the skill recommends and waits instead of auto-applying labels",
+    "Bugs get reproduced and PRs get tested before triage decisions; prior rejections live in .out-of-scope/",
+    "ready-for-agent requires verification plus a detailed brief; AI-generated tracker comments are disclosed"
+  ],
+  "whyItMatters": "A concrete triage state machine you could adapt for the cmux Task Board's agent-ready ticket pipeline.",
+  "topics": [
+    "skills-and-harnesses",
+    "agentic-coding"
+  ],
+  "people": [
+    "Matt Pocock"
+  ],
+  "companies": []
+}

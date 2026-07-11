@@ -1,0 +1,24 @@
+{
+  "id": "086891116614",
+  "sourceId": "yt-how-i-ai",
+  "sourceType": "youtube",
+  "sourceName": "How I AI (Claire Vo)",
+  "title": "Task-by-task model recommendations",
+  "url": "https://www.youtube.com/shorts/qWXEBl1KCYo",
+  "published": "2026-07-05T12:00:31.000Z",
+  "durationSec": 52,
+  "description": "For builders: use GPT-5.5 for PRDs, Sonnet 4.6 for prototypes and chitchat, and Opus 4.8 or Sonnet 5 for codebase navigation. Complex, dense UI work is where Opus 4.8 still earns its price premium; for everything simpler, Sonnet 4.6 holds up.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.113Z",
+  "summary": "A one-minute short giving task-by-task model picks for builders: GPT-5.5 for PRDs, Sonnet 4.6 for prototypes and conversational work, and Opus 4.8 or Sonnet 5 for codebase navigation. The claim is that Opus 4.8 only earns its price premium on complex, dense UI work — Sonnet 4.6 holds up for everything simpler. Based on the description; no transcript available.",
+  "keyPoints": [
+    "GPT-5.5 for PRDs; Sonnet 4.6 for prototypes and chitchat; Opus 4.8 or Sonnet 5 for codebase navigation",
+    "Opus 4.8 earns its price premium only on complex, dense UI work; Sonnet 4.6 suffices for simpler tasks"
+  ],
+  "whyItMatters": "Independent per-task model routing heuristics to compare against your own cheapest-capable-model routing skill.",
+  "topics": ["agentic-coding", "model-releases"],
+  "people": ["Claire Vo"],
+  "companies": []
+}

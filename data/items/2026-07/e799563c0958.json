@@ -1,0 +1,30 @@
+{
+  "id": "e799563c0958",
+  "sourceId": "blog-openai-news",
+  "sourceType": "blog",
+  "sourceName": "OpenAI News",
+  "title": "GPT-5.6 is now the preferred model in Microsoft 365 Copilot",
+  "url": "https://openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot",
+  "published": "2026-07-09T13:00:00.000Z",
+  "durationSec": null,
+  "description": "Learn how GPT-5.6 powers Microsoft 365 Copilot with stronger AI capabilities across Word, Excel, PowerPoint, Chat, and Cowork for faster, higher-quality work.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:54.186Z",
+  "summary": "OpenAI announcement that GPT-5.6 is now the preferred model in Microsoft 365 Copilot, powering Word, Excel, PowerPoint, Chat, and the newer Cowork product. The page is behind a bot wall; this summary is based on the feed description, which claims faster, higher-quality work but provides no figures.",
+  "keyPoints": [
+    "GPT-5.6 becomes the preferred/default model across Microsoft 365 Copilot surfaces, including Cowork",
+    "Framed as an OpenAI-Microsoft partnership milestone; no benchmarks or usage numbers in the description"
+  ],
+  "whyItMatters": "Microsoft defaulting to GPT-5.6 sets the baseline agent quality hundreds of millions of office users experience.",
+  "topics": [
+    "ai-products",
+    "ai-business"
+  ],
+  "people": [],
+  "companies": [
+    "OpenAI",
+    "Microsoft"
+  ]
+}

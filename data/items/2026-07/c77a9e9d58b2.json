@@ -1,0 +1,33 @@
+{
+  "id": "c77a9e9d58b2",
+  "sourceId": "yt-ai-engineer",
+  "sourceType": "youtube",
+  "sourceName": "AI Engineer",
+  "title": "Understanding is the new bottleneck — Geoffrey Litt, Notion",
+  "url": "https://www.youtube.com/watch?v=WkBPX-oDMnA",
+  "published": "2026-07-10T22:14:52.000Z",
+  "durationSec": 1173,
+  "description": "Autonomous loops are hot, but the reality is that most agentic tasks still require human judgement. And to guide your agents well, it's not enough to just verify correctness -- you actually need to understand the work they're doing.\n\nIn this talk, I'll share some techniques for staying in the loop and efficiently developing understanding, combining old ideas from education and cognitive science with modern agent capabilities. You'll walk away with some practical tips for moving faster with agents by understanding more, not less.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.846Z",
+  "summary": "AI Engineer talk (20 min) by Geoffrey Litt of Notion. Per the abstract, most agentic tasks still require human judgment, and verifying correctness isn't enough — you need to actually understand the work agents are doing to guide them well. He combines ideas from education and cognitive science with agent capabilities into practical techniques for staying in the loop. Transcript unavailable; summary is based on the talk description.",
+  "keyPoints": [
+    "Autonomous loops are hot, but most agentic tasks still require human judgment",
+    "Verifying correctness isn't enough — you need to understand the work your agents are doing",
+    "Borrows techniques from education and cognitive science to build understanding efficiently",
+    "Thesis: move faster with agents by understanding more, not less"
+  ],
+  "whyItMatters": "Directly addresses your workflow: how to stay oriented while delegating heavily to Claude Code agents.",
+  "topics": [
+    "agentic-coding",
+    "agents"
+  ],
+  "people": [
+    "Geoffrey Litt"
+  ],
+  "companies": [
+    "Notion"
+  ]
+}

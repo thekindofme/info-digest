@@ -1,0 +1,34 @@
+{
+  "id": "3d8f58ac8bbf",
+  "sourceId": "blog-simon-willison",
+  "sourceType": "blog",
+  "sourceName": "Simon Willison",
+  "title": "The new GPT-5.6 family: Luna, Terra, Sol",
+  "url": "https://simonwillison.net/2026/Jul/9/gpt-5-6",
+  "published": "2026-07-09T19:46:38.000Z",
+  "durationSec": null,
+  "description": "<p>OpenAI's latest flagship model <a href=\"https://openai.com/index/gpt-5-6/\">hit general availability this morning</a>, and comes in three sizes: Luna, Terra, and Sol (from smallest to largest).</p>\n<p>The new models are priced per 1M input/output tokens as Luna $1/$6, Terra $2.50/$15, Sol $5/$30. For comparison, the Claude Opus series are $5/$25 and the Claude Fable 5 is $10/$50, but price-per-million tokens doesn't tell us much now that the number of reasoning tokens can differ so much between models for the same task.</p>\n\n<p>All three models have a February 16th 2026 knowledge cutoff, a million token context window, and 128,000 maximum output tokens.</p>\n\n<p>OpenAI's biggest benchmark claim concerns long-running agentic performance, with one benchmark showing all three models outperforming Claude Fable 5:</p>\n<blockquote>\n<p>We trained GPT-5.6 to get more useful work from every token. On <a href=\"https://agents-last-exam.org/\">Agents’ Last Exam</a>, an evaluation of long-running professional workflows across 55 fields, GPT-5.6 Sol sets a new high of 53.6, eclipsing Claude Fable 5 (adaptive reasoning) by 13.1 points. Even at medium reasoning, it beats Fable 5 by 11.4 points at roughly one-quarter the estimated cost. That efficiency extends to smaller models, which are essential to making intelligence more abundant and affordable: GPT-5.6 Terra and GPT-5.6 Luna outperform Fable 5 at around one-sixteenth the cost.</p>\n</blockquote>\n<p>Amusingly, one self-reported benchmark that Fable 5 crushed the GPT-5.6 family on was SWE-Bench Pro, where Fable 5 got 80% compared to GPT-5.6 Sol getting 64.6%. This may help explain why OpenAI chose to publish <a href=\"https://openai.com/index/separating-signal-from-noise-coding-evaluations/\">this article yesterday</a> specifically calling out SWE-Bench Pro for problems they found while auditing that benchmark:</p>\n<blockquote>\n<p>In light of these results, we estimate that ~30% of SWE-bench Pro tasks are broken, and advise that m…",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.743Z",
+  "summary": "OpenAI shipped GPT-5.6 in three sizes — Luna ($1/$6 per 1M tokens), Terra ($2.50/$15), Sol ($5/$30) — all with 1M context, 128K max output, Feb 16 2026 cutoff. OpenAI claims Sol tops Agents' Last Exam at 53.6, 13.1 points over Claude Fable 5, with Terra/Luna beating Fable 5 at ~1/16th the cost. Fable 5 still leads SWE-Bench Pro 80% vs 64.6% — and OpenAI just published an audit claiming ~30% of that benchmark's tasks are broken. Willison finds Sol competent but not clearly better than Fable.",
+  "keyPoints": [
+    "Pricing per 1M tokens: Luna $1/$6, Terra $2.50/$15, Sol $5/$30 — vs Claude Fable 5 at $10/$50",
+    "OpenAI: Sol scores 53.6 on Agents' Last Exam, +13.1 over Claude Fable 5; smaller tiers beat Fable 5 at ~1/16th cost",
+    "Fable 5 leads SWE-Bench Pro 80% vs 64.6%; OpenAI's counter-audit claims ~30% of the benchmark's tasks are broken",
+    "Willison: Sol is 'definitely very competent' but not demonstrably better than Fable for complex coding",
+    "API additions: programmatic tool orchestration, multi-agent support, explicit prompt-cache breakpoints"
+  ],
+  "whyItMatters": "Pricing and agentic-benchmark shifts here feed directly into your model-routing skill's cost/capability table.",
+  "topics": [
+    "model-releases",
+    "evals"
+  ],
+  "people": [
+    "Simon Willison"
+  ],
+  "companies": [
+    "OpenAI"
+  ]
+}

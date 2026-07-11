@@ -1,0 +1,34 @@
+{
+  "id": "290a25d322c0",
+  "sourceId": "blog-langchain",
+  "sourceType": "blog",
+  "sourceName": "LangChain Blog",
+  "title": "Deep Agents Code on NVIDIA NemoClaw",
+  "url": "https://www.langchain.com/blog/deep-agents-code-on-nemoclaw-a-governed-blueprint-for-your-most-sensitive-code",
+  "published": "2026-07-08T22:35:23.000Z",
+  "durationSec": null,
+  "description": "Run Deep Agents Code on NVIDIA NemoClaw with deny-by-default networking, human approval, and audit logs for sensitive code modernization.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:54.485Z",
+  "summary": "LangChain describes running Deep Agents Code (dcode), its open-source coding agent harness, on NVIDIA NemoClaw — an open blueprint pairing the Nemotron 3 Ultra open model with the OpenShell secure sandbox runtime. The setup targets code too sensitive to hand an agent: deny-by-default networking with per-request approval, human approval gates, per-session audit logs and snapshots, credentials kept outside the sandbox, and one-command onboarding. Pitch is legacy modernization (COBOL-to-Java, .NET migration, dependency upgrades, security patching) on user-controlled infra. No performance numbers are given.",
+  "keyPoints": [
+    "NemoClaw = NVIDIA open blueprint: Nemotron 3 Ultra model + OpenShell sandbox, onboarded via nemo-deepagents onboard",
+    "Governance stack: deny-by-default networking, human approval gates, per-session audit logs, external credential management",
+    "Source code never leaves the sandbox boundary; runs on user-controlled infrastructure with custom Dockerfiles",
+    "Aimed at legacy modernization: COBOL-to-Java, .NET migration, test repair, security patching",
+    "Value prop is control/auditability and vendor independence — no quantified performance claims"
+  ],
+  "whyItMatters": "A concrete reference architecture for governed agent sandboxes — patterns (deny-by-default egress, approval gates, audit logs) applicable to your agent infra.",
+  "topics": [
+    "agents",
+    "ai-security",
+    "agentic-coding"
+  ],
+  "people": [],
+  "companies": [
+    "LangChain",
+    "NVIDIA"
+  ]
+}

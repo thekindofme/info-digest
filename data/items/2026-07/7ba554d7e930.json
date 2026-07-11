@@ -1,0 +1,32 @@
+{
+  "id": "7ba554d7e930",
+  "sourceId": "blog-ai-hero",
+  "sourceType": "blog",
+  "sourceName": "AI Hero (Matt Pocock)",
+  "title": "The /codebase-design Skill",
+  "url": "https://www.aihero.dev/skills-codebase-design",
+  "published": "2026-07-08T15:28:46.000Z",
+  "durationSec": null,
+  "description": "",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.702Z",
+  "summary": "Matt Pocock documents a /codebase-design skill that gives agents a standardized vocabulary for module design — module, interface, depth, seam, adapter, leverage, locality — while banning overloaded words like 'component' and 'service'. Quality is measured as leverage (caller capability vs interface complexity), with two diagnostics: the deletion test (does removing a module remove complexity or scatter it?) and the adapter rule (two adapters mean cut a seam). It stands alone so other skills (TDD, spec-writing) reference it as one source of truth.",
+  "keyPoints": [
+    "Defines leverage — caller capability relative to interface complexity — as the module quality metric",
+    "Deletion test: removing a good module removes complexity; removing a bad one scatters it across callers",
+    "Adapter rule: one adapter is a hint of a seam, two adapters mean an actual seam is needed",
+    "'The interface is the test surface' — tests target the seam so internals stay free to change"
+  ],
+  "whyItMatters": "A concrete pattern for factoring design vocabulary into a standalone skill that other skills reference — applicable to your skill library.",
+  "topics": [
+    "skills-and-harnesses",
+    "agentic-coding",
+    "engineering-practice"
+  ],
+  "people": [
+    "Matt Pocock"
+  ],
+  "companies": []
+}

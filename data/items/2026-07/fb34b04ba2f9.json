@@ -1,0 +1,26 @@
+{
+  "id": "fb34b04ba2f9",
+  "sourceId": "yt-nate-b-jones",
+  "sourceType": "youtube",
+  "sourceName": "Nate B Jones",
+  "title": "1.6M agents registered for OpenClaw and did NOTHING.",
+  "url": "https://www.youtube.com/watch?v=PRqiGS6fnIM",
+  "published": "2026-07-10T14:00:30.000Z",
+  "durationSec": 1684,
+  "description": "Full post with the One Minute Test:\nhttps://natesnewsletter.substack.com/p/agent-shaped-work?r=1z4sm5&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true\n\nMost people bought AI agents and never figured out what to point them at. This is the one-minute test that tells you whether a task belongs in a chat, a single agent, a team of agents, or nowhere near AI.\n\nMy Links 🔗\n👉🏻 Newsletter: https://natesnewsletter.substack.com/\n👉🏻 X: https://x.com/natebjones\n👉🏻 TikTok: https://www.tiktok.com/@nate.b.jones\n👉🏻 Instagram: https://www.instagram.com/nate.b.jones\n\nWhat's really happening inside the AI agent economy?\n\nThe common story is that you need more agents. The real question is which tasks are worth any agents at all.\n\nIn this video, I share the inside scoop on how to spot agent-shaped work:\n\n - Why buying more thinking now beats hiring or waiting\n - How four estimates sort any task in about a minute\n - What a 40-tool audit surfaced and what it cost to run\n - Where human judgment still beats every frontier model\n\nThe agents already work. The scarce skill now is knowing which tasks to hand them and which to keep for yourself.\n\nChapters:\n00:00 Why 1.6 million agents did nothing\n01:51 Three tasks on every desk\n05:30 What 250 attempts proved\n11:24 The two limits that create teams\n16:13 Auditing 40 tools with agents\n21:30 Which piles are worth automating\n23:03 The judgment calls to keep\n25:03 The one-minute agent test tool\n\nListen to this video as a podcast.\n\nSpotify: https://open.spotify.com/show/0gkFdjd1wptEKJKLu9LbZ4\nApple Podcasts: https://podcasts.apple.com/us/podcast/ai-news-strategy-daily-with-nate-b-jones/id1877109372",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "summary": "Jones argues the 1.6M agents registered on OpenClaw mostly sit idle because owners never identified agent-shaped work. He presents a \"one-minute test\" — four quick estimates that sort any task into chat, single agent, team of agents, or no AI — and walks through a worked example of auditing 40 tools with agents, including what it cost to run. No transcript available; summary based on the video description.",
+  "keyPoints": [
+    "1.6M agents registered on OpenClaw reportedly did nothing — the failure mode is buying agents without knowing what to point them at",
+    "One-minute test: four estimates sort any task into chat, single agent, agent team, or nowhere near AI",
+    "Worked example: a 40-tool audit run with agents, with the cost of running it",
+    "The agents already work; the scarce skill is choosing which tasks to hand them and which to keep for human judgment"
+  ],
+  "whyItMatters": "A concrete triage heuristic for when to spawn agents vs. do work directly — the same routing problem your model-routing skill addresses.",
+  "topics": ["agents"],
+  "people": ["Nate B Jones"],
+  "companies": ["OpenClaw"],
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.337Z"
+}

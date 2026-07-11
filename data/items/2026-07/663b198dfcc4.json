@@ -1,0 +1,27 @@
+{
+  "id": "663b198dfcc4",
+  "sourceId": "blog-latent-space",
+  "sourceType": "blog",
+  "sourceName": "Latent Space",
+  "title": "[AINews] The Field Guide to Fable",
+  "url": "https://www.latent.space/p/ainews-the-field-guide-to-fable",
+  "published": "2026-07-07T04:44:53.000Z",
+  "durationSec": null,
+  "description": "a quiet day lets us digest the world's most significant model launch... to date.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:53.073Z",
+  "summary": "AINews digests the Claude Fable launch via Thariq Shihipar's 'Field Guide to Fable' keynote: unhobble the model (constraints usually come from the harness we impose), actively hunt for blind spots, adjust emotionally to weeks-of-work-in-hours, and 'be unreasonable' — though 'building is easy, generating value is still hard'. On AutomationBench-AA (657 tasks, 40 SaaS apps) Fable 5 scores 48.6% vs Opus 4.8's 48.5%, Gemini 3.5 Flash's 42.6%, and GPT-5.5 xhigh's 42.1%. Also covered: Tencent's Hy3 295B MoE (Apache 2.0), Anthropic's J-Space interpretability work, and LongCat 2.0 (1.6T params, MIT).",
+  "keyPoints": [
+    "Thariq's core advice: 'the constraints on a model are often imposed by US — the harness we put them in' — unhobble Fable before blaming it",
+    "Find unknowns deliberately: blindspot passes, brainstorming divergent approaches, interviewing the model, implementation notes",
+    "AutomationBench-AA: Fable 5 at 48.6%, edging Opus 4.8 (48.5%), ahead of Gemini 3.5 Flash (42.6%) and GPT-5.5 xhigh (42.1%)",
+    "Competition is shifting from leaderboards to deployment robustness; motto 'tradeoffs are not real' but value generation stays hard",
+    "Other news: Tencent Hy3 295B MoE (21B active, Apache 2.0), Anthropic J-Space 'global workspace' interpretability, LongCat 2.0 1.6T MIT release"
+  ],
+  "whyItMatters": "The definitive practitioner playbook for the model you route your hardest work to — harness design, not prompting, is the bottleneck.",
+  "topics": ["model-releases", "skills-and-harnesses", "agentic-coding"],
+  "people": ["Thariq Shihipar"],
+  "companies": ["Anthropic"]
+}

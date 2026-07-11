@@ -1,0 +1,35 @@
+{
+  "id": "2f28ac2b5b21",
+  "sourceId": "yt-how-i-ai",
+  "sourceType": "youtube",
+  "sourceName": "How I AI (Claire Vo)",
+  "title": "GPT-5.6 Sol: Better AND cheaper than Fable",
+  "url": "https://www.youtube.com/watch?v=gAWbvEwUoiI",
+  "published": "2026-07-09T17:28:38.000Z",
+  "durationSec": 2201,
+  "description": "GPT-5.6 Sol is back, and I ran it through my full How I AI vibe benchmark against GPT-5.6 Terra, Luna, Claude Fable 5, and Sonnet 5 across five categories: PRDs, prototypes, wireframes, debugging, and agentic voice. Sol won by a meaningful margin on my Claire Weighted Index (70% my taste, 30% Terminal Bench 2.1), and I also tested two use cases I can't stop thinking about: building a gamified homework tracking app for my kids in one shot with Codex, and browser automation with Chrome that burned through 500 LinkedIn replies while I did literally nothing.\n\n*What you’ll learn:*\n1. How I scored five AI models (including GPT 5.6 Sol, Fable 5, and Sonnet 5) using my “Claire Weighted Index” benchmark across PRDs, prototypes, code, and agentic voice\n2. The difference between GPT-5.6 Sol (Terra) and Sol for PRD writing\n3. How Fable’s precision and pedantry made it harder to collaborate with, and the exact moment Sol broke through where Fable got stuck\n4. Why Sonnet 5 is still my go-to for agentic voice in OpenClaw, even after this whole benchmark\n5. How I used GPT-5.6 Sol in Codex to build a fully gamified homework tracking app for my kids in one shot\n6. The video editing use case that saved me hours clipping a talk I gave at Cursor’s event\n7. How to use Codex plus GPT-5.6 and Chrome for browser automation, and why this is my single most-loved use case right now\n\n*In this episode, I cover:*\n(00:00) Intro\n(01:10) The three GPT-5.6 models: Sol, Terra, Luna\n(02:17) Pricing: Sol vs. Fable API costs\n(03:24) The How I AI benchmark\n(05:03) Claire-weighted Index results\n(07:00) Per-task winners: prototypes, PRDs, agentic voice\n(11:59) What Claire actually rewards\n(13:20) Full-fidelity prototype side-by-sides (Sol vs. Fable)\n(17:45) Wireframes\n(18:19) Agentic voice\n(19:15) Where Sol is better than other models\n(23:56) Gamified kids’ homework app, built in one shot\n(28:02) Fable’s pedantry problem and how Sol broke through it\n(31:49) Two bonus use cases: video editing and browser us…",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.112Z",
+  "summary": "Claire Vo scores GPT-5.6 Sol against Terra, Luna, Claude Fable 5, and Sonnet 5 on her 'Claire Weighted Index' (70% her taste, 30% Terminal Bench 2.1) across PRDs, prototypes, wireframes, debugging, and agentic voice. Sol wins by a meaningful margin and undercuts Fable on API price; she found Fable's precision and pedantry harder to collaborate with, with Sol breaking through where Fable got stuck, though Sonnet 5 stays her agentic-voice pick. Transcript unavailable; based on the episode description.",
+  "keyPoints": [
+    "Sol won Claire's five-category vibe benchmark by a meaningful margin over Terra, Luna, Fable 5, and Sonnet 5",
+    "Fable 5's 'precision and pedantry' made it harder to collaborate with; Sol broke through where Fable got stuck",
+    "Sonnet 5 is still her go-to for agentic voice in OpenClaw despite the benchmark result",
+    "Bonus use cases: a one-shot gamified kids' homework app in Codex, and Codex+Chrome browser automation handling 500 LinkedIn replies unattended"
+  ],
+  "whyItMatters": "A practitioner scoring Sol above Fable on taste-weighted product work — worth folding into your routing skill's model-choice heuristics.",
+  "topics": [
+    "model-releases",
+    "evals",
+    "agentic-coding"
+  ],
+  "people": [
+    "Claire Vo"
+  ],
+  "companies": [
+    "OpenAI",
+    "Anthropic"
+  ]
+}

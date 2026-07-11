@@ -1,0 +1,26 @@
+{
+  "id": "2f10a316f8b4",
+  "sourceId": "yt-ai-engineer",
+  "sourceType": "youtube",
+  "sourceName": "AI Engineer",
+  "title": "Should AI Engineers Still Read Code in 2026? The Z/L Continuum — Alex Volkov, ThursdAI",
+  "url": "https://www.youtube.com/watch?v=ZpK5PWX2YRM",
+  "published": "2026-07-10T18:00:06.000Z",
+  "durationSec": 1294,
+  "description": "\"How much better do the models have to get before you'll stop reading the code?\" Theo asked that question recently and the replies caught fire. Mitchell Hashimoto is calling it agent psychosis. ThePrimeagen's subreddit is in open revolt about people shipping code they never read. Uncle Bob says we have about a year left of looking at code at all.\n\nAlex Volkov saw this argument coming three months ago, and gave it a name.\n\nAt AI Engineer Europe, OpenAI's Ryan Lopopolo opened the conference by saying \"code is free.\" His team shipped over 1,000,000 lines with zero human review. Mario Zechner closed the same conference telling everyone to slow the f*** down and read every line. Same stage. Opposite advice. Standing ovations for both.\n\nAlex hosts ThursdAI and spends every week talking to the people building this stuff. In this talk he lays out the Z/L Continuum: what the top AI engineers in the world actually do, not what they say on stage. Including:\n\n• Anthropic's own numbers on Claude writing 80%+ of Claude's code, and what happens when it breaks\n• Why human review became the bottleneck nobody wants to talk about\n• The uptime chart that looks like a Christmas tree\n• Why Dexter Horthy, the \"let the agent cook\" guy, publicly said \"I was wrong\"\n• The one tweet that changed how Alex thinks about this. You're not Team Z or Team L. Every task gets its own spot on the continuum, and knowing where to place it is the actual skill now.\n\nIf you've ever shipped code you didn't read (be honest), this talk is about you.\n\nSpeaker info:\n- https://x.com/altryne\n- https://thursdai.news\n- The original Z/L Continuum essay: https://thursdai.news/zl\n- Anthropic's \"When AI Builds Itself\": https://www.anthropic.com/institute/recursive-self-improvement\n- Lucas Meijer's tweet: https://x.com/lucasmeijer/status/2044448265194627182\n\nTimestamps:\n0:00 - Introduction\n0:48 - The shift in AI engineering since December 2025\n1:32 - The trend of AI-assisted coding and reduced manual input\n3:37 - The cor…",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "summary": "AI Engineer Europe talk (22 min) on whether engineers should still read AI-generated code. Volkov names it the Z/L Continuum: at the same conference, OpenAI's Ryan Lopopolo said \"code is free\" after his team shipped 1M+ lines with zero human review, while Mario Zechner closed by telling everyone to read every line. Cites Anthropic's figure that Claude writes 80%+ of Claude's own code. No transcript available; summary based on the talk description.",
+  "keyPoints": [
+    "Anthropic's own numbers: Claude writes 80%+ of Claude's code — the talk covers what happens when it breaks",
+    "OpenAI's Ryan Lopopolo: \"code is free\", 1M+ lines shipped with zero human review; Mario Zechner on the same stage: read every line",
+    "Human review has become the bottleneck nobody wants to talk about",
+    "Core claim: you're not Team Z or Team L — every task gets its own spot on the continuum, and placing it correctly is the actual skill"
+  ],
+  "whyItMatters": "A framework for deciding per-task how much of Claude Code's output you actually need to review — a call you make daily.",
+  "topics": ["agentic-coding", "engineering-practice"],
+  "people": ["Alex Volkov"],
+  "companies": ["Anthropic", "OpenAI"],
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.846Z"
+}

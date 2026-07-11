@@ -1,0 +1,33 @@
+{
+  "id": "a8ed1f4debb9",
+  "sourceId": "blog-latent-space",
+  "sourceType": "blog",
+  "sourceName": "Latent Space",
+  "title": "Why AI Infrastructure must evolve for Agent Experience — Akshat Bubna, Modal CTO",
+  "url": "https://www.latent.space/p/modal2026",
+  "published": "2026-07-08T22:55:07.000Z",
+  "durationSec": null,
+  "description": "2 years after our first coverage, we return with Modal's other cofounder to explore why Agent Experience is working now, and everything they have learned building the new agent cloud.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:53.073Z",
+  "summary": "Latent Space interviews Modal CTO Akshat Bubna after Modal's $355M Series C. Core claim: cloud infra built for humans reading docs must be rebuilt for agents — fast iteration loops, programmatic primitives, observability. Details: sandboxes scaling to ~100k concurrent for RL rollouts, GPU snapshotting for cold starts, 3 Tb/s RDMA multi-node training, 2-4x speculative-decoding inference speedups, and a capacity pool across 17 cloud providers with no owned data centers.",
+  "keyPoints": [
+    "'The cloud was built for developers. But agents are changing that' — agent experience as the new infra design target",
+    "Modal raised a $355M Series C; runs capacity across 17 cloud providers while staying capital-light",
+    "Sandboxes scale to ~100,000 concurrent for RL rollouts; GPU snapshotting cuts cold starts",
+    "Open-sourced block-based speculative decoding claiming 2-4x inference speedup; 3 Tb/s RDMA for multi-node training"
+  ],
+  "whyItMatters": "If your agents need isolated execution at scale (cmux tasks, CI sandboxes), Modal's agent-experience primitives are a current reference design.",
+  "topics": [
+    "ai-infra",
+    "agents"
+  ],
+  "people": [
+    "Akshat Bubna"
+  ],
+  "companies": [
+    "Modal"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "3b78ea48a983",
+  "sourceId": "yt-ai-engineer",
+  "sourceType": "youtube",
+  "sourceName": "AI Engineer",
+  "title": "Running a Chess YouTube Channel entirely by AI — Stephan Steinfurt, TNG",
+  "url": "https://www.youtube.com/watch?v=BqZrTdgBaPw",
+  "published": "2026-07-08T08:30:29.000Z",
+  "durationSec": 991,
+  "description": "Daily chess puzzle explanations on YouTube: Our agent analyzes and describes chess puzzles in an accessible way - arrows included!",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "summary": "17-minute AI Engineer talk by Stephan Steinfurt of TNG on a YouTube chess channel run entirely by AI: an agent analyzes daily chess puzzles and produces accessible video explanations, including drawn board arrows. Only a one-line description is available and no transcript, so pipeline specifics (models, rendering, publishing cadence) are not captured here.",
+  "keyPoints": [
+    "An agent produces daily chess-puzzle explanation videos end to end, including arrows drawn on the board",
+    "Presented by Stephan Steinfurt (TNG) at AI Engineer; description is one line and no transcript is available"
+  ],
+  "whyItMatters": "An existence proof of a fully agent-run content channel — the same shape as your automated daily-digest and audio-briefing pipeline.",
+  "topics": ["agents"],
+  "people": ["Stephan Steinfurt"],
+  "companies": ["TNG"],
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.848Z"
+}

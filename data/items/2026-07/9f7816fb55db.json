@@ -1,0 +1,38 @@
+{
+  "id": "9f7816fb55db",
+  "sourceId": "yt-sequoia",
+  "sourceType": "youtube",
+  "sourceName": "Sequoia Capital",
+  "title": "Inside Zipline's Autonomous System: 140M Miles, Zero Incidents",
+  "url": "https://www.youtube.com/watch?v=6bGxm8gX41o",
+  "published": "2026-07-07T12:00:19.000Z",
+  "durationSec": 3319,
+  "description": "The largest commercial autonomous system on earth isn't a robotaxi fleet — it's Zipline, which has flown 140 million autonomous miles with zero safety incidents. Co-founder Keller Rinaudo Cliffton and Eric Watson, who leads systems engineering and safety, explain why the drone itself is only 15% of the solution. The rest spans inventory management, air traffic integration, and engineering systems such as a dual flight computer failover protocol that recently saved a delivery mid-flight. They trace Zipline's path from launching blood delivery in Rwanda in 2016 (when drone delivery was illegal in the US) to a 51% reduction in maternal mortality in that country, a $550 million commercial diplomacy partnership with the State Department, and a cost curve that fell from $300 per delivery to $12. Zipline is now racing toward a million deliveries a day, and a quiet inflection point when autonomous delivery becomes cheaper than sending a car.\n\nHosted by Alfred Lin and Pat Grady, Sequoia Capital\n\n00:00 Introduction\n02:28 Early Vision and Regulation\n04:09 Rwanda Launch Hard Lessons\n06:49 Scaling to 24/7 Impact\n09:35 Real World Ops Surprises\n11:15 Safety Redundancy Failover\n20:24 Precision Delivery Pod Tech\n25:34 Building the Drone Network\n26:51 Fleet Commanders Explained\n28:22 Scaling to a Million a Day\n29:51 Autonomy Enables 24 7 Ops\n31:52 Reinventing Air Traffic Control\n36:08 Why Zipline Is Vertical\n41:40 First Principles Delete Parts\n44:45 Market Explosion and Closing Thoughts",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.306Z",
+  "summary": "Zipline co-founder Keller Rinaudo Cliffton and safety lead Eric Watson on Sequoia's podcast: 140M commercial autonomous miles with zero safety incidents; the drone is only ~15% of the system, the rest is inventory, air traffic integration, and engineering (a dual flight computer failover recently saved a delivery mid-flight). From blood delivery in Rwanda 2016 — where 24/7 demand was the key feedback — to a 51% cut in maternal mortality there and a cost curve from $300 to $12 per delivery. Safety goal was reset from 10x-safer-than-cars to 2x-safer-than-Waymo. Cliffton says fully burdened unit economics are just now falling below car delivery — an inflection nobody is covering.",
+  "keyPoints": [
+    "140M autonomous commercial miles, zero safety incidents; new target: 2x safer than Waymo by year-end",
+    "The drone is ~15% of the solution — the rest is inventory management, air traffic integration, failover engineering (parachute as last resort)",
+    "Cost per delivery fell $300 to $12; unit economics are crossing below car delivery cost this summer, quietly",
+    "Rwanda beachhead: launched 2016 when drone delivery was illegal in the US; contributed to a 51% reduction in maternal mortality",
+    "Aircraft-to-aircraft coordination (you go up, I go down) proposed as the AI-era replacement for 1950s-style air traffic control"
+  ],
+  "whyItMatters": "A masterclass in autonomy safety engineering — redundancy, failover, and system-over-model thinking that maps to running agents unattended.",
+  "topics": [
+    "ai-business",
+    "engineering-practice"
+  ],
+  "people": [
+    "Keller Rinaudo Cliffton",
+    "Eric Watson",
+    "Alfred Lin",
+    "Pat Grady"
+  ],
+  "companies": [
+    "Zipline",
+    "Sequoia Capital"
+  ]
+}

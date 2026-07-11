@@ -1,0 +1,25 @@
+{
+  "id": "ff1d380066d1",
+  "sourceId": "yt-ai-engineer",
+  "sourceType": "youtube",
+  "sourceName": "AI Engineer",
+  "title": "I Run a Fleet of AI Agents Across Three Machines. Here's What Broke. - Kyle Jaejun Lee, KRAFTON",
+  "url": "https://www.youtube.com/watch?v=4kYl2_mqmnQ",
+  "published": "2026-07-08T08:05:32.000Z",
+  "durationSec": 551,
+  "description": "An honest field report from my own personal fleet of AI agents, run across several machines as a daily driver. Less about any single tool, more about the journey: how things that work on one machine break once you scale to many, what it takes to keep a setup like this running, and where it's all converging. Not a company platform — just real, evolving lessons from running it myself.\n\nSpeakers:\n- Kyle Jaejun Lee (KRAFTON): Kyle is a builder and AI Platform Engineer working to make AI agents first-class citizens in the workplace\n  X/Twitter: https://x.com/kyleleee_119\n  LinkedIn: https://www.linkedin.com/in/jjlee-swe/\n  GitHub: https://github.com/cooco119",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.848Z",
+  "summary": "A ~9-minute AI Engineer talk by Kyle Jaejun Lee, an AI Platform Engineer at KRAFTON, reporting on running a personal fleet of AI agents across three machines as a daily driver. The framing: setups that work on one machine break at multi-machine scale, keeping such a fleet running takes real operational work, and he covers where personal agent infrastructure is converging. Explicitly a personal field report, not a company platform pitch. Based on the description; no transcript available.",
+  "keyPoints": [
+    "Field report on running a personal multi-machine AI agent fleet as a daily driver, focused on what broke",
+    "Core lesson: things that work on one machine break once you scale to several — fleet operations is its own problem",
+    "Positioned as personal, evolving lessons rather than a company platform"
+  ],
+  "whyItMatters": "Directly relevant to your cmux task-board work — first-hand failure modes of orchestrating agent fleets across machines.",
+  "topics": ["agents", "engineering-practice"],
+  "people": ["Kyle Jaejun Lee"],
+  "companies": ["KRAFTON"]
+}

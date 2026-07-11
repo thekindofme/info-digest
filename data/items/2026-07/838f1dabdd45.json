@@ -1,0 +1,29 @@
+{
+  "id": "838f1dabdd45",
+  "sourceId": "yt-pragmatic-engineer",
+  "sourceType": "youtube",
+  "sourceName": "The Pragmatic Engineer",
+  "title": "Why Kent Beck named it “Extreme Programming”",
+  "url": "https://www.youtube.com/shorts/VdlyuCKTNu4",
+  "published": "2026-07-05T16:00:25.000Z",
+  "durationSec": 41,
+  "description": "With @KentLBeck creator of Extreme Programming & TDD, co-author of the Agile Manifesto. \n\nSee the full episode on The Pragmatic Engineer Podcast",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.954Z",
+  "summary": "A 41-second clip from the Pragmatic Engineer podcast in which Kent Beck — creator of Extreme Programming and TDD and Agile Manifesto co-author — explains why he chose the name 'Extreme Programming.' No transcript is available and the description adds nothing beyond that framing, so the actual explanation isn't captured here; content available for this clip is thin, with the substance in the full episode.",
+  "keyPoints": [
+    "Teaser for Kent Beck's account of naming Extreme Programming; the actual reasoning is only in the full podcast episode",
+    "Beck created XP and TDD and co-authored the Agile Manifesto, so the full interview is likely worth the time"
+  ],
+  "whyItMatters": "Only a teaser — flag the full Kent Beck episode on The Pragmatic Engineer if XP's origins interest you.",
+  "topics": [
+    "engineering-practice"
+  ],
+  "people": [
+    "Kent Beck",
+    "Gergely Orosz"
+  ],
+  "companies": []
+}

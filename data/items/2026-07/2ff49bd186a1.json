@@ -1,0 +1,29 @@
+{
+  "id": "2ff49bd186a1",
+  "sourceId": "yt-primeagen",
+  "sourceType": "youtube",
+  "sourceName": "ThePrimeTimeagen",
+  "title": "You Owe Him",
+  "url": "https://www.youtube.com/watch?v=UHJgQVmIajY",
+  "published": "2026-07-07T14:49:57.000Z",
+  "durationSec": 602,
+  "description": "If you're on Mac or Windows, check out tuple today! And if you're on Linux, let's just say come back and check soon 🙂 Say thanks to our sponsor by checking out https://tuple.app/prime\n\nSources:\n\n- https://x.com/ID_AA_Carmack/status/2064095424420487226?s=20\n- https://bellard.org/\n- https://en.wikipedia.org/wiki/Fabrice_Bellard\n- https://www.ffmpeg.org/about.html\n- https://codecs.multimedia.cx/2022/12/ffhistory-prologue/\n- https://ffmpeg.org/pipermail/ffmpeg-cvslog/2014-November/083702.html\n- https://www.qemu.org/\n- https://amarisoft.com/\n\nChapters:\n00:00:00 - Legendary Programmers\n00:00:53 - Tuple #ad\n00:02:22 - Life and Career of Fabrice Bellard\n00:02:34 - LZEXE\n00:03:51 - Calculating Pi\n00:04:43 - FFmpeg\n00:05:45 - Obfuscated C Code Contest\n00:06:13 - QEMU\n00:06:49 - Co-founder and CTO of Amarisoft\n00:07:19 - Windows 2000 in the browser\n00:08:04 - Endless list of projects\n00:08:43 - Admiring Fabrice\n00:09:56 - Who's the next programmer of the month?\n\nhttps://twitch.tv/ThePrimeagen - I Stream on Twitch\n\nGreat News?  Want me to research and create video????: https://www.reddit.com/r/ThePrimeagen\n\nKinesis Advantage 360: https://bit.ly/Prime-Kinesis",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.766Z",
+  "summary": "A 10-minute Primeagen video celebrating Fabrice Bellard, prompted by a John Carmack tweet. It walks his career: LZEXE, a record-setting pi computation, creating FFmpeg and QEMU, Obfuscated C Code Contest wins, running Windows 2000 in the browser, and co-founding Amarisoft as CTO — arguing modern software owes him a debt. Roughly the first 2.5 minutes are intro and a Tuple sponsor read. (No transcript; summary based on description.)",
+  "keyPoints": [
+    "One programmer's output: LZEXE, FFmpeg, QEMU, a pi computation record, Windows 2000 in the browser, Amarisoft",
+    "Framing: much of the modern media and virtualization stack traces back to Bellard"
+  ],
+  "whyItMatters": "Light watch, but a vivid reminder of the leverage one systems programmer can have.",
+  "topics": [
+    "engineering-practice"
+  ],
+  "people": [
+    "Fabrice Bellard",
+    "ThePrimeagen"
+  ],
+  "companies": []
+}

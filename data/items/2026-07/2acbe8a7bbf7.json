@@ -1,0 +1,33 @@
+{
+  "id": "2acbe8a7bbf7",
+  "sourceId": "blog-pragmatic-engineer",
+  "sourceType": "blog",
+  "sourceName": "Pragmatic Engineer Newsletter",
+  "title": "The Pulse: What can we learn from Bun’s rapid Rust rewrite with AI?",
+  "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-what-can-we-learn-from",
+  "published": "2026-07-09T16:32:18.000Z",
+  "durationSec": null,
+  "description": "A rewrite done in 11 days that would have taken a small team a year to complete, for $165K in tokens. Also: coding LLM “wars” heat up, AI fakers from North Korea still a problem when hiring, and more",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.593Z",
+  "summary": "The Bun team used Anthropic's Fable to rewrite Bun from Zig to Rust in 11 days for about $165K in tokens — work Orosz estimates would have taken a small team a year or more. The key caveat: it only worked because Bun had a thorough test suite to verify against. Also covered: the coding-LLM race is now Fable, GPT-5.6 Sol, Grok 4.5, and Meta's Muse (Gemini has slipped out of the top tier), and North Korean fake-developer hiring fraud persists.",
+  "keyPoints": [
+    "Zig-to-Rust rewrite of Bun: 11 days and ~$165K in tokens vs an estimated year-plus of team effort",
+    "The rewrite was viable only because Bun's codebase was thoroughly tested — verification gated the whole approach",
+    "Top coding models now: Anthropic Fable, GPT-5.6 Sol, Grok 4.5, Meta Muse; Gemini slipped out of the top rank"
+  ],
+  "whyItMatters": "Strongest data point yet that test coverage — not model quality — is the gating factor for big agentic rewrites.",
+  "topics": [
+    "agentic-coding",
+    "engineering-practice"
+  ],
+  "people": [
+    "Gergely Orosz"
+  ],
+  "companies": [
+    "Bun",
+    "Anthropic"
+  ]
+}

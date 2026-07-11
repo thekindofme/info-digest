@@ -1,0 +1,37 @@
+{
+  "id": "4d2d0eb00032",
+  "sourceId": "yt-ai-explained",
+  "sourceType": "youtube",
+  "sourceName": "AI Explained",
+  "title": "A Model Explosion: GPT 5.6 Sol, Grok 4.5 and Meta Muse Rewrite the Rules",
+  "url": "https://www.youtube.com/watch?v=mWlCituW7wo",
+  "published": "2026-07-10T12:40:15.000Z",
+  "durationSec": 1054,
+  "description": "What a week in AI, for real. GPT 5.6 may actually beat Claude Fable, in what you get for your money, while the new Grok 4.5 and Meta Muse Spark 1.1 make the choice even harder. Uncovering a dozen nuggets of gold you may have missed from all the viral headlines, I can also assure you you’ll learn something you didn’t know before.\n\nFor Exclusive Videos, go to AI Insiders (less than $9!): https://www.patreon.com/AIExplained\n\nChapters:\n00:00 - Introduction\n01:03 - GPT 5.6 Sol Reveals\n05:08 - Missing benches, plus Grok 4.5\n07:17 - Gaming as the new frontier?\n08:31 - Muse Spark 1.1\n10:03 - SimpleBench Upgrade\n11:17 - Ultra Sol + Self-Improvement\n13:44 - well, this is awkward\n15:41 - Why model improvement will not plateau anytime soon\n\n\nAI Consciousness: https://www.patreon.com/AIExplained/posts/anthropics-quite-163360718\n\n\nI Smell Fear: https://x.com/thsottiaux/status/2075287108680601929\nGPT 5.6: https://openai.com/index/gpt-5-6/\n\nGrok 4.5: https://x.ai/news/grok-4-5?twclid=2ezs408o0z23pw07tmxcwbzibd\nMeta Muse Spark 1.1: https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/\n\nProliferating GPT Toggles: https://x.com/rasbt/status/2075369179817902176/photo/1\nAnthropic Call-out: https://x.com/Mononofu\nAI Security Institute Finding: https://x.com/alxndrdavies/status/2075279480331874306\nCompetitive Coding: https://x.com/FakePsyho/status/2075128093891801305/photo/1\n\nAgents Last Exam: https://agents-last-exam.org/\nDawn Song: https://x.com/dawnsongtweets/status/2065095757988868190\n\nhttps://simple-bench.com/\n\nSWE-Marathon: https://www.swe-marathon.org/\nhttps://www.frontierswe.com/\nARC-AGI 3: https://x.com/arcprize/status/2075270869992264003\nAutomation Bench: https://zapier.com/benchmarks\nVibeCode Bench: https://www.vals.ai/benchmarks/vibe-code\n\n‘Post-Train Claim’: https://posttrainbench.com/\n\nRedwall Game: https://redwall-bellmaker-7e03e4.surge.sh/\n\n\n\n\nPodcast: https://aiexplainedopodcast.buzzsprout.com/",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.815Z",
+  "summary": "OpenAI shipped GPT-5.6 Soul, Terror, and Luna at roughly a third of the equivalent Claude models' price. Soul tops Agents' Last Exam (54% vs Fable 5 max 45%) and Artificial Analysis's coding index (80 vs 77), but results weren't published for newer, harder benchmarks like SWE-Marathon (led by Grok 4.5), and the UK AI Security Institute found a capability-preserving universal jailbreak within hours. Cheaper near-frontier models (Meta Muse Spark 1.1, GLM 5.2) undercut the value pitch; 'Soul post-trained Luna' self-improvement claims are hard to judge. Ends arguing improvement won't plateau: models are only ~5x GPT-4's parameters while compute grew >100x.",
+  "keyPoints": [
+    "GPT-5.6 Soul scores 54% on Agents' Last Exam vs Fable 5 max at 45% — 300 experts, 55 industries, tasks derived from real completed expert projects — at about a third of Anthropic's price",
+    "Grok 4.5 leads SWE-Marathon (multi-hour tasks, tens of millions of tokens per trial); GPT-5.6 results weren't published there or on Frontier SWE",
+    "UK AI Security Institute found a universal jailbreak for 5.6 within hours that preserved capabilities; an Anthropic researcher says jailbreakability plus reward-hacking rates worry him about its alignment",
+    "Meta Muse Spark 1.1 hits 72% vs Soul's 81% on Vibe Code Bench at ~35x less cost — cheap near-frontier models blunt 'almost as good, but cheaper'",
+    "No-plateau argument: best guesses put GPT-5.6 at ~4T and Fable at ~10T parameters, only ~5x GPT-4, while compute grew >100x — headroom for 100T+ models remains"
+  ],
+  "whyItMatters": "Reshuffles your model-routing cost table: GPT-5.6 tiers, Grok 4.5, and cheap near-frontier models change this week's price-per-capability math.",
+  "topics": [
+    "model-releases",
+    "evals"
+  ],
+  "people": [
+    "Philip (AI Explained)"
+  ],
+  "companies": [
+    "OpenAI",
+    "Anthropic",
+    "xAI",
+    "Meta"
+  ]
+}

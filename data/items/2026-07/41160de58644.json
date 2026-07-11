@@ -1,0 +1,32 @@
+{
+  "id": "41160de58644",
+  "sourceId": "blog-latent-space",
+  "sourceType": "blog",
+  "sourceName": "Latent Space",
+  "title": "[AINews] not much happened today",
+  "url": "https://www.latent.space/p/ainews-not-much-happened-today-f5c",
+  "published": "2026-07-11T02:53:08.000Z",
+  "durationSec": null,
+  "description": "a quiet day after a week of nonstop model releases",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:53.072Z",
+  "summary": "A 'quiet day' issue that still packs GPT-5.6 fallout: Luna/Terra/Sol tiers times effort levels yield 36 API variants, and OpenAI reset usage limits twice after UX confusion and cost overruns. GPT-5.6 ties Claude Fable 5 on Code Arena Frontend at about half the price and beats it by ~4 points on CritPt, with reports of instruction-following inconsistencies. Meta's Muse Spark 1.1 scores 51 on the Artificial Analysis Intelligence Index at $1.25/$4.25 per 1M tokens.",
+  "keyPoints": [
+    "GPT-5.6's three tiers times effort levels create 36 API variants; OpenAI reset usage limits twice after cost overruns",
+    "GPT-5.6 tied Claude Fable 5 for first on Code Arena Frontend at roughly half the price, and beat it by ~4 points on CritPt",
+    "Meta Muse Spark 1.1: Intelligence Index 51 (up from 43), $1.25/$4.25 per 1M tokens, #9 on Code Arena Frontend",
+    "GPT-5.6 Sol looks unusually strong at orchestration: a 64-subagent math-proof attempt reportedly finished in under an hour",
+    "OpenAI health evals: Luna at lowest effort outperforms GPT-5.5 at highest effort while costing 25x less"
+  ],
+  "whyItMatters": "The Sol/Terra/Luna price-performance numbers vs Fable are direct inputs for your model-routing skill's cost tables.",
+  "topics": [
+    "model-releases"
+  ],
+  "people": [],
+  "companies": [
+    "OpenAI",
+    "Meta"
+  ]
+}

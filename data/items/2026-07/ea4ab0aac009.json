@@ -1,0 +1,30 @@
+{
+  "id": "ea4ab0aac009",
+  "sourceId": "yt-wes-roth",
+  "sourceType": "youtube",
+  "sourceName": "Wes Roth",
+  "title": "GPT-5.6 is here (INSANE)",
+  "url": "https://www.youtube.com/watch?v=xKg7O46HpH8",
+  "published": "2026-07-09T20:53:21.000Z",
+  "durationSec": 713,
+  "description": "The latest AI News. Learn about LLMs, Gen AI and get ready for the rollout of AGI. Wes Roth covers the latest happenings in the world of OpenAI, Google, Anthropic, NVIDIA and Open Source AI.\n\n______________________________________________\nMy Links 🔗\n➡️ Twitter: https://x.com/WesRoth\n➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe\n\nWant to work with me?\nBrand, sponsorship & business inquiries: wesroth@smoothmedia.co\n\nCheck out my AI Podcast where me and Dylan interview AI experts:\nhttps://www.youtube.com/playlist?list=PLb1th0f6y4XSKLYenSVDUXFjSHsZTTfhk\n______________________________________________\n\n\n\n#ai #openai #llm",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.697Z",
+  "summary": "Wes Roth news coverage of OpenAI's GPT-5.6 release (~12 min). Transcript unavailable and the video description is generic channel boilerplate, so this summary is title-based only — no specifics about the model's capabilities, benchmarks, or availability could be extracted.",
+  "keyPoints": [
+    "OpenAI shipped GPT-5.6; this is a news reaction/coverage video",
+    "No transcript available; the video's specific claims and benchmarks are unknown"
+  ],
+  "whyItMatters": "Signals a new OpenAI flagship release — worth verifying via primary sources if you're re-benchmarking models for routing.",
+  "topics": [
+    "model-releases"
+  ],
+  "people": [
+    "Wes Roth"
+  ],
+  "companies": [
+    "OpenAI"
+  ]
+}

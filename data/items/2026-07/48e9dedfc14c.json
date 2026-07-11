@@ -1,0 +1,29 @@
+{
+  "id": "48e9dedfc14c",
+  "sourceId": "yt-primeagen",
+  "sourceType": "youtube",
+  "sourceName": "ThePrimeTimeagen",
+  "title": "Being Smart has no Value",
+  "url": "https://www.youtube.com/shorts/AIpRlKhLCxw",
+  "published": "2026-07-05T13:01:49.000Z",
+  "durationSec": 26,
+  "description": "Being Smart has no Value #short",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.767Z",
+  "summary": "A 26-second Primeagen clip reacting to a tweet claiming barely one in ten Stanford CS grads can beat Fable at anything, so \"being smart has no value anymore.\" He ties the sentiment to current strain on open source, citing tldraw closing public contributions as an example of maintainers pulling back. Content is brief — one reaction, one example.",
+  "keyPoints": [
+    "Tweet under discussion: \"exactly one out of 10 Stanford CS can beat Fable at anything. Being smart has no value anymore\"",
+    "Prime links AI-driven devaluation of raw skill to open-source maintainer burnout, e.g. tldraw closing public contributions"
+  ],
+  "whyItMatters": "Early signal that AI-generated PR floods are pushing OSS projects to close contributions — relevant if your tools generate PRs against public repos.",
+  "topics": [
+    "engineering-practice",
+    "ai-policy"
+  ],
+  "people": [
+    "ThePrimeagen"
+  ],
+  "companies": []
+}

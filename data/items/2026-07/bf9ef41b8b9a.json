@@ -1,0 +1,16 @@
+{
+  "id": "bf9ef41b8b9a",
+  "sourceId": "yt-lennys-podcast",
+  "sourceType": "youtube",
+  "sourceName": "Lenny's Podcast",
+  "title": "The shape of product teams in 2026",
+  "url": "https://www.youtube.com/shorts/CBqNhKZgFmk",
+  "published": "2026-07-10T11:00:18.000Z",
+  "durationSec": 54,
+  "description": "#product #ai #instagram #meta",
+  "discoveredVia": "feed",
+  "status": "skipped",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:52.227Z",
+  "skipReason": "54-second short with no transcript available and a hashtag-only description (#product #ai #instagram #meta); no extractable substance."
+}

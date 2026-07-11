@@ -22,7 +22,7 @@ export async function fetchAll(registry, store, {
   const report = { newItems: [], errors: [], checked: 0 };
 
   for (const source of registry.sources) {
-    if (source.type === 'x') continue; // entity-search only
+    if (source.type === 'x' || source.feedless) continue; // handled agentically by the skill
     report.checked++;
     try {
       let feedUrl = cache[source.id] ?? (await resolveFeedUrl(source, { fetchFn }));

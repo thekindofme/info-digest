@@ -1,0 +1,31 @@
+{
+  "id": "ac3423ce1120",
+  "sourceId": "blog-langchain",
+  "sourceType": "blog",
+  "sourceName": "LangChain Blog",
+  "title": "Your coding agent bill doubled. Here’s how to fix it.",
+  "url": "https://www.langchain.com/blog/fix-your-coding-agent-bill",
+  "published": "2026-07-08T22:35:23.000Z",
+  "durationSec": null,
+  "description": "Learn why coding agent bills spiral out of control — and how to trace, compare, and govern spend across Claude Code, Cursor, Copilot, and more in one place.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:54.486Z",
+  "summary": "LangChain argues coding-agent spend spirals because usage fragments across tools (Claude Code, Cursor, Copilot Chat, Codex, Pi, OpenCode), each logging differently, so nobody can answer cross-tool spend questions. Anecdotes: a lead's bill grew 6x in two quarters, Uber exhausted its 2026 AI budget in four months, Salesforce reportedly faces a $300M Anthropic bill. The pitch is a four-stage loop in LangSmith: unified tracing, normalized cost metrics, Engine session analysis, and LLM Gateway caps and routing.",
+  "keyPoints": [
+    "Cost anecdotes: 6x bill growth in two quarters; Uber burned its 2026 AI budget in four months; Salesforce reportedly faces a $300M Anthropic bill",
+    "Claimed root cause is fragmentation: per-tool dashboards can't answer 'across all of them, where is the money going?'",
+    "LangSmith now traces Claude Code, Codex, Cursor, Copilot Chat, Pi, and OpenCode into one normalized trace model",
+    "Governance via LLM Gateway: cost caps per user/team/org and routing tasks to cheaper or open-source models"
+  ],
+  "whyItMatters": "Same problem your model-routing skill attacks — cross-tool spend visibility and cheaper-model routing; note it's a LangSmith pitch.",
+  "topics": [
+    "agentic-coding",
+    "ai-business"
+  ],
+  "people": [],
+  "companies": [
+    "LangChain"
+  ]
+}

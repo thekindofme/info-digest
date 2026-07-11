@@ -1,0 +1,36 @@
+{
+  "id": "30791b310087",
+  "sourceId": "yt-theo",
+  "sourceType": "youtube",
+  "sourceName": "Theo (t3.gg)",
+  "title": "A proper guide to Fable 5",
+  "url": "https://www.youtube.com/watch?v=8GRmLR__OGQ",
+  "published": "2026-07-06T01:41:48.000Z",
+  "durationSec": 2595,
+  "description": "Saying Fable has one-shot me would be a criminal understatemen; it's incredible, and honestly it might be better than I remembered. But if you use it like it's just a smarter Opus, you'll miss the whole point. So here's how I actually work with Fable 5. Showing you how I cut a 5.5-hour agent run from thousands of dollars down to ~$150 by having it orchestrate cheaper models like Codex and GPT-5.5, why you should never push the reasoning slider past high, the CLAUDE.md and skills changes that changed my workflow, and how I got a month of backlog shipped in 3 days!\n\nThank you Clerk & Infinite Red for sponsoring!\n- Clerk: https://soydev.link/clerk\n- Infinite Red: https://soydev.link/infinite\n\nSOURCES:\nhttps://x.com/theo/status/2072898342921842703\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏\n\n#ai #programming #coding",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:51.730Z",
+  "summary": "Theo's workflow guide to Fable 5: treat it not as a smarter Opus but as an orchestrator — prompts that worked on Opus barely improve. He keeps a CLAUDE.md section scoring models 1-10 for routing sub-agent work, has Fable write JavaScript \"workflows\" that programmatically stage sub-agents (a 48-agent PR triage of 16 stale PRs produced 14/16 unanimous verdicts via a Fable+Opus judge panel), and cut a 5.5-hour run from thousands of dollars to ~$150 by delegating to Codex/GPT-5.5. Other heuristics: never push reasoning past high; use agent completion time as a codebase-health signal (3 min = merge, 90 min = architecture problem); don't pre-define sub-agent archetypes — Fable invents them per task.",
+  "keyPoints": [
+    "Fable 5 pays off on end-to-end depth and sub-agent orchestration, not on Opus-style prompts",
+    "CLAUDE.md model-scoring table routes sub-agent work to cheaper models; 5.5-hr run cost cut from thousands to ~$150 via Codex/GPT-5.5 delegation",
+    "Fable-written JS workflows stage sub-agents dynamically; 48-agent stale-PR triage with Fable+Opus judge panel, 14/16 unanimous",
+    "Pre-defined sub-agent archetypes are obsolete — the model invents reviewer types per task",
+    "Agent time-to-fix as architecture signal: under 3 min = trivial merge; 15 min = pay attention; 1.5 hr = something is wrong with the codebase"
+  ],
+  "whyItMatters": "Theo independently built your model-routing thesis — Fable-as-orchestrator over cheap executors, with a CLAUDE.md scoring table worth comparing to yours.",
+  "topics": [
+    "agentic-coding",
+    "skills-and-harnesses",
+    "model-releases"
+  ],
+  "people": [
+    "Theo Browne"
+  ],
+  "companies": [
+    "Anthropic",
+    "OpenAI"
+  ]
+}

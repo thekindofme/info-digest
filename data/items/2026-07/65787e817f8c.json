@@ -1,0 +1,31 @@
+{
+  "id": "65787e817f8c",
+  "sourceId": "blog-ai-hero",
+  "sourceType": "blog",
+  "sourceName": "AI Hero (Matt Pocock)",
+  "title": "The /grilling Skill",
+  "url": "https://www.aihero.dev/skills-grilling",
+  "published": "2026-07-08T15:28:48.000Z",
+  "durationSec": null,
+  "description": "",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:55.700Z",
+  "summary": "Pocock documents /grilling, a skill that stress-tests a plan by interviewing you one question at a time in dependency order, offering recommended answers and auto-resolving questions the codebase can settle. It refuses to proceed to implementation until both sides confirm shared understanding. It works as a primitive underneath other skills (triage, improve-codebase-architecture) and is usually reached via wrappers: /grill-me for plain sessions, /grill-with-docs to also emit ADRs and glossaries.",
+  "keyPoints": [
+    "One question at a time in dependency order — early answers reshape later questions",
+    "Provides recommended answers and settles codebase-answerable questions itself",
+    "Hard gate: never proceeds until shared understanding is confirmed",
+    "Designed as a primitive other skills compose; wrappers /grill-me and /grill-with-docs add ADR/glossary output"
+  ],
+  "whyItMatters": "A ready pattern for making Claude Code interrogate specs before coding — could slot into your Task Board planning phase.",
+  "topics": [
+    "skills-and-harnesses",
+    "agentic-coding"
+  ],
+  "people": [
+    "Matt Pocock"
+  ],
+  "companies": []
+}

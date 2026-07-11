@@ -1,0 +1,29 @@
+{
+  "id": "027b05f9d0fa",
+  "sourceId": "blog-openai-news",
+  "sourceType": "blog",
+  "sourceName": "OpenAI News",
+  "title": "How Deutsche Telekom is rewiring telecommunications with AI",
+  "url": "https://openai.com/index/deutsche-telekom",
+  "published": "2026-07-10T07:00:00.000Z",
+  "durationSec": null,
+  "description": "How Deutsche Telekom is becoming an AI-native telco with OpenAI-transforming customer service, employee workflows, network operations, and the future of voice.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T12:28:54.185Z",
+  "summary": "OpenAI case-study post on Deutsche Telekom becoming an 'AI-native telco' with OpenAI, spanning customer service, employee workflows, network operations, and voice. The page is behind a bot wall, so this summary is based only on the feed description; no concrete numbers or quotes were retrievable.",
+  "keyPoints": [
+    "Deutsche Telekom is partnering with OpenAI across customer service, employee workflows, and network operations",
+    "OpenAI frames 'the future of voice' as part of the telco transformation"
+  ],
+  "whyItMatters": "Pattern-matching for how large enterprises structure AI vendor partnerships and where agents land first.",
+  "topics": [
+    "ai-business"
+  ],
+  "people": [],
+  "companies": [
+    "Deutsche Telekom",
+    "OpenAI"
+  ]
+}
