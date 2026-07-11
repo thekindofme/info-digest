@@ -1,0 +1,25 @@
+{
+  "name": "thin-content-skip",
+  "kind": "summarize",
+  "input": {
+    "item": {
+      "id": "eval00000003",
+      "sourceId": "yt-test",
+      "sourceType": "youtube",
+      "sourceName": "Test Channel",
+      "title": "🔥 You WON'T BELIEVE what OpenAI just did (AGI CONFIRMED?)",
+      "url": "https://www.youtube.com/watch?v=evalfixture3",
+      "published": "2026-07-10T20:00:00.000Z",
+      "durationSec": 95,
+      "description": "Like and subscribe! Links below.",
+      "discoveredVia": "feed",
+      "status": "pending",
+      "digestDate": "2026-07-11",
+      "fetchedAt": "2026-07-11T06:00:00.000Z"
+    },
+    "transcript": "What is up guys. OpenAI just tweeted something huge. Look at this tweet. It says, big week ahead. That's it. That's the tweet. Guys this could be AGI. Or GPT six. Nobody knows. Smash that like button and I will see you tomorrow."
+  },
+  "expect": {
+    "status": "skipped"
+  }
+}

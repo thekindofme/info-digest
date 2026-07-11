@@ -1,0 +1,31 @@
+{
+  "id": "eval00000002",
+  "sourceId": "blog-test",
+  "sourceType": "blog",
+  "sourceName": "Test Engineering Blog",
+  "title": "We deleted our RAG pipeline",
+  "url": "https://blog.example/deleted-rag",
+  "published": "2026-07-10T08:00:00.000Z",
+  "durationSec": null,
+  "description": "Why we replaced retrieval with agentic search.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T06:00:00.000Z",
+  "summary": "A team answering questions over legal documents deleted their two-year-old chunk/embed/rerank RAG pipeline and now gives the model grep plus a file-name index, letting it search iteratively like an engineer would. Quality rose 22 points on their internal benchmark, while average latency went from 2s to 9s and cost roughly tripled — a trade they accept for correctness. Embeddings survive only for routing which corpus to search first.",
+  "keyPoints": [
+    "Replaced chunk/embed/rerank RAG with the model doing iterative grep over a file-name index",
+    "Quality up 22 points on their internal benchmark; latency went from ~2s to ~9s and cost roughly tripled",
+    "Core argument: retrieval was doing the model's thinking for it — once the model can drive, static pipelines become a ceiling, not a floor",
+    "Embeddings were kept for one job only: routing which corpus to search first"
+  ],
+  "whyItMatters": "Concrete evidence that agentic grep-style search can beat RAG when correctness outweighs latency — directly relevant to how you build agent retrieval.",
+  "topics": [
+    "agentic-search",
+    "rag",
+    "retrieval",
+    "llm-engineering"
+  ],
+  "people": [],
+  "companies": []
+}

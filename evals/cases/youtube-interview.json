@@ -1,0 +1,28 @@
+{
+  "name": "youtube-interview",
+  "kind": "summarize",
+  "input": {
+    "item": {
+      "id": "eval00000001",
+      "sourceId": "yt-test-pod",
+      "sourceType": "youtube",
+      "sourceName": "Test Engineering Podcast",
+      "title": "Boris Cherny: How We Built Claude Code",
+      "url": "https://www.youtube.com/watch?v=evalfixture1",
+      "published": "2026-07-10T14:00:00.000Z",
+      "durationSec": 3600,
+      "description": "Boris Cherny joins us to talk about Claude Code.",
+      "discoveredVia": "feed",
+      "status": "pending",
+      "digestDate": "2026-07-11",
+      "fetchedAt": "2026-07-11T06:00:00.000Z"
+    },
+    "transcript": "Welcome back to the show. Today we have Boris Cherny, who created Claude Code at Anthropic. Boris, how did this start? — It started as a hackathon prototype in late 2024. We had this insight that the model was already good enough to use the same tools an engineer uses, a terminal, a file system, and what was missing was the harness. The first version was maybe two thousand lines of TypeScript. We shipped it internally and usage doubled every week without us telling anyone. — What surprised you most? — Two things. First, people stopped reading the code the agent wrote, much earlier than we predicted, and started reviewing outcomes instead, tests passing, screenshots, diffs at a high level. Second, the skills system. We thought of it as a convenience for prompts, but it turned into the main way teams encode their engineering culture. A skill is a design doc the agent actually follows. — Where does this go next? — The unit of work moves up. Today you delegate a task, next year you delegate a project. The bottleneck is verification, so we're investing heavily in the agent proving its work, evals, verification loops, that kind of thing. Cost per token keeps falling but tokens per task keeps rising, so efficiency work matters. We also think most agent code will be written by agents, so the tooling has to assume that."
+  },
+  "expect": {
+    "status": "summarized",
+    "peopleIncludes": ["Boris Cherny"],
+    "companiesIncludes": ["Anthropic"],
+    "summaryMentionsAny": ["hackathon", "prototype", "skills", "verification", "harness"]
+  }
+}

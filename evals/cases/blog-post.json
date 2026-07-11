@@ -1,0 +1,26 @@
+{
+  "name": "blog-post",
+  "kind": "summarize",
+  "input": {
+    "item": {
+      "id": "eval00000002",
+      "sourceId": "blog-test",
+      "sourceType": "blog",
+      "sourceName": "Test Engineering Blog",
+      "title": "We deleted our RAG pipeline",
+      "url": "https://blog.example/deleted-rag",
+      "published": "2026-07-10T08:00:00.000Z",
+      "durationSec": null,
+      "description": "Why we replaced retrieval with agentic search.",
+      "discoveredVia": "feed",
+      "status": "pending",
+      "digestDate": "2026-07-11",
+      "fetchedAt": "2026-07-11T06:00:00.000Z"
+    },
+    "articleText": "For two years our product answered questions over customer documents with a classic RAG pipeline: chunk, embed, rerank, stuff the context window. Last quarter we deleted all of it. The replacement is embarrassingly simple: we give the model grep and an index of file names, and let it search the way an engineer would, iteratively, refining queries based on what it finds. Quality went up 22 points on our internal benchmark. Latency got worse, from 2 seconds to 9 on average, and cost roughly tripled, which we consider a fine trade for correctness in our domain, legal documents. The lesson is not that embeddings are dead. It is that retrieval was doing the model's thinking for it, and the model is now smarter than our pipeline. When the model can drive, static pipelines become a ceiling, not a floor. We kept embeddings for one thing: routing which corpus to search first. Full details and benchmark methodology in the post."
+  },
+  "expect": {
+    "status": "summarized",
+    "summaryMentionsAny": ["grep", "agentic search", "deleted", "replaced", "22"]
+  }
+}

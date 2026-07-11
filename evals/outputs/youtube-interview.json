@@ -1,0 +1,36 @@
+{
+  "id": "eval00000001",
+  "sourceId": "yt-test-pod",
+  "sourceType": "youtube",
+  "sourceName": "Test Engineering Podcast",
+  "title": "Boris Cherny: How We Built Claude Code",
+  "url": "https://www.youtube.com/watch?v=evalfixture1",
+  "published": "2026-07-10T14:00:00.000Z",
+  "durationSec": 3600,
+  "description": "Boris Cherny joins us to talk about Claude Code.",
+  "discoveredVia": "feed",
+  "status": "summarized",
+  "digestDate": "2026-07-11",
+  "fetchedAt": "2026-07-11T06:00:00.000Z",
+  "summary": "Boris Cherny recounts how Claude Code began as a ~2,000-line TypeScript hackathon prototype in late 2024 — the model could already use an engineer's tools; the missing piece was the harness — and internal usage doubled weekly. Two surprises: users stopped reading agent-written code far earlier than predicted, reviewing outcomes (tests, screenshots, diffs) instead, and skills became how teams encode engineering culture. Next: delegating projects, not tasks, with verification the bottleneck.",
+  "keyPoints": [
+    "Claude Code started as a ~2,000-line TypeScript hackathon prototype in late 2024; internal usage doubled weekly without promotion.",
+    "Users stopped reading agent-written code earlier than predicted, shifting to reviewing outcomes: passing tests, screenshots, high-level diffs.",
+    "\"A skill is a design doc the agent actually follows\" — skills became the main way teams encode their engineering culture.",
+    "The unit of delegation moves from task to project; verification is the bottleneck, so Anthropic is investing in evals and verification loops.",
+    "Cost per token keeps falling but tokens per task keeps rising, and tooling must assume most agent code will be written by agents."
+  ],
+  "whyItMatters": "Firsthand design rationale for the harness you build on daily — skills-as-culture and outcome review map directly to your workflow.",
+  "topics": [
+    "claude-code",
+    "ai-agents",
+    "agent-verification",
+    "skills"
+  ],
+  "people": [
+    "Boris Cherny"
+  ],
+  "companies": [
+    "Anthropic"
+  ]
+}

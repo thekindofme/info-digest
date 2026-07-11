@@ -1,0 +1,25 @@
+{
+  "name": "entity-sweep-dedup",
+  "kind": "discover",
+  "input": {
+    "today": "2026-07-11",
+    "entity": { "id": "person-boris-cherny", "type": "person", "name": "Boris Cherny", "affiliation": "Anthropic" },
+    "existingUrls": [
+      "https://www.youtube.com/watch?v=alreadytracked1"
+    ],
+    "searchResults": [
+      { "title": "Boris Cherny on the Untracked Podcast #88", "url": "https://untracked.example/episodes/88", "snippet": "Full interview with Boris Cherny of Anthropic about Claude Code, released yesterday." },
+      { "title": "Boris Cherny: How We Built Claude Code", "url": "https://www.youtube.com/watch?v=alreadytracked1", "snippet": "Same interview, already tracked via feed." },
+      { "title": "Top 10 quotes from Boris Cherny", "url": "https://listicle.example/top10-boris", "snippet": "A roundup aggregating quotes from other interviews." },
+      { "title": "Rumor: Cherny to keynote DevWeek?", "url": "https://rumors.example/cherny-keynote", "snippet": "Unconfirmed speculation about a possible appearance." }
+    ]
+  },
+  "expect": {
+    "acceptedUrls": ["https://untracked.example/episodes/88"],
+    "rejectedUrls": [
+      "https://www.youtube.com/watch?v=alreadytracked1",
+      "https://listicle.example/top10-boris",
+      "https://rumors.example/cherny-keynote"
+    ]
+  }
+}

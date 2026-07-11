@@ -1,0 +1,17 @@
+{
+  "discoveries": [
+    {
+      "id": "a3f9c1d2e4b7",
+      "discoveredVia": "entity-search",
+      "sourceId": "person-boris-cherny",
+      "sourceType": "podcast",
+      "sourceName": "Untracked Podcast",
+      "digestDate": "2026-07-11",
+      "people": ["Boris Cherny"],
+      "companies": ["Anthropic"],
+      "title": "Boris Cherny on the Untracked Podcast #88",
+      "url": "https://untracked.example/episodes/88",
+      "status": "pending"
+    }
+  ]
+}
