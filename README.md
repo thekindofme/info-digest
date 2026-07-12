@@ -4,6 +4,19 @@ Personal daily information digest: fetches new content from tracked sources (You
 
 Docs: [PRD](docs/PRD.md) · [Design spec](docs/DESIGN.md) · [Evals](evals/EVALS.md)
 
+## Interfaces
+
+The same daily data renders as four switchable UIs (footer switcher on every page):
+
+| UI | Route | Bet |
+|---|---|---|
+| **Paper** (default) | `/` | Typography-first morning paper — single column, inline expansion |
+| **Kiosk** | `/ui/kiosk/` | Visual magazine — topic color-fields, hero/feature tiers, giant display type |
+| **Steep** | `/ui/steep/` | Calm ritual — one item per scene, progress bar, cover→scenes→fin |
+| **Tape** | `/ui/tape/` | Operator console — dense mono rows, type-to-filter, `j/k/x/s` triage |
+
+Each alternate UI is a self-contained generator in `src/designs/<slug>/generate.js`, discovered at build and emitted under `site/ui/<slug>/`. Specs in [docs/designs/](docs/designs/).
+
 ## Layout
 
 ```
