@@ -19,6 +19,7 @@
     "Open problems at platform scale: non-determinism when models/prompts change under you, token economics for creators, and content safety for runtime-generated content"
   ],
   "whyItMatters": "Runtime LLMs as game logic and non-determinism across an agentic stack are the same reliability problems agent builders hit outside gaming.",
+  "oneLiner": "Vibe-coded games are commoditized; the frontier is taste plus runtime LLMs playing every NPC unscripted.",
   "topics": ["agentic-coding", "ai-products"],
   "people": ["Danielle An", "David Hoe"],
   "companies": ["Meta"],

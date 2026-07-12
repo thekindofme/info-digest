@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:55.701Z",
+  "oneLiner": "A triage state machine: one category and one state per issue, verified by reproduction before any label lands.",
   "summary": "Matt Pocock documents his /triage skill: a state machine for issue trackers that gives each item exactly one category (bug or enhancement) and one state (needs-triage, needs-info, ready-for-agent, ready-for-human, wontfix). It verifies before labeling — reproducing bugs from reporter steps, checking out and testing PRs, consulting an .out-of-scope/ directory for prior rejections — and recommends-and-waits rather than acting autonomously. ready-for-agent items require a verified claim plus a detailed brief.",
   "keyPoints": [
     "One category and one lifecycle state per issue; the skill recommends and waits instead of auto-applying labels",

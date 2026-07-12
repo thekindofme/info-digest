@@ -20,6 +20,7 @@
     "Governance via LLM Gateway: cost caps per user/team/org and routing tasks to cheaper or open-source models"
   ],
   "whyItMatters": "Same problem your model-routing skill attacks — cross-tool spend visibility and cheaper-model routing; note it's a LangSmith pitch.",
+  "oneLiner": "Coding-agent spend spirals because usage fragments across tools — LangChain's fix is unified tracing plus cost caps.",
   "topics": [
     "agentic-coding",
     "ai-business"

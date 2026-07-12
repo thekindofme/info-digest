@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:55.705Z",
+  "oneLiner": "Skills v1.1 settles the flow — grilling to spec to tickets to implement — and gates Fable's self-grilling.",
   "summary": "Skills repo v1.1: /to-prd becomes /to-spec; /to-plan and /to-issues merge into /to-tickets, which cuts specs into tracer-bullet tickets with blocking edges (local tickets.md or native tracker links so agents can work in parallel). Grilling gets a confirmation gate before implementation and a facts-vs-decisions distinction to stop self-grilling. Adds /wayfinder, /research, /prototype, a minimal /implement, code review using Fowler code smells, and a reference-only /tdd with refactoring moved to review.",
   "keyPoints": [
     "/to-spec and /to-tickets replace /to-prd, /to-plan, and /to-issues; 'spec' is now the through-line term",

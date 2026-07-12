@@ -21,6 +21,7 @@
     "Limitations: you need the base checkpoint to diff against, and adaptive attackers who know the defense are untested"
   ],
   "whyItMatters": "If you ever fine-tune models for products, this is a cheap CI-stage check against poisoned training data.",
+  "oneLiner": "Train a sparse autoencoder on base-vs-fine-tuned activation diffs to catch sleeper backdoors with 40x signal.",
   "topics": [
     "ai-security",
     "ai-research"

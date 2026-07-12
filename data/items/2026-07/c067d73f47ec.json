@@ -20,6 +20,7 @@
     "Designed to chain after /to-spec: spec first, then tickets"
   ],
   "whyItMatters": "This is essentially the task-board decomposition your cmux Task Board needs — tracer-bullet slicing is the ticket-granularity answer for parallel agents.",
+  "oneLiner": "/to-tickets slices specs into tracer-bullet vertical tickets — the granularity that makes parallel agents safe.",
   "topics": [
     "skills-and-harnesses",
     "agentic-coding",

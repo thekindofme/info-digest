@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:55.704Z",
+  "oneLiner": "Backlog triage that verifies before labeling — reproduce the bug, test the PR — then waits for approval.",
   "summary": "Pocock's /triage skill turns a messy issue tracker into agent-ready work. The agent proposes one category (bug or enhancement) plus one of five states (needs-triage, needs-info, ready-for-agent, ready-for-human, wontfix), verifies before labeling — reproducing bugs from reporter steps, checking out and testing PRs — checks for duplicates and previously rejected ideas, then applies labels only after your approval. AI-written comments carry a disclaimer; it needs upfront tracker and label-mapping setup.",
   "keyPoints": [
     "Every item gets exactly one category and one state; the ready-for-agent column becomes a reliable queue",

@@ -23,5 +23,6 @@
   "people": ["Stephan Steinfurt"],
   "companies": ["TNG"],
   "digestDate": "2026-07-11",
-  "fetchedAt": "2026-07-11T12:28:51.848Z"
+  "fetchedAt": "2026-07-11T12:28:51.848Z",
+  "oneLiner": "A nightly agent pipeline runs a chess YouTube channel at 20-30 cents a video with ~1 in 20 bad outputs."
 }

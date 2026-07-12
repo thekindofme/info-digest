@@ -10,22 +10,7 @@
   "description": "Like and subscribe! Links below.",
   "discoveredVia": "feed",
   "status": "skipped",
-  "skipReason": "Short under 2 minutes (95s) with no substance: the entire video is a reaction to a single OpenAI tweet reading 'big week ahead', padded with baseless AGI/GPT-6 speculation and a like-button plug.",
-  "summary": "A 95-second clip in which the host reads one OpenAI tweet — 'big week ahead' — and that is the entire content. He speculates it could mean AGI or GPT-6, admits 'nobody knows', asks viewers to smash the like button, and ends. No announcement, demo, or information beyond the tweet itself.",
-  "keyPoints": [
-    "The only source material is an OpenAI tweet saying 'big week ahead' — nothing else is shown or cited.",
-    "The AGI/GPT-6 framing is pure speculation; the host explicitly says 'nobody knows'.",
-    "Contains no takeaway a viewer couldn't get from reading the tweet directly."
-  ],
-  "whyItMatters": "Safe to skip — zero signal for anyone building with agents; if OpenAI ships something this week, real coverage will follow.",
-  "topics": [
-    "openai",
-    "ai-hype"
-  ],
-  "people": [],
-  "companies": [
-    "OpenAI"
-  ],
+  "skipReason": "95-second short with no substance: reads a single OpenAI tweet ('big week ahead') and speculates it could be AGI or GPT-6.",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T06:00:00.000Z"
 }

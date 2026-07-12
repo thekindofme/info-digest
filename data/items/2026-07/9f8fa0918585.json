@@ -18,6 +18,7 @@
     "'The things we care about are not necessarily the things that matter anymore'"
   ],
   "whyItMatters": "When agents make code cheap to regenerate, guilt-merging and code-preciousness are habits worth dropping.",
+  "oneLiner": "'Guilt merging' flawed PRs to spare feelings makes no sense once code is cheap to delete and regenerate.",
   "topics": [
     "engineering-practice"
   ],

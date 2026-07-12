@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:54.484Z",
+  "oneLiner": "Agent improvement is trace mining: harness engineering alone delivered a 13.7% Terminal Bench lift.",
   "summary": "LangChain argues agent improvement is fundamentally trace mining: deploy the agent, collect traces, mine them for failure signals, curate evals from the patterns, then iterate via a harness-engineering / fine-tuning sandwich. They report a 13.7% lift on Terminal Bench 2.0 from harness engineering alone, and fine-tuned trace-judge models (via Fireworks AI) at roughly 100x lower cost than frontier models for trace evaluation. LangSmith Engine deploys specialized agents that read traces, flag issues, propose fixes, and generate evals.",
   "keyPoints": [
     "Improvement funnel: collect traces, mine for failure signals, curate evals, experiment via harness engineering then fine-tuning",

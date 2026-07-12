@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:53.073Z",
+  "oneLiner": "GPT-5.6 lands as Sol/Terra/Luna with contested benchmark wins over Fable; Codex is absorbed into ChatGPT.",
   "summary": "OpenAI shipped three GPT-5.6 variants (Sol/Terra/Luna) with five reasoning-effort levels, priced $5/$30, $2.5/$15, and $1/$6 per M tokens. OpenAI claims Sol beats Fable 5 adaptive by 13.1 points on Agents's Last Exam (53.6), while Artificial Analysis scores Sol 59 vs Fable's 60 and notes a higher hallucination rate than GPT-5.5. Codex merged into a revised ChatGPT desktop app with inline diffs and PR review, plus a ChatGPT Work agent spanning Slack/Notion/M365. The \"Sol autonomously post-trained Luna\" claim drew skepticism — consensus is Sol ran bounded model-improvement tasks, not end-to-end training.",
   "keyPoints": [
     "GPT-5.6 Sol/Terra/Luna pricing: $5/$30, $2.5/$15, $1/$6 per million tokens; five effort levels each",

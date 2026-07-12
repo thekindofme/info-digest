@@ -21,6 +21,7 @@
     "Value prop is control/auditability and vendor independence — no quantified performance claims"
   ],
   "whyItMatters": "A concrete reference architecture for governed agent sandboxes — patterns (deny-by-default egress, approval gates, audit logs) applicable to your agent infra.",
+  "oneLiner": "LangChain + NVIDIA ship a governed sandbox blueprint so coding agents can touch code too sensitive to leave home.",
   "topics": [
     "agents",
     "ai-security",

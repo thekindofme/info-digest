@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.954Z",
+  "oneLiner": "Kent Beck on Amodei: coding builds domain understanding, so 'coding going away' misreads engineering.",
   "summary": "A 51-second clip in which Kent Beck responds to Dario Amodei's viral line that 'coding is going away first, and all of software engineering.' Beck calls it 'a statement by someone who doesn't understand software engineering': coding is only a small part of the job, and while you code you're building confidence, connections with other people, and your own understanding. Programming cements domain understanding — 'the more you program, the more you understand the domain' — so handing it all to a machine misses what the activity actually does.",
   "keyPoints": [
     "Beck on Amodei's claim: 'that's a statement by someone who doesn't understand software engineering'",

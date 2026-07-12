@@ -20,6 +20,7 @@
     "Maintaining mental models competes with speed, security patches, and dependency use — and often legitimately loses"
   ],
   "whyItMatters": "If partial understanding works for humans in large systems, it legitimizes agent workflows where you don't fully read the code being written.",
+  "oneLiner": "Partial codebase understanding is the best you can do at scale — Naur's rebuild-from-scratch advice fails at 14M lines.",
   "topics": [
     "engineering-practice"
   ],

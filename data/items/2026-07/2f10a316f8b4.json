@@ -23,5 +23,6 @@
   "people": ["Alex Volkov"],
   "companies": ["Anthropic", "OpenAI"],
   "digestDate": "2026-07-11",
-  "fetchedAt": "2026-07-11T12:28:51.846Z"
+  "fetchedAt": "2026-07-11T12:28:51.846Z",
+  "oneLiner": "Reviewing AI code is per-task, not ideology: 31% of PRs merge unreviewed and incidents per PR are up 242%."
 }

@@ -18,6 +18,7 @@
     "Framed as an OpenAI-Microsoft partnership milestone; no benchmarks or usage numbers in the description"
   ],
   "whyItMatters": "Microsoft defaulting to GPT-5.6 sets the baseline agent quality hundreds of millions of office users experience.",
+  "oneLiner": "GPT-5.6 is now the default model across Microsoft 365 Copilot, including the newer Cowork product.",
   "topics": [
     "ai-products",
     "ai-business"

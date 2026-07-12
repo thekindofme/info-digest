@@ -17,6 +17,7 @@
     "Title doesn't matter; the vague-need-to-spec translation role does"
   ],
   "whyItMatters": "Names spec precision and output judgment as the durable skills as you delegate more build work to agents.",
+  "oneLiner": "When agents write and review code, the scarce role is turning vague business needs into precise specs.",
   "topics": [
     "engineering-practice",
     "agentic-coding"

@@ -21,6 +21,7 @@
     "Simon: 'really should have followed my own advice and leaned more heavily into subagents with cheaper models'"
   ],
   "whyItMatters": "Concrete evidence for your routing thesis: reserve Fable for review and judgment, push mechanical work to cheaper models and subagents.",
+  "oneLiner": "Fable's $149 review of sqlite-utils found 5 release blockers, including a silent data-loss transaction bug.",
   "topics": [
     "agentic-coding",
     "evals",

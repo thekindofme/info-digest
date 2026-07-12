@@ -19,6 +19,7 @@
     "The agent decides follow-ups itself — file a Linear issue yes, auto-fix no — because those outcomes are encoded in the harness"
   ],
   "whyItMatters": "A clean one-line definition of 'harness' plus a concrete example of encoding investigation-only outcomes, reusable for your own agent tooling.",
+  "oneLiner": "A harness is just code around an AI agent that makes it more effective — demoed on a real bug-triage brief.",
   "topics": ["skills-and-harnesses", "agents"],
   "people": ["Claire Vo"],
   "companies": []

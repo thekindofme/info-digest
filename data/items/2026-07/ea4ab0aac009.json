@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.697Z",
+  "oneLiner": "OpenAI claims Sol beats Fable on agent benchmarks at a third of the cost — and post-trained Luna itself.",
   "summary": "Wes Roth covers OpenAI's GPT-5.6 launch: a three-model family (Soul flagship, Terra mid-tier, Luna cheap) where OpenAI says Soul autonomously post-trained Luna from a short, underspecified Codex prompt — recursive-self-improvement territory. Benchmark story is better-cheaper-faster: Soul scored 53.6% on Agent Exam at $763 vs Fable 5's 40.5% at $2,300, and hit a state-of-the-art 80 on the Artificial Analysis Coding Agent Index, 2.8 points above Fable 5 at about a third of the cost. Also new: an 'ultra' reasoning mode, the ChatGPT Work desktop app (Codex for non-developers), and a visible jump in design and computer-use ability.",
   "keyPoints": [
     "OpenAI claims Soul autonomously post-trained Luna — a researcher's short Codex prompt found training configs, picked GPUs, and launched the job",

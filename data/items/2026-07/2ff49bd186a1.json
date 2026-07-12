@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.766Z",
+  "oneLiner": "Carmack calls Fabrice Bellard the better programmer — LZEXE, FFmpeg, QEMU, and pi records back him up.",
   "summary": "Primeagen's tongue-in-cheek 'programmer of the month' award for Fabrice Bellard, prompted by John Carmack tweeting 'he is almost certainly a better overall programmer than I.' The tour: LZEXE at 17 (first widespread MS-DOS executable compression), Bellard's formula (~43% faster nth-digit-of-pi), a 2009 pi record — 2.7 trillion digits in 90 days on a sub-$3,000 desktop versus prior supercomputer records — FFmpeg (started in 2000 under the pseudonym Gerard Lantau, likely for patent cover), QEMU, CTO of telecom vendor Amarisoft, Windows 2000 emulated in JavaScript, and QuickJS plus a variant running JS in 10 KB of RAM.",
   "keyPoints": [
     "Carmack: 'I admire Fabrice Bellard. He is almost certainly a better overall programmer than I'",

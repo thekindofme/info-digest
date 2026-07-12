@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.730Z",
+  "oneLiner": "Use Fable 5 as an orchestrator of cheaper models, not a smarter Opus — a 5.5-hour run drops to ~$150.",
   "summary": "Theo's workflow guide to Fable 5: treat it not as a smarter Opus but as an orchestrator — prompts that worked on Opus barely improve. He keeps a CLAUDE.md section scoring models 1-10 for routing sub-agent work, has Fable write JavaScript \"workflows\" that programmatically stage sub-agents (a 48-agent PR triage of 16 stale PRs produced 14/16 unanimous verdicts via a Fable+Opus judge panel), and cut a 5.5-hour run from thousands of dollars to ~$150 by delegating to Codex/GPT-5.5. Other heuristics: never push reasoning past high; use agent completion time as a codebase-health signal (3 min = merge, 90 min = architecture problem); don't pre-define sub-agent archetypes — Fable invents them per task.",
   "keyPoints": [
     "Fable 5 pays off on end-to-end depth and sub-agent orchestration, not on Opus-style prompts",

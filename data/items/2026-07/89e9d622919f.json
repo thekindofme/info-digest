@@ -19,6 +19,7 @@
     "Deliberately minimal: line numbers, no syntax highlighting"
   ],
   "whyItMatters": "A prompt-to-widget velocity example, and a drop-in way to embed live GitHub code snippets in your digest site.",
+  "oneLiner": "A three-sentence GPT-5.5 prompt yielded a working Web Component that embeds line-ranged GitHub code.",
   "topics": [
     "agentic-coding",
     "typescript"

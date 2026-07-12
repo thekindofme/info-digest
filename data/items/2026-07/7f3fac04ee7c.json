@@ -21,6 +21,7 @@
     "Cheap tokens mislead: open models burn ~3x more tokens, so GLM-5.2's 10x-cheaper rate shrinks to a 2x-cheaper run ($4 vs $8 on DeepSWE vs Opus 4.8)"
   ],
   "whyItMatters": "Useful cost math for your model-routing skill: hosted APIs usually beat self-hosted open weights for individual workloads.",
+  "oneLiner": "Open weights are great, running them at home is delusional — GLM-5.2 needs a $75k box and still can't serve agents.",
   "topics": ["ai-infra", "model-releases"],
   "people": ["Theo Browne"],
   "companies": []

@@ -20,6 +20,7 @@
     "AI review before release surfaced 4 release blockers and 10 further issues; release notes and upgrade guide were model-written"
   ],
   "whyItMatters": "Useful for SQLite-backed tooling, and a live example of using an AI reviewer as a release gate.",
+  "oneLiner": "sqlite-utils 4.0 adds schema migrations and nested transactions; an AI pre-release review caught 4 blockers.",
   "topics": [
     "engineering-practice",
     "agentic-coding"

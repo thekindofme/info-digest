@@ -21,6 +21,7 @@
     "Think wider, not deeper — breadth is now viable (a database platform in a day or two), and 'if your idea doesn't feel stupid, your idea's not big enough'"
   ],
   "whyItMatters": "Endorses exactly your pattern — cron-driven Markdown/skill automations — and argues subagent orchestration plus wider product scope is the current frontier.",
+  "oneLiner": "Models improve faster than we do, so build wider: startup-grade services now fit in a Markdown file on a cron.",
   "topics": [
     "agentic-coding",
     "agents",

@@ -20,6 +20,7 @@
     "Sector splits into mandatory privacy (Monero), optional privacy (Zcash), and private digital dollars"
   ],
   "whyItMatters": "Outside your core beat, but a clean explainer of why ZK-proof privacy is gaining market traction despite regulatory pressure.",
+  "oneLiner": "Privacy tokens gained 127% despite 73 delistings — ZK proofs fix Bitcoin's tainted-coin fungibility problem.",
   "topics": [
     "crypto"
   ],

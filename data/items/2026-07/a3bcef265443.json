@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:55.703Z",
+  "oneLiner": "A background research agent that reads primary sources and returns a cited Markdown file, not conclusions.",
   "summary": "Matt Pocock documents his /research skill: a background agent that answers questions by consulting primary sources (official docs, source code, specs, first-party APIs) instead of secondary summaries, and outputs a cited Markdown file tracing claims to their origins. It runs while you keep working, and its output feeds downstream skills — grilling for plan refinement, prototype for exploratory coding. Install via `npx skills add mattpocock/skills --skill=research`.",
   "keyPoints": [
     "/research is a background agent that reads primary sources and produces a cited Markdown file, not conclusions",

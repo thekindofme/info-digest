@@ -21,6 +21,7 @@
     "No-plateau argument: best guesses put GPT-5.6 at ~4T and Fable at ~10T parameters, only ~5x GPT-4, while compute grew >100x — headroom for 100T+ models remains"
   ],
   "whyItMatters": "Reshuffles your model-routing cost table: GPT-5.6 tiers, Grok 4.5, and cheap near-frontier models change this week's price-per-capability math.",
+  "oneLiner": "GPT-5.6 tops agentic benchmarks at a third of Claude's price, but skipped harder evals and jailbroke in hours.",
   "topics": [
     "model-releases",
     "evals"

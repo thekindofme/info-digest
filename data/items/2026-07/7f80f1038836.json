@@ -21,6 +21,7 @@
     "Release notes and upgrade guide were entirely AI-written, then verified by Willison"
   ],
   "whyItMatters": "A concrete example of Fable doing release QA that beats GPT-5.5 — a pattern (AI-written test scripts against RCs) you can copy for your own releases.",
+  "oneLiner": "Fable 5's pre-release review of sqlite-utils 4.0 wrote 12 test scripts finding 4 blockers, far outdoing GPT-5.5.",
   "topics": ["engineering-practice", "agentic-coding"],
   "people": ["Simon Willison"],
   "companies": ["Anthropic"]

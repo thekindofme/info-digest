@@ -19,6 +19,7 @@
     "Tests target public interfaces and read like specifications, so they survive refactors; refactor only on green"
   ],
   "whyItMatters": "The tautological-test rule fixes a common failure mode in agent-written tests — worth folding into your skills.",
+  "oneLiner": "Strict red-green TDD for agents, with expected values from independent sources so tests aren't tautological.",
   "topics": [
     "skills-and-harnesses",
     "engineering-practice"

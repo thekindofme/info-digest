@@ -3,9 +3,10 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { slugify } from './slug.js';
 import {
-  layout, renderItem, renderItemList, renderAudioPlayer, setTopicLabels, topicLabel,
+  layout, renderItem, renderItemList, renderAudioPlayer, setTopicLabels, topicLabel, setAvatars, setDesigns,
   esc, fmtDisplay, fmtDayRow, fmtMonth, fmtShort, TYPE_META,
 } from './render.js';
+import { pathToFileURL } from 'node:url';
 import { readFileSync } from 'node:fs';
 
 const SITE_SRC = join(dirname(fileURLToPath(import.meta.url)), '..', 'site-src');
@@ -21,6 +22,13 @@ export function buildSite(registry, store, siteDir, {
     const reg = JSON.parse(readFileSync(join(store.dataDir, 'topics.json'), 'utf8'));
     setTopicLabels(Object.fromEntries((reg.topics ?? []).map((t) => [t.id, t.label])));
   } catch { setTopicLabels({}); }
+  try {
+    setAvatars(JSON.parse(readFileSync(join(store.dataDir, 'avatars', 'manifest.json'), 'utf8')));
+  } catch { setAvatars({}); }
+  const alternates = discoverDesigns();
+  setDesigns(alternates.length
+    ? [{ id: 'paper', name: 'Paper', url: '/' }, ...alternates.map((d) => ({ id: d.id, name: d.name, url: `/ui/${d.id}/` }))]
+    : []);
 
   const items = store.allItems().filter((i) => i.status === 'summarized');
   const briefs = Object.fromEntries(store.allBriefs().map((b) => [b.date, b]));
@@ -105,6 +113,8 @@ export function buildSite(registry, store, siteDir, {
   const audioSrc = join(store.dataDir, 'audio');
   if (existsSync(audioSrc)) cpSync(audioSrc, join(siteDir, 'audio'), { recursive: true });
   if (existsSync(SITE_SRC)) cpSync(SITE_SRC, join(siteDir, 'assets'), { recursive: true });
+  const avatarsSrc = join(store.dataDir, 'avatars');
+  if (existsSync(avatarsSrc)) cpSync(avatarsSrc, join(siteDir, 'assets', 'avatars'), { recursive: true });
 
   return {
     days: dates.length,
@@ -112,6 +122,71 @@ export function buildSite(registry, store, siteDir, {
     pages: countPages(siteDir),
     latestDate,
   };
+}
+
+/** Discover alternate UI designs: src/designs/<id>/generate.js + optional assets/. */
+export function discoverDesigns() {
+  const designsDir = join(dirname(fileURLToPath(import.meta.url)), 'designs');
+  if (!existsSync(designsDir)) return [];
+  return readdirSync(designsDir, { withFileTypes: true })
+    .filter((e) => e.isDirectory() && existsSync(join(designsDir, e.name, 'generate.js')))
+    .map((e) => {
+      let meta = {};
+      try { meta = JSON.parse(readFileSync(join(designsDir, e.name, 'design.json'), 'utf8')); } catch { /* optional */ }
+      return { id: e.name, name: meta.name ?? e.name, dir: join(designsDir, e.name) };
+    })
+    .sort((a, b) => a.id.localeCompare(b.id));
+}
+
+/** Everything an alternate design generator needs, in one plain object. */
+export function designData(registry, store, { buildTimestamp } = {}) {
+  const items = store.allItems().filter((i) => i.status === 'summarized');
+  let topics = [];
+  try { topics = JSON.parse(readFileSync(join(store.dataDir, 'topics.json'), 'utf8')).topics ?? []; } catch { /* ok */ }
+  let avatars = {};
+  try { avatars = JSON.parse(readFileSync(join(store.dataDir, 'avatars', 'manifest.json'), 'utf8')); } catch { /* ok */ }
+  return {
+    items,
+    briefs: store.allBriefs(),
+    registry,
+    topicLabels: Object.fromEntries(topics.map((t) => [t.id, t.label])),
+    avatars, // sourceId -> filename under /assets/avatars/ (root-absolute shared asset)
+    buildInfo: { timestamp: buildTimestamp, totalItems: items.length },
+    searchIndex: searchIndex(items),
+  };
+}
+
+/**
+ * Build alternate designs into <siteDir>/ui/<id>/. Each design owns its subtree.
+ * A failing design is skipped, never breaks the main build.
+ */
+export async function buildDesigns(registry, store, siteDir, {
+  buildTimestamp = new Date().toISOString().slice(0, 16).replace('T', ' ') + ' UTC',
+  log = () => {},
+} = {}) {
+  const designs = discoverDesigns();
+  const switcher = [
+    { id: 'paper', name: 'Paper', url: '/' },
+    ...designs.map((d) => ({ id: d.id, name: d.name, url: `/ui/${d.id}/` })),
+  ];
+  const data = designData(registry, store, { buildTimestamp });
+  const results = [];
+  for (const design of designs) {
+    const outDir = join(siteDir, 'ui', design.id);
+    try {
+      mkdirSync(outDir, { recursive: true });
+      const mod = await import(pathToFileURL(join(design.dir, 'generate.js')).href);
+      await mod.generate(data, outDir, { base: `/ui/${design.id}/`, designs: switcher });
+      const assets = join(design.dir, 'assets');
+      if (existsSync(assets)) cpSync(assets, join(outDir, 'assets'), { recursive: true });
+      results.push({ id: design.id, ok: true });
+      log(`design ${design.id}: ok`);
+    } catch (err) {
+      results.push({ id: design.id, ok: false, error: String(err.message ?? err) });
+      log(`design ${design.id}: ERROR ${err.message}`);
+    }
+  }
+  return { designs: results, switcher };
 }
 
 /** Search index: last 365 days, flat, minimal fields. */
@@ -125,7 +200,7 @@ export function searchIndex(items) {
       id: i.id.slice(0, 8),
       date: i.digestDate,
       title: i.title,
-      summary: i.summary ?? '',
+      summary: [i.oneLiner, i.summary].filter(Boolean).join(' '),
       source: i.sourceName ?? i.sourceId,
       type: i.sourceType,
       topics: i.topics ?? [],

@@ -21,6 +21,7 @@
     "Transport is stdio today; JetBrains is working on a remote transport"
   ],
   "whyItMatters": "ACP is a small, implementable surface — four methods and notifications — for making cmux agents show up natively in editors like Zed.",
+  "oneLiner": "A minimal ACP agent is just four JSON-RPC methods plus streamed notifications — built live in ~15 minutes.",
   "topics": [
     "agents",
     "agentic-coding"

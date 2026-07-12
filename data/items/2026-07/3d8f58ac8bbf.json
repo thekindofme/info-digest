@@ -21,6 +21,7 @@
     "API additions: programmatic tool orchestration, multi-agent support, explicit prompt-cache breakpoints"
   ],
   "whyItMatters": "Pricing and agentic-benchmark shifts here feed directly into your model-routing skill's cost/capability table.",
+  "oneLiner": "GPT-5.6 undercuts Fable 5 on price and claims agentic wins; Fable still leads SWE-Bench Pro 80 vs 64.6.",
   "topics": [
     "model-releases",
     "evals"

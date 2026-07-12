@@ -19,6 +19,7 @@
     "Four levers: leading words (compact pre-trained concepts), progressive disclosure to references, pruning, and named failure modes"
   ],
   "whyItMatters": "A concrete rubric for the skills you author — including the model-routing skill — on when a skill should be model- vs user-invoked.",
+  "oneLiner": "Skills exist to wrangle determinism out of a stochastic system — and most should be user-invoked, not model-invoked.",
   "topics": [
     "skills-and-harnesses",
     "agentic-coding"

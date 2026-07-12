@@ -19,6 +19,7 @@
     "Judgment calls (hiring, naming, product direction) stay human: frontier models are a wall to bounce ideas off, not expert instinct"
   ],
   "whyItMatters": "Same routing problem as your model-routing skill: expensive model plans and judges, cheap agents execute, and checkability decides how many attempts pay off.",
+  "oneLiner": "A one-minute, four-estimate test sorts any task into chat, single agent, agent team, or no AI at all.",
   "topics": ["agents", "skills-and-harnesses"],
   "people": ["Nate B Jones"],
   "companies": ["OpenClaw"],

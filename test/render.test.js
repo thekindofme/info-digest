@@ -32,8 +32,9 @@ test('renderItem omits empty segments, uses type verb, urls escaped', () => {
   const html = renderItem({
     id: 'abcdef123456', sourceType: 'podcast', sourceName: 'Pod', title: 'T',
     url: 'https://x.com/?a=1&b=2', digestDate: '2026-07-11', status: 'summarized',
-    summary: 'Sum.', keyPoints: [], whyItMatters: '', topics: [], people: [], companies: [],
+    oneLiner: 'The crux line.', summary: 'Sum.', keyPoints: [], whyItMatters: '', topics: [], people: [], companies: [],
   });
+  assert.ok(html.includes('The crux line.'), 'oneLiner is the collapsed preview');
   assert.ok(html.includes('Listen ↗'));
   assert.ok(html.includes('https://x.com/?a=1&amp;b=2'));
   assert.ok(!html.includes('why-label'), 'empty why omitted');

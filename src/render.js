@@ -8,6 +8,14 @@ let TOPIC_LABELS = {};
 export function setTopicLabels(map) { TOPIC_LABELS = map; }
 export const topicLabel = (id) => TOPIC_LABELS[id] ?? String(id).replace(/-/g, ' ');
 
+/** Source avatars (sourceId -> filename under /assets/avatars/); set by build. */
+let AVATARS = {};
+export function setAvatars(map) { AVATARS = map; }
+
+/** Available UI designs [{id, name, url}]; set by build. Current design is 'paper'. */
+let DESIGNS = [];
+export function setDesigns(list) { DESIGNS = list; }
+
 export const TYPE_META = {
   youtube: { label: 'VIDEO', verb: 'Watch on YouTube' },
   podcast: { label: 'POD', verb: 'Listen' },
@@ -78,7 +86,7 @@ export function layout({ title, path, body, buildInfo, latestDate }) {
 <main class="col">
 ${body}
 </main>
-<footer class="col site-footer">Rebuilt ${esc(buildInfo.timestamp)} · ${buildInfo.totalItems} items · <a href="/about/">About</a></footer>
+<footer class="col site-footer">Rebuilt ${esc(buildInfo.timestamp)} · ${buildInfo.totalItems} items · <a href="/about/">About</a>${DESIGNS.length > 1 ? `<span class="ui-switch">UI: ${DESIGNS.map((d) => d.id === 'paper' ? `<strong>${esc(d.name)}</strong>` : `<a href="${esc(d.url)}">${esc(d.name)}</a>`).join(' · ')}</span>` : ''}</footer>
 <div id="search-overlay" hidden>
   <div class="search-scrim"></div>
   <div class="search-panel" role="dialog" aria-modal="true" aria-label="Search digest">
@@ -105,7 +113,7 @@ export function renderItem(item, { showDate = false } = {}) {
     dur ? `<span>${esc(dur)}</span>` : null,
   ].filter(Boolean).join('<span class="dot" aria-hidden="true">·</span>');
 
-  const preview = esc(firstSentences(item.summary ?? item.description ?? '', 160));
+  const preview = esc(item.oneLiner ?? firstSentences(item.summary ?? item.description ?? '', 160));
   const chips = [
     ...(item.topics ?? []).map((x) => chip('topic', x, '#', topicLabel(x))),
     ...(item.people ?? []).map((x) => chip('person', x, '@')),
@@ -113,11 +121,19 @@ export function renderItem(item, { showDate = false } = {}) {
   ].join('');
 
   const anchor = `i-${item.id.slice(0, 8)}`;
+  const avatarFile = AVATARS[item.sourceId];
+  const initial = (item.sourceName ?? '?').trim().charAt(0).toUpperCase();
+  const avatar = avatarFile
+    ? `<img class="avatar" src="/assets/avatars/${esc(avatarFile)}" alt="" width="28" height="28" loading="lazy">`
+    : `<span class="avatar avatar-fallback" data-type="${esc(item.sourceType)}" aria-hidden="true">${esc(initial)}</span>`;
   return `<article class="item" id="${anchor}" data-type="${esc(item.sourceType)}">
 <button class="item-head" aria-expanded="false" aria-controls="${anchor}-body">
-  <div class="meta"><span class="badge badge-${esc(item.sourceType)}">${t.label}</span>${metaBits}</div>
-  <h2 class="item-title">${esc(item.title)}</h2>
-  ${preview ? `<p class="item-preview">${preview}</p>` : ''}
+  ${avatar}
+  <div class="item-head-main">
+    <div class="meta"><span class="badge badge-${esc(item.sourceType)}">${t.label}</span>${metaBits}</div>
+    <h2 class="item-title">${esc(item.title)}</h2>
+    ${preview ? `<p class="item-preview">${preview}</p>` : ''}
+  </div>
 </button>
 <div class="item-body-wrap" id="${anchor}-body">
   <div class="item-body">

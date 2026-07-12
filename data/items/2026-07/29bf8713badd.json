@@ -20,6 +20,7 @@
     "'There are way more Pokémon cards than there are ever going to be startups to follow'"
   ],
   "whyItMatters": "Concrete example of a browser agent plus a domain skill eating an information-asymmetry edge — the skill is the moat.",
+  "oneLiner": "A browser agent plus a pricing skill collapses card-collecting's expertise edge into one well-written prompt.",
   "topics": [
     "agents"
   ],

@@ -23,5 +23,6 @@
   "people": ["Emily Sands", "Matt Turck"],
   "companies": ["Stripe"],
   "digestDate": "2026-07-11",
-  "fetchedAt": "2026-07-11T12:28:52.279Z"
+  "fetchedAt": "2026-07-11T12:28:52.279Z",
+  "oneLiner": "Token theft hits 1 in 6 AI signups; Stripe's answer is an agent commerce protocol and shared payment tokens."
 }

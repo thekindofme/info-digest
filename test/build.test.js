@@ -20,6 +20,7 @@ function makeItem(over = {}) {
     title: 'How <script>alert(1)</script> Claude Code Was Built',
     url: 'https://youtube.com/watch?v=1', published: '2026-07-10T14:00:00Z', durationSec: 4520,
     digestDate: '2026-07-11', status: 'summarized',
+    oneLiner: 'Claude Code started as a hackathon prototype; skills became the real product.',
     summary: 'Boris Cherny on Claude Code origins.',
     keyPoints: ['Started as a prototype', 'Skills changed everything'],
     whyItMatters: 'Direct insight into the tool you use daily.',

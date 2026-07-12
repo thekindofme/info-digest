@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.666Z",
+  "oneLiner": "GR falls out of one clue — inertial mass equals gravitational mass — and LLM fleets might rederive it.",
   "summary": "Adam Brown (Blueshift lead at Google DeepMind, ex-Stanford physicist) gives a blackboard lecture deriving general relativity from the exact equality of inertial and gravitational mass — Einstein's clue that gravity is an inertial force from curved spacetime. He then builds black-hole intuition via a brick-on-a-pulley paradox: Newtonian gravity lets you extract more than mc² of energy, and GR resolves it with the event horizon, where lowering a brick to the horizon extracts exactly 100% of its rest mass. Closes on whether fleets of LLM 'Einsteins' could rediscover GR from thin empirical input.",
   "keyPoints": [
     "Gravitational mass equals inertial mass to 1 part in 10^15 — Newton saw coincidence, Einstein saw that gravity, like centrifugal force, must be an inertial force",

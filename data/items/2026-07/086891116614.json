@@ -19,6 +19,7 @@
     "Opus 4.8 earns its premium on dense, complicated UIs and consumer designs; use Sonnet for simpler builds"
   ],
   "whyItMatters": "Independent per-task model routing heuristics to compare against your own cheapest-capable-model routing skill.",
+  "oneLiner": "Route by task: GPT-5.5 for PRDs, Sonnet 4.6 for prototypes and chat, Opus 4.8 only for dense UI work.",
   "topics": ["agentic-coding", "model-releases"],
   "people": ["Claire Vo"],
   "companies": []

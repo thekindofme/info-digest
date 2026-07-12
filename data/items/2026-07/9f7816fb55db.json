@@ -21,6 +21,7 @@
     "Aircraft-to-aircraft coordination (you go up, I go down) proposed as the AI-era replacement for 1950s-style air traffic control"
   ],
   "whyItMatters": "A masterclass in autonomy safety engineering — redundancy, failover, and system-over-model thinking that maps to running agents unattended.",
+  "oneLiner": "Zipline flew 140M autonomous miles with zero incidents; drone delivery is now dipping below car-delivery cost.",
   "topics": [
     "ai-business",
     "engineering-practice"

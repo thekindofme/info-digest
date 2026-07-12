@@ -20,6 +20,7 @@
     "'Evals are the training data for harness engineering' — and flat scores after tuning mean the gap is in the weights, not the harness"
   ],
   "whyItMatters": "Strongest published evidence for your routing thesis: harness tuning lets a ~10x cheaper model nearly match a frontier agent.",
+  "oneLiner": "Harness tuning alone lifted Nemotron 3 Ultra to near Opus 4.8 agent scores at a tenth of the cost.",
   "topics": [
     "skills-and-harnesses",
     "evals",

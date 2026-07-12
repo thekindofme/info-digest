@@ -21,6 +21,7 @@
     "Long term he'd rather label camera-captured (non-AI) content than AI content, and judge content by its point of view, not the tool that made it"
   ],
   "whyItMatters": "The 4-6 generalist pod and salary-scale token budgets are the org shape your agent tooling and model routing serve.",
+  "oneLiner": "Meta swapped 13-person specialist teams for 4-6 generalist pods; engineers now mostly plan and review code.",
   "topics": [
     "ai-products",
     "engineering-practice"

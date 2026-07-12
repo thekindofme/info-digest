@@ -19,6 +19,7 @@
     "Sits at the review stage of his build chain — after the implement skill, before final commits"
   ],
   "whyItMatters": "The standards/spec axis split is a cheap upgrade to your own review skills and cmux task verification steps.",
+  "oneLiner": "Split code review into standards and spec subagents with no blended verdict — one axis can't mask the other.",
   "topics": [
     "skills-and-harnesses",
     "agentic-coding"

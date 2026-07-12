@@ -20,6 +20,7 @@
     "GA window closing: free general availability ends within days, then paid credits"
   ],
   "whyItMatters": "Argues for scaling up task size per prompt with Fable 5 — aligns with your routing skill reserving Fable for big work.",
+  "oneLiner": "Fable 5's real jump is how much work you can hand it at once — invisible until you ask for bigger tasks.",
   "topics": [
     "model-releases",
     "agentic-coding"

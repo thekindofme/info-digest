@@ -20,6 +20,7 @@
     "Removing task/Workflow machinery breaks background jobs and multi-agent workflows"
   ],
   "whyItMatters": "Direct per-turn token savings for your Claude Code sessions and an input to your model-routing cost work.",
+  "oneLiner": "Claude Code bills tens of thousands of hidden prompt tokens per turn — measure with a proxy, then strip via settings.",
   "topics": [
     "agentic-coding",
     "skills-and-harnesses"

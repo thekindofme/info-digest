@@ -18,6 +18,7 @@
     "Which model wins 'depends on the job' — model fit is per-task, not global"
   ],
   "whyItMatters": "Practical LLM-as-judge hygiene: pair judges, test for self-bias, retire saturated tasks, and don't let generous judges override human taste.",
+  "oneLiner": "Two LLM judges agreed with each other, stayed generous, and still missed what a human eye flagged instantly.",
   "topics": ["evals"],
   "people": ["Claire Vo"],
   "companies": [],

@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.367Z",
+  "oneLiner": "Inside Anthropic: no shared secret workflow, no spec frameworks — just plan, verify end-to-end, review.",
   "summary": "Ray Amjad (not Replit's Amjad Masad) reports from a Code with Claude event in Tokyo with 20+ Anthropic staff, the day after Fable 5 shipped. Headline finding: there is no secret internal workflow — \"everyone at Anthropic is living in the future, but in four different futures,\" from multi-agent stacks to vanilla terminal use, with all sessions flowing into a central transcript vault for analysis. Nobody he met used spec frameworks (OpenSpec/SpecKit/BMAD); the common shape is describe → interview → plan mode → execute → end-to-end verification where the user actually meets the change → code review. He then shows his own always-on loops: auto-filed issues, 20-30 open PRs merged by blast radius, and multi-round /code-review. Contains heavy self-promotion for his classes.",
   "keyPoints": [
     "\"Everyone at Anthropic is living in the future, but in like 4 different futures\" — no one acts like they have the perfect workflow; sessions feed a central transcript vault for shared analysis",

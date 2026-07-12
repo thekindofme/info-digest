@@ -19,6 +19,7 @@
     "Backlog was worked through with a combination of Claude Fable 5 and GPT-5.5"
   ],
   "whyItMatters": "A live example of running two frontier models against a real OSS backlog — the multi-model workflow your routing skill targets.",
+  "oneLiner": "sqlite-utils 4.0 slips to rc3 as compound foreign keys force a breaking change and columns go case-insensitive.",
   "topics": [
     "agentic-coding",
     "engineering-practice"

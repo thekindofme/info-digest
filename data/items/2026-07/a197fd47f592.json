@@ -16,6 +16,7 @@
     "\"Is this how we do things cuz it's right, or is this how we do things cuz it's just how we've always done it?\" — a challenge to convention, not a call to commit secrets"
   ],
   "whyItMatters": "Secrets distribution is a recurring friction point in team repos and agent environments; worth noting the gap Theo is pointing at.",
+  "oneLiner": "Why does every team need a separate system just to share .env files when every other file goes in Git?",
   "topics": ["engineering-practice"],
   "people": ["Theo Browne"],
   "companies": [],

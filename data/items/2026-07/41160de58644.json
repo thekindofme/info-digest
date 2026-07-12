@@ -21,6 +21,7 @@
     "OpenAI health evals: Luna at lowest effort outperforms GPT-5.5 at highest effort while costing 25x less"
   ],
   "whyItMatters": "The Sol/Terra/Luna price-performance numbers vs Fable are direct inputs for your model-routing skill's cost tables.",
+  "oneLiner": "GPT-5.6 matches Claude Fable 5 on frontend coding at half the price, but its 36 API variants sowed chaos.",
   "topics": [
     "model-releases"
   ],

@@ -20,6 +20,7 @@
     "Two modes: Personal Brain for work sources, Code Brain for codebase documentation"
   ],
   "whyItMatters": "Directly overlaps your info-digest architecture — a scheduled local Markdown wiki as agent memory is the same pattern, worth comparing.",
+  "oneLiner": "LangChain's OpenWiki Brains turns Gmail, Notion, and git into a local Markdown wiki agents read as memory.",
   "topics": [
     "agents"
   ],

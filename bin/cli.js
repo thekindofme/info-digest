@@ -4,10 +4,11 @@ import { dirname, join } from 'node:path';
 import { loadRegistry } from '../src/registry.js';
 import { Store, validateItem } from '../src/store.js';
 import { fetchAll } from '../src/fetch.js';
-import { buildSite } from '../src/build.js';
+import { buildSite, buildDesigns } from '../src/build.js';
 import { diffVault } from '../src/vault-sync.js';
 import { resolveFeedUrl, loadFeedCache, saveFeedCache } from '../src/feeds.js';
 import { fetchYouTubeTranscript } from '../src/transcript.js';
+import { fetchAvatars } from '../src/avatars.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dataDir = join(root, 'data');
@@ -32,7 +33,8 @@ const commands = {
     const registry = loadRegistry(join(dataDir, 'sources.yaml'));
     const store = new Store(dataDir);
     const stats = buildSite(registry, store, siteDir);
-    console.log(JSON.stringify(stats, null, 2));
+    const designReport = await buildDesigns(registry, store, siteDir, { log: console.error });
+    console.log(JSON.stringify({ ...stats, designs: designReport.designs }, null, 2));
   },
 
   async validate() {
@@ -68,6 +70,12 @@ const commands = {
     }
     saveFeedCache(cachePath, cache);
     console.log(JSON.stringify(cache, null, 2));
+  },
+
+  async avatars() {
+    const registry = loadRegistry(join(dataDir, 'sources.yaml'));
+    const manifest = await fetchAvatars(registry, dataDir, { log: console.error });
+    console.log(`${Object.keys(manifest).length}/${registry.sources.length} sources have avatars`);
   },
 
   async transcript() {

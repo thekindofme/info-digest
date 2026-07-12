@@ -11,6 +11,7 @@
 - **§6.1:** collapsed bodies are `visibility: hidden` + `inert` (they held ~900 invisible tab stops); the collapsed 2-line preview is hidden when expanded (it duplicated the summary's first sentence).
 - **Topic display:** topic slugs render via labels from `data/topics.json` (`skills-and-harnesses` → "Skills & harnesses").
 - **Durations under 60s** render as seconds ("20s"), never "0m".
+- **§1 "no favicons" partially reversed (user request, 2026-07-12):** each item shows a 28px circular source avatar (YouTube channel photo — a face for personal channels; site icon for blogs; colored-initial fallback). Fetched once into `data/avatars/`, served self-hosted, `loading=lazy`, decorative (`alt=""`). Thumbnails of the content itself remain out.
 
 A single-user daily information digest. Static, fast, typography-first. The design goal is a page that reads like a well-set morning paper and scans like a checklist: **read summary → decide → open or skip → next.**
 

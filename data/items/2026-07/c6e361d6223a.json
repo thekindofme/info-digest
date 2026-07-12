@@ -18,6 +18,7 @@
     "sqlite-utils 4.0 now ships schema migrations built in"
   ],
   "whyItMatters": "If any of your tooling uses sqlite-utils, migrations are now first-party in 4.0 — no separate library needed.",
+  "oneLiner": "sqlite-migrate is retired to a shim now that sqlite-utils 4.0 ships schema migrations built in.",
   "topics": [
     "engineering-practice"
   ],

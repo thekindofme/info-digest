@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.112Z",
+  "oneLiner": "On a taste-weighted product benchmark, Sol beat Fable 5 at half the API price — pedantry cost Fable the win.",
   "summary": "Claire Vo runs GPT-5.6 Sol, Terra, and Luna against Fable 5 and Sonnet 5 on her How I AI benchmark (PRDs, wireframes, prototypes, debugging, agentic voice), blind-scored 70% her own taste / 30% a GPT-5.5 judge. Sol wins on taste by a significant margin and is half Fable's API price ($5/$30 vs $10/$50 per M tokens). Her thesis: Fable is 'theoretically hyper-intelligent', Sol 'practically effective' — Fable hardened her prototyping tool's tool-calling loop until only GPT-5.5 could run it and blamed the models; Sol fixed it in one shot.",
   "keyPoints": [
     "Claire Weighted Index = 70% her blind taste scores, 30% a GPT-5.5 LLM judge; Sol had the highest taste score by a significant amount, Sonnet 5 came in last overall",

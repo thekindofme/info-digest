@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.744Z",
+  "oneLiner": "Bug-fix-only release: empty-argument tool calls no longer trigger JSON errors on some providers.",
   "summary": "Patch release of Simon Willison's llm CLI. The single change fixes a bug in OpenAI Chat Completion endpoints where a tool call with empty arguments could trigger a JSON error from some providers (issue #1521). Willison hit the bug while testing his llm-meta-ai plugin. No new features or models — content is a one-item changelog.",
   "keyPoints": [
     "llm 0.31.1 fixes tool calls with empty arguments causing JSON errors on some OpenAI-compatible providers (#1521)",

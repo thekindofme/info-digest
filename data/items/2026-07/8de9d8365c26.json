@@ -21,6 +21,7 @@
     "Restructure language leans on 'player coaches' and directly responsible individuals, plus a cleaner codebase and 50% reduced vendor spend"
   ],
   "whyItMatters": "A concrete case study in how management-layer bloat kills shipping velocity — the org-design failure mode agent-augmented lean teams are meant to avoid.",
+  "oneLiner": "Xbox cuts 3,200 roles over 18 months and admits work crosses 14 management layers, targeting five.",
   "topics": ["ai-business", "engineering-practice"],
   "people": ["ThePrimeagen", "Asha Sharma"],
   "companies": ["Microsoft"]

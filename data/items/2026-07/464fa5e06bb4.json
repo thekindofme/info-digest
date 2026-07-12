@@ -20,6 +20,7 @@
     "It knows how to spawn additional models, break up work for reliability, and verify afterwards — 'if you tell the model to do that, it will just do it'"
   ],
   "whyItMatters": "Frames subagent orchestration and post-hoc verification as the current capability frontier — the pattern to design agent harnesses around.",
+  "oneLiner": "Agentic coding's third era is orchestration: models that spawn subagents, split work, and verify results.",
   "topics": [
     "agentic-coding"
   ],

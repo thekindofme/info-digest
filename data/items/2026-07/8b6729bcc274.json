@@ -22,5 +22,6 @@
   "people": ["Matt Pocock"],
   "companies": [],
   "digestDate": "2026-07-11",
-  "fetchedAt": "2026-07-11T12:28:55.704Z"
+  "fetchedAt": "2026-07-11T12:28:55.704Z",
+  "oneLiner": "Turns prior conversation into a tracker-published spec without re-interviewing, proposing minimal seams."
 }

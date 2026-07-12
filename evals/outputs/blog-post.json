@@ -12,20 +12,16 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T06:00:00.000Z",
-  "summary": "A team answering questions over legal documents deleted their two-year-old chunk/embed/rerank RAG pipeline and now gives the model grep plus a file-name index, letting it search iteratively like an engineer would. Quality rose 22 points on their internal benchmark, while average latency went from 2s to 9s and cost roughly tripled — a trade they accept for correctness. Embeddings survive only for routing which corpus to search first.",
+  "oneLiner": "Team swapped RAG for agentic grep-style search: quality +22 points, at 4.5x latency and ~3x cost.",
+  "summary": "A legal-documents product deleted its two-year-old chunk/embed/rerank RAG pipeline and instead gives the model grep plus a file-name index, letting it search iteratively like an engineer would. Quality rose 22 points on their internal benchmark, while average latency went from 2s to 9s and cost roughly tripled — a trade they accept for correctness. Their argument: retrieval was doing the model's thinking for it, and static pipelines become a ceiling once the model can drive.",
   "keyPoints": [
-    "Replaced chunk/embed/rerank RAG with the model doing iterative grep over a file-name index",
-    "Quality up 22 points on their internal benchmark; latency went from ~2s to ~9s and cost roughly tripled",
-    "Core argument: retrieval was doing the model's thinking for it — once the model can drive, static pipelines become a ceiling, not a floor",
-    "Embeddings were kept for one job only: routing which corpus to search first"
+    "Replaced chunk/embed/rerank RAG with the model iteratively searching via grep and a file-name index.",
+    "Quality up 22 points on their internal benchmark; latency went from ~2s to ~9s and cost roughly tripled — accepted for correctness in legal docs.",
+    "Core claim: retrieval was doing the model's thinking for it — once the model can drive, static pipelines become a ceiling, not a floor.",
+    "Embeddings weren't fully abandoned: kept for one job, routing which corpus to search first."
   ],
-  "whyItMatters": "Concrete evidence that agentic grep-style search can beat RAG when correctness outweighs latency — directly relevant to how you build agent retrieval.",
-  "topics": [
-    "agentic-search",
-    "rag",
-    "retrieval",
-    "llm-engineering"
-  ],
+  "whyItMatters": "Quantified evidence for the agentic-search-over-RAG shift, with the real latency/cost trade-offs you'd face building the same way.",
+  "topics": ["agents", "ai-products", "engineering-practice"],
   "people": [],
   "companies": []
 }

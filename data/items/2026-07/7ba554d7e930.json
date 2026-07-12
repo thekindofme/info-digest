@@ -20,6 +20,7 @@
     "'The interface is the test surface' — tests target the seam so internals stay free to change"
   ],
   "whyItMatters": "A concrete pattern for factoring design vocabulary into a standalone skill that other skills reference — applicable to your skill library.",
+  "oneLiner": "A skill giving agents one module-design vocabulary — quality measured as leverage, checked by a deletion test.",
   "topics": [
     "skills-and-harnesses",
     "agentic-coding",

@@ -45,6 +45,7 @@ For each pending item:
    - Podcast: if it's a YouTube-hosted episode use the transcript command; otherwise use the feed description/show notes.
 2. Update the item JSON file in place (path from the listing above), setting:
    - `status`: `"summarized"` — or `"skipped"` (with `"skipReason"`) for pure ads, shorts <2min, or re-uploads.
+   - `oneLiner`: ONE line, max ~110 characters — the crux of the whole thing, readable in a fast scroll. It answers "what's the single takeaway?" so Yasith can decide whether to even read the summary. Not a teaser, not the title rephrased, no source name, no "a video about". Example: "OpenAI folded Codex into ChatGPT as a mode — the standalone dev brand is gone."
    - `summary`: 2–4 sentences, max ~500 characters total. Concrete and specific — what is actually said/shown, not what the title promises. No hype words.
    - `keyPoints`: 2–5 bullets, each a real takeaway someone could quote (one clause or sentence each).
    - `whyItMatters`: ONE short sentence, max ~150 characters, addressed to Yasith — an engineer building with Claude/agents (see `data/sources.yaml` for what he tracks).
@@ -99,4 +100,5 @@ End with: item count by source type, discoveries from the entity sweep, sources 
 ## Maintenance (occasional, not every run)
 
 - `npm run sync-vault` — lists URLs in the Obsidian folder not yet tracked. If any look like real sources, add them to `data/sources.yaml` (follow existing id conventions) and mention the addition in the report.
+- After adding sources: `node bin/cli.js avatars` fetches their avatar/favicon (idempotent — skips sources that already have one).
 - New topics proliferating? Consolidate near-duplicate tags across item files (e.g. `ai-agents` vs `agents`).

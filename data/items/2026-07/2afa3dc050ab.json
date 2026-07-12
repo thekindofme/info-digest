@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:55.703Z",
+  "oneLiner": "Compress a session to its resumable core — references instead of copies, secrets stripped, written to temp.",
   "summary": "Matt Pocock's /handoff skill compresses a session into a single handoff document so a fresh agent can resume: it captures only the active thread, references specs/plans/ADRs/commits by path or URL instead of copying them, strips secrets and PII, and writes to the OS temp dir rather than the workspace so the doc never becomes a maintained artifact. Invoked as /handoff with an optional note about the next session's purpose; pairs with artifact-producing skills like /to-spec.",
   "keyPoints": [
     "'A handoff is the conversation squeezed down to just its resumable core, so a fresh agent inherits the momentum, not the noise'",

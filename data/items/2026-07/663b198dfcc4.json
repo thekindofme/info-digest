@@ -21,6 +21,7 @@
     "Other news: Tencent Hy3 295B MoE (21B active, Apache 2.0), Anthropic J-Space 'global workspace' interpretability, LongCat 2.0 1.6T MIT release"
   ],
   "whyItMatters": "The definitive practitioner playbook for the model you route your hardest work to — harness design, not prompting, is the bottleneck.",
+  "oneLiner": "The Fable field guide: model constraints usually come from your harness, so unhobble it before blaming the model.",
   "topics": ["model-releases", "skills-and-harnesses", "agentic-coding"],
   "people": ["Thariq Shihipar"],
   "companies": ["Anthropic"]

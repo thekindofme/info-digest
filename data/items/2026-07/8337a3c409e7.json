@@ -19,6 +19,7 @@
     "Use it for pushback before committing to data models, API designs, or PRDs; domain-model is now his preferred heavier default"
   ],
   "whyItMatters": "A cheap way to force out interlocking design decisions before agents start building — useful ahead of taskboard-style phase work.",
+  "oneLiner": "/grill-me asks one design question at a time with suggested answers, reading the codebase instead of re-asking.",
   "topics": [
     "skills-and-harnesses",
     "agentic-coding"

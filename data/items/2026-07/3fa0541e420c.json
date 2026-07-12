@@ -20,6 +20,7 @@
     "Pelican SVG benchmark: bicycle correct shape, pelican blocky but recognizable"
   ],
   "whyItMatters": "Meta now has an API-accessible agentic model — another candidate to eval for the cheap tiers of your model-routing skill.",
+  "oneLiner": "Meta's Muse Spark 1.1 is the first Spark model with an API, claiming better agentic tool calling and computer use.",
   "topics": [
     "model-releases",
     "agents"

@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.339Z",
+  "oneLiner": "Cheap-model routing is table stakes; the edge is imagining the $40 frontier tasks on nobody's backlog.",
   "summary": "Jones argues routing execution to cheap models is correct but about to be table stakes, citing Mitchell Hashimoto's tests: three models produced equally acceptable output on routine feature work (under $1 vs ~$1.50 vs $9/40min for Fable 5), but only the frontier model could optimize Hashimoto's own systems code — 2 hours, $40, past what he could do himself, a task on nobody's backlog. Once execution commoditizes, value moves to 'technical imagination': fingertip knowledge of the capability frontier plus permission to spend on new questions. Stripe's 50M-line one-day migration worked only because years of test coverage and review infrastructure came first.",
   "keyPoints": [
     "Hashimoto: a sub-$1 model tied a $9 Fable 5 run on routine work; the $40 job — optimizing his own systems code beyond his ability — existed on no backlog until an expert imagined it",

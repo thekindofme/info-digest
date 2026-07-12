@@ -21,6 +21,7 @@
     "Still weak at frontend: 'much more steerable, less bad taste by default', but he rebuilt one UI with Opus 4.8; sub-agent orchestration was far better than 5.5"
   ],
   "whyItMatters": "The most detailed public stress test of GPT-5.6's long-horizon agentic coding so far — concrete signal on where it beats and trails the Claude models you build on.",
+  "oneLiner": "GPT-5.6 runs 20+ hours unattended and fixed a broken GRUB boot over KVM, but frontend taste still lags.",
   "topics": ["model-releases", "agentic-coding"],
   "people": ["Theo Browne"],
   "companies": ["OpenAI"]

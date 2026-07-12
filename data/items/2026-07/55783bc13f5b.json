@@ -21,6 +21,7 @@
     "Verification investment pays off the moment you multiply agents or run them overnight"
   ],
   "whyItMatters": "The concrete case for building verify-first tooling around your agents — the prerequisite for running them unattended, which is where you're heading.",
+  "oneLiner": "Brownfield agent failures are feedback-loop failures — give agents eyes to reproduce bugs before fixing them.",
   "topics": [
     "agentic-coding",
     "evals"

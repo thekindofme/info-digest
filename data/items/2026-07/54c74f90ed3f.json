@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:55.703Z",
+  "oneLiner": "A router skill that only recommends which skill to run next — a cheap orienting layer before dispatch.",
   "summary": "The /ask-matt skill is a router over Pocock's skill repo: you describe your situation and it recommends which skill or sequence of skills to use, without doing any work itself. It organizes skills into three flows — a main idea-to-shipping path, a triage lane for bugs/requests, and a codebase-health lane — and exists to offload the memory of which specialized skill applies where. It never initiates actions; you manually invoke the downstream skill it points to.",
   "keyPoints": [
     "A pure decision layer: orients and recommends, never executes",

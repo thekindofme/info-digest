@@ -21,6 +21,7 @@
     "Update via `npx skills add mattpocock/skills`; the renames require deleting and re-adding old skills"
   ],
   "whyItMatters": "Pocock's lifecycle maps onto your model-routing skill: session-sized planning tickets and prior-invoking review vocab are directly stealable patterns.",
+  "oneLiner": "Skills v1.1 adds Wayfinder, which maps too-big plans into session-sized, blocking-linked GitHub tickets.",
   "topics": ["skills-and-harnesses", "agentic-coding"],
   "people": ["Matt Pocock"],
   "companies": []

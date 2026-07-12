@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:55.701Z",
+  "oneLiner": "The hands, not the head: TDD against pre-agreed interface seams, executing the plan without reopening design.",
   "summary": "Pocock's /implement skill turns finalized specs and tickets into code: TDD with continuous typechecking, full test suite, then hand-off to code review before committing. Its core rule is building against pre-agreed 'seams' — stable interfaces settled before coding — rather than inventing interfaces mid-build, so tests target durable boundaries while implementation stays flexible. It is 'the hands, not the head': it executes the plan from the to-spec/to-tickets chain rather than reopening design decisions.",
   "keyPoints": [
     "implement only runs after specs are settled; if no spec exists, run to-spec or to-tickets first",

@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.697Z",
+  "oneLiner": "Fable writes the spec, Grok 4.5 does the grunt build for ~10x less — a whole 3D city for about $8 in tokens.",
   "summary": "Wes Roth tests Grok 4.5, xAI's first model trained jointly with newly acquired Cursor, via their Grok Build CLI. Benchmarks and his vibe tests put it in Opus/GPT-5.5 class — clearly below Fable 5 (est. 1.5T params for Grok) — though his 3D sailing game test actually favored Grok. His 'ultimate test': Fable 5 wrote a spec and reviewed outputs while Grok built ~50 detailed 3D city districts one API call each — 1.35M tokens for about $8, versus an estimated $70-80 if Fable had built it directly.",
   "keyPoints": [
     "First xAI model trained with Cursor's data post-acquisition; Cursor cofounder Michael Truell calls it 'an Opus-class model that's fast and low cost' and their team's daily driver",

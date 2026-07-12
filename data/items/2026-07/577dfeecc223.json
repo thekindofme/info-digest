@@ -21,6 +21,7 @@
     "Prompt big work with a standard, not tasks: a 14-point accessibility 'constitution' written up front and tested in a real browser on every round"
   ],
   "whyItMatters": "This is your model-routing skill plus cmux task board in the wild: frontier planner, cheap executors, executed checks on every task.",
+  "oneLiner": "Fable 5 bossing 20 cheap agents rebuilt a site for ~$8 vs ~$100 solo — executed checks caught even the boss's bug.",
   "topics": [
     "agents",
     "agentic-coding"

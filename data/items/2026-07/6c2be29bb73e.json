@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:55.701Z",
+  "oneLiner": "A skill that builds a project glossary and cross-checks your vocabulary against the code for contradictions.",
   "summary": "Pocock's /domain-modeling skill actively builds a project's ubiquitous language: it challenges imprecise terms, stress-tests relationships with concrete scenarios, and records outcomes in a CONTEXT.md glossary (kept free of implementation detail) plus docs/adr/ for hard-to-reverse, genuinely traded-off decisions. Its key move is cross-referencing what you say against the codebase to surface contradictions between stated intent and implementation. For when words are the problem, not module structure.",
   "keyPoints": [
     "Two artifacts: CONTEXT.md as the canonical glossary (no implementation details) and docs/adr/ for high-bar, hard-to-reverse decisions",

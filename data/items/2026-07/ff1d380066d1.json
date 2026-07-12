@@ -21,6 +21,7 @@
     "Unsolved problems (consistency, local-only tools, credential handoff, placement) map exactly onto Kubernetes — so he's stacking k8s under a custom orchestration layer"
   ],
   "whyItMatters": "First-hand failure catalog for multi-machine agent orchestration — the exact problem space of the cmux task board, with concrete fixes.",
+  "oneLiner": "Running an agent fleet across three machines: keep state in files, reset instead of compacting, end up at Kubernetes.",
   "topics": ["agents", "engineering-practice"],
   "people": ["Kyle Jaejun Lee"],
   "companies": ["KRAFTON"]

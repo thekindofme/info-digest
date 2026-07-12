@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.846Z",
+  "oneLiner": "Trust agents like new hires: a librarian consulted before acting, a jury-and-judge for high-stakes answers.",
   "summary": "Alex Bauer (Upside co-founder) argues hallucination grew up into a trust problem — AI hands you a wrong revenue number that looks exactly like being right — and the fix is managing agents like humans. Three production patterns: prompt with commander's intent (tell agents why, and stop them micromanaging themselves); a 'librarian' every agent consults before acting, holding company definitions, docs, and prior failed queries; and a jury-and-judge workflow where independent analyst agents give evidence-cited opinions a consensus judge weighs, used for multi-touch attribution.",
   "keyPoints": [
     "Manage agents like humans: use commander's intent — tell them why, not step-by-step instructions — and pull them back from micromanaging themselves",

@@ -19,6 +19,7 @@
     "Domain knowledge (financial semantics and conventions) proved as valuable as tool access and transferred across backends"
   ],
   "whyItMatters": "Evidence that giving agents a REPL instead of many narrow tools is a step-change — applies to your harness designs.",
+  "oneLiner": "Swapping discrete tool calls for a persistent JS REPL took a spreadsheet agent from 74% to 92% accuracy.",
   "topics": [
     "agents",
     "agentic-coding"

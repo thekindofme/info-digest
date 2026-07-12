@@ -20,6 +20,7 @@
     "Distinguishes storage strength (retention) from fluency (momentary recall)"
   ],
   "whyItMatters": "A worked example of a skill that persists structured state across sessions — a pattern reusable in your own skill designs.",
+  "oneLiner": "A skill that makes Claude a stateful multi-session tutor: persistent workspace, spaced repetition, cited sources.",
   "topics": [
     "skills-and-harnesses"
   ],

@@ -30,8 +30,11 @@ test('validateItem catches missing fields and bad status', () => {
   assert.ok(validateItem({ ...base, digestDate: 'July 11' }).length);
   assert.ok(validateItem({ ...base, status: 'summarized' }).length, 'summarized requires summary fields');
   assert.deepEqual(validateItem({
-    ...base, status: 'summarized', summary: 's', keyPoints: ['k'], whyItMatters: 'w', topics: [],
+    ...base, status: 'summarized', oneLiner: 'crux', summary: 's', keyPoints: ['k'], whyItMatters: 'w', topics: [],
   }), []);
+  assert.ok(validateItem({
+    ...base, status: 'summarized', summary: 's', keyPoints: ['k'], whyItMatters: 'w', topics: [],
+  }).some((e) => e.includes('oneLiner')), 'summarized requires oneLiner');
 });
 
 test('Store roundtrip: write, read, pending filter, hasItem', () => {
@@ -48,7 +51,7 @@ test('Store roundtrip: write, read, pending filter, hasItem', () => {
     assert.ok(store.hasItem('aaaaaaaaaaaa'));
     assert.ok(!store.hasItem('bbbbbbbbbbbb'));
 
-    store.writeItem({ ...item, status: 'summarized', summary: 's', keyPoints: ['k'], whyItMatters: 'w', topics: ['t'] });
+    store.writeItem({ ...item, status: 'summarized', oneLiner: 'crux', summary: 's', keyPoints: ['k'], whyItMatters: 'w', topics: ['t'] });
     assert.equal(store.pendingItems().length, 0);
     assert.equal(store.allItems().length, 1, 'same id overwrites');
 

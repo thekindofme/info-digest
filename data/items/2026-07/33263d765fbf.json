@@ -18,6 +18,7 @@
     "Production traces are reused as regression datasets; a custom SME role lets domain experts annotate without developer tooling"
   ],
   "whyItMatters": "A worked pattern for enterprise agent observability — turning production traces into regression eval datasets applies to your agent stacks too.",
+  "oneLiner": "Schneider Electric runs 60+ agents on self-hosted LangSmith, reusing production traces as regression evals.",
   "topics": ["agents", "evals"],
   "people": [],
   "companies": ["Schneider Electric", "LangChain"],

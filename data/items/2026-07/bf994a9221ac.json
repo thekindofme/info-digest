@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.745Z",
+  "oneLiner": "Fable wrote most of sqlite-utils 4.0rc2 for ~$149, catching a silent data-loss bug the author had missed.",
   "summary": "sqlite-utils 4.0rc2 ships breaking transaction-semantics changes — auto-committing writes, eager db.query(), ValueError over AssertionError, safer delete_where() — and was mostly written by Claude Fable across 37 prompts touching 30 files, at an estimated $149.25 API cost. Fable found real bugs Simon hadn't, including delete_where() never committing (silent data loss). Workflow: a comprehensive review prompt, iterative fixes, GPT-5.5 cross-review, and reading documentation edits first.",
   "keyPoints": [
     "37 prompts, 30 files, ~$149.25 estimated unsubsidized API cost for a release candidate mostly written by Fable",

@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.744Z",
+  "oneLiner": "ChatGPT voice finally upgraded: GPT-Live keeps talking while quietly delegating hard questions to GPT-5.5.",
   "summary": "OpenAI replaced ChatGPT voice mode's GPT-4o-era model with GPT-Live, which hands harder questions (web search, deeper reasoning) to GPT-5.5 in the background while keeping the spoken conversation flowing, then merges the result back in. Willison, after weeks of preview access, calls it very impressive — he'd abandoned old voice mode over its 2024 cutoff and weakness — and recounts a bug where the model interrupted to laugh at things that weren't jokes, tweaked after he reported it.",
   "keyPoints": [
     "GPT-Live delegates hard tasks to GPT-5.5 in the background while continuing to talk; OpenAI will keep swapping in newer frontier models",

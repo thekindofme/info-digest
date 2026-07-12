@@ -20,6 +20,7 @@
     "Spec-first users did a week's worth of deck work in a morning"
   ],
   "whyItMatters": "Validates the spec-first workflow you already use with Claude Code: invest in the handoff spec, not the chat loop.",
+  "oneLiner": "Spending 11 minutes writing a spec and treating the model as an agent did a week of deck work by lunch.",
   "topics": [
     "skills-and-harnesses"
   ],

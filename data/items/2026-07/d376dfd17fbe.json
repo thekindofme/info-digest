@@ -20,6 +20,7 @@
     "First stage of the pipeline: grill-with-docs then to-spec, to-tickets, implement, code-review"
   ],
   "whyItMatters": "A skill pattern that turns pre-build alignment into persistent artifacts — directly applicable to your PRD-driven cmux task-board workflow.",
+  "oneLiner": "An AI design interview that persists its outputs — terminology into a glossary, irreversible trade-offs into ADRs.",
   "topics": ["skills-and-harnesses", "agentic-coding"],
   "people": ["Matt Pocock"],
   "companies": []

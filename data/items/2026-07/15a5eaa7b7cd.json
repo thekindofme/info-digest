@@ -18,6 +18,7 @@
     "Aimed at hard cases: intermittent failures, regressions between known states, bugs resisting quick diagnosis"
   ],
   "whyItMatters": "A ready-made Claude Code skill encoding repro-first debugging discipline — directly installable into your setup.",
+  "oneLiner": "/diagnosing-bugs bans hypothesizing until a failing repro command exists, then tightens it to 2-second runs.",
   "topics": ["skills-and-harnesses", "agentic-coding"],
   "people": ["Matt Pocock"],
   "companies": [],

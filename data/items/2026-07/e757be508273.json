@@ -20,6 +20,7 @@
     "Outputs decisions, not deliverables; the completed map then feeds a spec"
   ],
   "whyItMatters": "Nearly the same decomposition model as your cmux Task Board — decision tickets with blocking edges and a workable frontier.",
+  "oneLiner": "Maps projects too big for one session into session-sized decision tickets with blocking edges and a workable frontier.",
   "topics": [
     "skills-and-harnesses",
     "agentic-coding"

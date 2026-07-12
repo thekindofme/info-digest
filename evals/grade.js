@@ -13,6 +13,15 @@ export function gradeSummarizedItem(item, caseSpec = {}) {
   f(validateItem(item).length === 0, `schema: ${validateItem(item).join('; ')}`);
 
   if (item.status === 'summarized') {
+    f(!!item.oneLiner, 'missing oneLiner');
+    f((item.oneLiner ?? '').length <= 160, 'oneLiner too long (>160 chars)');
+    f(!/\n/.test(item.oneLiner ?? ''), 'oneLiner must be single line');
+    f(!HYPE.test(item.oneLiner ?? ''), 'oneLiner contains hype language');
+    const titleWords = new Set((item.title ?? '').toLowerCase().split(/\W+/).filter((w) => w.length > 3));
+    const olWords = (item.oneLiner ?? '').toLowerCase().split(/\W+/).filter((w) => w.length > 3);
+    const overlap = olWords.length ? olWords.filter((w) => titleWords.has(w)).length / olWords.length : 0;
+    f(overlap < 0.8, 'oneLiner is mostly the title rephrased');
+
     const sentences = (item.summary ?? '').split(/[.!?]+\s/).filter((s) => s.trim().length > 2).length;
     f(sentences >= 2 && sentences <= 5, `summary should be 2-4 sentences (got ~${sentences})`);
     f((item.summary ?? '').length <= 700, 'summary too long (>700 chars)');

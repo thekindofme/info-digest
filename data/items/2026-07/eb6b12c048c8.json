@@ -21,6 +21,7 @@
     "Weakness: sub-agent orchestration — it doesn't break up and delegate work the way Fable 5 and GPT-5.6 do, so Theo calls it last-generation tech perfected"
   ],
   "whyItMatters": "A near-GPT-5.5 model at ~10x lower cost-per-task is exactly the cheap-capable tier a model-routing skill should route non-orchestration work to.",
+  "oneLiner": "Grok 4.5 benches near GPT-5.5 at ~$0.31 per coding task vs Fable's $2.75, but can't orchestrate subagents.",
   "topics": [
     "model-releases",
     "agentic-coding"

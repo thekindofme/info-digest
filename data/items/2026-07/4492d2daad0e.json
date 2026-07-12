@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.744Z",
+  "oneLiner": "Kenton Varda banned AI-written PR descriptions: they narrate the diff and omit the framing reviewers need.",
   "summary": "Simon Willison quotes Kenton Varda, who declared a moratorium on AI-written change descriptions — PR and commit messages, issues, and tickets — across his team. Varda found AI-generated descriptions 'worse than useless' for review: they outline low-level code details already visible in the diff while omitting the higher-level framing a reviewer needs to understand what the change is broadly doing.",
   "keyPoints": [
     "Varda banned AI-written PR/commit messages, issues, and tickets on his team",

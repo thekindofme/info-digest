@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.113Z",
+  "oneLiner": "A harness is just code around an agent: fixed workflow steps, opinionated adapters, and enforced tool policy.",
   "summary": "Claire Vo demystifies 'harness' — just code around an AI agent that makes it more effective — by building a Sentry bug-triage harness for ChatPRD live. It runs on the Claude Agent SDK (Sonnet 4.6) behind an Ink terminal UI, with opinionated adapters for Sentry, Linear, GitHub, and Vercel instead of generic MCP access, custom prompts encoded as fixed workflow steps, tool policies (investigate-only, no file edits), and an artifact store that persists evidence, briefs, and HTML reports from every run.",
   "keyPoints": [
     "Build a harness when the same workflow needs the same setup and outcomes — bug triage, incident management, PR release prep — not for open-ended coding",

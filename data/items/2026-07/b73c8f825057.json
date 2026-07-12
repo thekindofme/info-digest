@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:55.593Z",
+  "oneLiner": "MCP became a standard partly because Anthropic wasn't seen as the leading lab — neutrality beat capability.",
   "summary": "Gergely Orosz answers subscriber questions on AI, hiring, and careers. He argues AI does not make work easier and warns about skill deterioration — he avoids AI for writing but accepts hand-coding degradation as a coding tradeoff. He predicts LeetCode-style interviews persist because they self-select tolerance for corporate nonsense, with big companies moving back to in-person. On MCP: it became a standard partly because Anthropic was not yet seen as the leading lab in Nov 2024 — competitors would fear lock-in if it launched today. Also covers junior role scarcity, Meta's \"war mode\", and why he declined to publish a Bunq expose.",
   "keyPoints": [
     "Orosz avoids AI for writing to preserve the skill, uses it for coding and accepts some hand-coding decay",

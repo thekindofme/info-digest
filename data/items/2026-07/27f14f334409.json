@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.745Z",
+  "oneLiner": "Tencent's Hy3: an Apache-2.0 295B MoE claiming parity with flagships 2-5x its size, free until July 21.",
   "summary": "Tencent released Hy3, an Apache 2.0 MoE model: 295B total parameters with 21B active, 256K context, 598GB full weights (300GB FP8). Tencent claims it outperforms similar-size models and rivals open-source flagships 2-5x its size, after post-training scaled up with feedback from 50+ products. It's free on OpenRouter until July 21; Willison's pelican-SVG test produced a decent result, and an earlier preview had mysteriously topped OpenRouter's model rankings.",
   "keyPoints": [
     "295B-param MoE, 21B active, 256K context, Apache 2.0 — 598GB full weights, 300GB FP8",

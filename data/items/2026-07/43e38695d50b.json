@@ -19,6 +19,7 @@
     "A prototype left rotting in main has outlived its purpose — capture it on a side branch and write the answer into an ADR or issue"
   ],
   "whyItMatters": "Disposable prototypes settle UI and state-model questions cheaply before you spend agent cycles on real implementation.",
+  "oneLiner": "/prototype builds throwaway apps to answer one design question, then dies on a side branch with a recorded verdict.",
   "topics": [
     "skills-and-harnesses",
     "ai-products"

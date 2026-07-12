@@ -21,6 +21,7 @@
     "The value shifted from the code we create to the verification we design: 'work on the harness and not on the code'"
   ],
   "whyItMatters": "Validates the hooks-over-prompts approach — enforcement in the harness, not the prompt — which is how you already configure Claude Code.",
+  "oneLiner": "Vector runs deterministic checks via Claude hooks at session end — guardrails let cheap models replace Opus.",
   "topics": [
     "skills-and-harnesses",
     "agentic-coding"

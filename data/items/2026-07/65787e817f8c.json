@@ -20,6 +20,7 @@
     "Designed as a primitive other skills compose; wrappers /grill-me and /grill-with-docs add ADR/glossary output"
   ],
   "whyItMatters": "A ready pattern for making Claude Code interrogate specs before coding — could slot into your Task Board planning phase.",
+  "oneLiner": "/grilling interrogates your plan one question at a time and refuses to code until understanding is confirmed.",
   "topics": [
     "skills-and-harnesses",
     "agentic-coding"

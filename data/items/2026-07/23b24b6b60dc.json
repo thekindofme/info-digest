@@ -20,6 +20,7 @@
     "Meant as periodic maintenance every few days, paired with a separate codebase-design skill for detailed design work"
   ],
   "whyItMatters": "A ready-made pattern for an architecture-review skill in your lineup — the deletion test is a good anti-slop filter for agent refactors.",
+  "oneLiner": "A skill that hunts shallow modules and only keeps refactors that concentrate complexity, not relocate it.",
   "topics": [
     "skills-and-harnesses",
     "engineering-practice",

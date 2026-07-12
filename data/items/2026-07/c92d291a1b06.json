@@ -19,6 +19,7 @@
     "The fix: move agents off local runtime onto a cloud VPS, then talk to them through multiple channels — text, Linear, or the shell directly"
   ],
   "whyItMatters": "Directly validates and challenges the cmux Task Board design: kanban alone struggles with mid-task intervention; multi-channel cloud agents fixed it.",
+  "oneLiner": "Kanban made launching agents easy but intervening hard; a cloud VPS with multi-channel access fixed it.",
   "topics": ["agents"],
   "people": ["Claire Vo"],
   "companies": []

@@ -21,6 +21,7 @@
     "Shared spaces: multiplayer chat threads and commentable plans mixing humans and agents in Notion, which now hosts coding agents like Claude and Cursor"
   ],
   "whyItMatters": "Concrete techniques for staying oriented while delegating heavily to Claude Code — quizzes, explainer docs, and microworlds beat raw diff review.",
+  "oneLiner": "Review agent code to understand it, not just verify it — skip that and you accrue 'cognitive debt.'",
   "topics": [
     "agentic-coding",
     "agents"

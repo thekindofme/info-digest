@@ -20,6 +20,7 @@
     "Chapters also cover Fable on API, orchestrator + subagents, one-way doors, and dynamic workflows"
   ],
   "whyItMatters": "Maps onto your model-routing skill: harvest a top model's judgment into skills and reference implementations cheaper models can reuse.",
+  "oneLiner": "Before Fable access ends, harvest it: queue backlog prompts and build golden references cheaper models can copy.",
   "topics": [
     "agentic-coding",
     "skills-and-harnesses"

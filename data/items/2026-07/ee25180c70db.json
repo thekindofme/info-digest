@@ -19,6 +19,7 @@
     "Anchors the chain grill-with-docs → to-spec → to-tickets → implement → code-review"
   ],
   "whyItMatters": "A pattern for making planning conversations produce durable, agent-loadable context instead of evaporating.",
+  "oneLiner": "/grill-with-docs interviews you on fuzzy plans while emitting a CONTEXT.md glossary and ADRs as side effects.",
   "topics": [
     "skills-and-harnesses"
   ],

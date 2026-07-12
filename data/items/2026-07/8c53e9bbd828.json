@@ -20,6 +20,7 @@
     "Available to all standard Manus chat users; not yet supported in Web Builder sessions"
   ],
   "whyItMatters": "Context forking as a first-class chat primitive mirrors the subagent/worktree pattern you use in Claude Code — worth borrowing for parallel task UX.",
+  "oneLiner": "Manus chats can now fork from any message into parallel sessions that inherit the full context.",
   "topics": ["agents", "ai-products"],
   "people": [],
   "companies": ["Manus", "Meta"]

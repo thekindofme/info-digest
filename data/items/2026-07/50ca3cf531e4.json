@@ -21,6 +21,7 @@
     "Techniques: dynamic agent workflows, trial runs, adversarial review, process-level fixes over manual patches"
   ],
   "whyItMatters": "Concrete evidence agent-driven mega-refactors work when a strong test suite exists — a pattern to steal for the cmux fork.",
+  "oneLiner": "Bun's 1M-line Zig-to-Rust rewrite cost ~$165k in agent tokens — rewrites are no longer a one-way door.",
   "topics": [
     "agentic-coding",
     "engineering-practice"

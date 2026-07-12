@@ -20,6 +20,7 @@
     "Open-sourced block-based speculative decoding claiming 2-4x inference speedup; 3 Tb/s RDMA for multi-node training"
   ],
   "whyItMatters": "If your agents need isolated execution at scale (cmux tasks, CI sandboxes), Modal's agent-experience primitives are a current reference design.",
+  "oneLiner": "Modal raised $355M to rebuild cloud infra for agents: 100k concurrent sandboxes, GPU snapshots, 17 clouds.",
   "topics": [
     "ai-infra",
     "agents"

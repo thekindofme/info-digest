@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:54.186Z",
+  "oneLiner": "OpenAI publishes principles for its national-security work; the page blocked fetching, so details are thin.",
   "summary": "OpenAI post outlining its approach to government and national security partnerships. Page unreachable (HTTP 403); per the feed description it lays out principles for responsible AI use, democratic accountability, and public safety in such partnerships. Specific partners, programs, or commitments could not be extracted.",
   "keyPoints": [
     "Frames OpenAI's national-security work around responsible use, democratic accountability, and public safety",

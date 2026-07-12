@@ -21,6 +21,7 @@
     "His issue-to-PR loop: manager wakes on a GitHub issue, spawns a worker to implement and test, another agent reviews; he only reviews the final PR"
   ],
   "whyItMatters": "OpenAI's open-harness platform play plus Steinberger's manager-agent loop is the exact attention-bottleneck architecture cmux and model routing target.",
+  "oneLiner": "OpenAI ships Codex's internal stack as public primitives; the bottleneck is now human attention, not tokens.",
   "topics": [
     "agentic-coding",
     "agents",

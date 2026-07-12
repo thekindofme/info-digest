@@ -16,6 +16,7 @@
     "Announcement-only post linking to the GitHub release; no performance or pricing details given"
   ],
   "whyItMatters": "Meta's muse-spark-1.1 is now scriptable from the LLM CLI if you want to benchmark it against Claude on your own tasks.",
+  "oneLiner": "New LLM CLI plugin makes Meta's muse-spark-1.1 scriptable; announcement only, no benchmarks or pricing.",
   "topics": ["model-releases"],
   "people": ["Simon Willison"],
   "companies": ["Meta"],

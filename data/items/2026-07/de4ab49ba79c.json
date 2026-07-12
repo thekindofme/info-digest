@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.766Z",
+  "oneLiner": "Three modes for agent code: never read throwaways, read craft line-by-line, or own just the interfaces.",
   "summary": "The four words are Mitchell Hashimoto's 'I read the code' — a reply about his Fable workflow that drew 800K views and a war over whether reviewing agent output is obsolete. Prime rejects both absolutes and lays out a three-mode framework: don't read for throwaway MVPs and internal tools (spec Linear tickets, loop an agent overnight, rm -rf the code after); read every line for work you deeply care about (his hand-built game); and the middle mode he predicts dominates next year — design the interfaces and types yourself, hand-write the 50–100 lines of integration logic, and let agents produce the thousands of lines of setup.",
   "keyPoints": [
     "Mitchell Hashimoto's 'I read the code' got 800K views and split the timeline; Prime says both absolutist camps are wrong",

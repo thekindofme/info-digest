@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:55.593Z",
+  "oneLiner": "Bun's Zig-to-Rust rewrite took 11 days and ~$165K in tokens — viable only because a thorough test suite could verify it.",
   "summary": "The Bun team used Anthropic's Fable to rewrite Bun from Zig to Rust in 11 days for about $165K in tokens — work Orosz estimates would have taken a small team a year or more. The key caveat: it only worked because Bun had a thorough test suite to verify against. Also covered: the coding-LLM race is now Fable, GPT-5.6 Sol, Grok 4.5, and Meta's Muse (Gemini has slipped out of the top tier), and North Korean fake-developer hiring fraud persists.",
   "keyPoints": [
     "Zig-to-Rust rewrite of Bun: 11 days and ~$165K in tokens vs an estimated year-plus of team effort",

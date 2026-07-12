@@ -20,6 +20,7 @@
     "Tech-debt tolerance should track company stage (explore/expand/extract), and \"AI doesn't only let us build faster, it lets us refactor faster — no excuse not to\""
   ],
   "whyItMatters": "Grounded read on which AI-era engineering skills and org patterns are actually being rewarded, from the industry's most-read observer.",
+  "oneLiner": "Orosz: Anthropic is the only truly AI-native SDLC, big tech is fumbling adoption, and AI broke both interview formats.",
   "topics": ["engineering-practice", "agentic-coding"],
   "people": ["Gergely Orosz", "Volodymyr Giginiak"],
   "companies": ["Wordsmith AI"],

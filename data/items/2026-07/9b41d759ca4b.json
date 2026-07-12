@@ -19,6 +19,7 @@
     "Patel argues the societal privacy trade-offs are high enough that 'we should stop it' — maybe the product shouldn't be built at all"
   ],
   "whyItMatters": "A crisp framing of hardware-forced privacy trade-offs worth keeping in mind if AI wearables ever intersect your product roadmap.",
+  "oneLiner": "AR glasses physically require streaming everything you see to the cloud — maybe society shouldn't build them.",
   "topics": ["ai-policy"],
   "people": ["Nilay Patel", "Simon Willison"],
   "companies": []

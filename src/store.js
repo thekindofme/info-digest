@@ -36,6 +36,8 @@ export function validateItem(item) {
   if (item?.published && Number.isNaN(new Date(item.published).getTime())) errs.push('bad published');
   if (item?.status === 'summarized') {
     if (!item.summary) errs.push('summarized item missing summary');
+    if (!item.oneLiner) errs.push('summarized item missing oneLiner');
+    else if (/\n/.test(item.oneLiner) || item.oneLiner.length > 160) errs.push('oneLiner must be a single line ≤160 chars');
     if (!Array.isArray(item.keyPoints) || !item.keyPoints.length) errs.push('summarized item missing keyPoints');
     if (!item.whyItMatters) errs.push('summarized item missing whyItMatters');
     if (!Array.isArray(item.topics)) errs.push('summarized item missing topics');

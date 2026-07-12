@@ -19,6 +19,7 @@
     "Creates the Anthropic Institute to work on AI's societal challenges, with the Long-Term Benefit Trust overseeing public-benefit progress"
   ],
   "whyItMatters": "Signals where Anthropic will publicly commit on AI's societal effects — context for the platform norms your agent products inherit.",
+  "oneLiner": "Anthropic will take public questions about AI's harms and publish what it does in response, shortfalls included.",
   "topics": ["ai-policy"],
   "people": [],
   "companies": ["Anthropic"]

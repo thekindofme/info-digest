@@ -18,6 +18,7 @@
     "Claim: whole companies at AIE 2026 have products reducible to a markdown file"
   ],
   "whyItMatters": "Direct validation of the skills-as-products thesis — your model-routing skill is literally an executable markdown product.",
+  "oneLiner": "You can now execute markdown by piping it to Codex or Claude — whole startup products reduce to one file.",
   "topics": [
     "skills-and-harnesses",
     "ai-products"

@@ -18,6 +18,7 @@
     "Open source at github.com/mattpocock/skills, accepting community contributions"
   ],
   "whyItMatters": "An installable public skills catalog to borrow patterns from — directly comparable to the skills you're building for Claude Code.",
+  "oneLiner": "Pocock's open-source skills catalog installs markdown workflows so agents repeat your exact moves every time.",
   "topics": ["skills-and-harnesses", "agentic-coding"],
   "people": ["Matt Pocock"],
   "companies": [],

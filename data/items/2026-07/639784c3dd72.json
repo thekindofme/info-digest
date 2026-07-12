@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.113Z",
+  "oneLiner": "Linear as an agent state machine: moving an issue to To Do spawns a Codex run, all managed from a phone.",
   "summary": "Alessio Fanelli (Kernel Labs, Latent Space) demos running autonomous coding from his phone: OpenAI's open-source Symphony framework uses Linear as a state machine — moving an issue to To Do spawns a Codex workpad with plan and acceptance criteria; PR comments trigger a rework checklist; agents run on a cloud VPS with pre-logged-in coding agents instead of local Macs. He tracks tokens per task (one Vercel-deployment task hit 221M tokens) as a tooling-gap signal, argues for periodically purging agents.md since models add caveats rather than remove stale lines, and shows Codex with browser access autonomously scouting underpriced $10–20K PSA-graded Pokemon cards on eBay for his card shop.",
   "keyPoints": [
     "Be an agent manager, not an agent prompter: Linear as source of truth, Symphony turning issues into Codex runs, all manageable from a phone; local Mac Minis don't scale — use a cloud VPS",

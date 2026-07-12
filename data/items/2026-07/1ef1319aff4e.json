@@ -19,6 +19,7 @@
     "Back-end deploy frequency is fine if the HTTP interface stays identical — the vehicle can swap freely behind a stable contract"
   ],
   "whyItMatters": "A caution for agent-driven CI/CD: high deploy counts are a cost to users on the front end, not a virtue metric.",
+  "oneLiner": "Daily frontend deploys mostly cache-bust users; only backends behind stable contracts should ship constantly.",
   "topics": [
     "engineering-practice"
   ],

@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:54.486Z",
+  "oneLiner": "LangChain and NVIDIA ship an open, governed enterprise agent stack claiming ~10x cheaper inference.",
   "summary": "LangChain and NVIDIA launched the NemoClaw Deep Agents Blueprint: an open enterprise agent stack combining Nemotron 3 Ultra (model), LangChain Deep Agents Code (harness handling planning, tool use, memory), and NVIDIA OpenShell (sandboxed, policy-governed runtime). The pitch is owning the full agent stack instead of closed ecosystems. LangChain's eval suite scores Nemotron 3 Ultra at 0.86 for $4.48 inference cost — claimed ~10x cheaper than the next closest model at $43.48.",
   "keyPoints": [
     "Three-layer open stack: Nemotron 3 Ultra model + Deep Agents Code (dcode) harness + OpenShell sandboxed runtime",

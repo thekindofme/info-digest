@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:51.728Z",
+  "oneLiner": "OpenAI folded Codex into ChatGPT as a mode, sacrificing a dev brand that was growing ~5x monthly.",
   "summary": "Theo walks through OpenAI's ChatGPT Work overhaul, which folds the Codex desktop app into a unified ChatGPT app where Codex is a mode, chat becomes a popup, and the Atlas browser is sunset. He credits real improvements (unified plugins, faster multi-tab computer use, pro-mode-to-Codex context handoffs, better performance) but argues the rebrand kills a developer brand that was growing ~5x monthly and had become a genuine Claude Code competitor.",
   "keyPoints": [
     "Codex is now a toggle inside ChatGPT: the app installs over the Codex desktop app, chat is a popup, and the only remnant of the brand is an optional dock icon",

@@ -20,6 +20,7 @@
     "Requires Memory enabled; built with MIT Media Lab, Boston Children's Hospital, and FOSI"
   ],
   "whyItMatters": "First-party usage introspection is becoming an AI product surface — the delegation-vs-discernment framing applies directly to how you meter agent use.",
+  "oneLiner": "Claude now shows you your own usage patterns, with quiet hours and prompts about what not to delegate.",
   "topics": ["ai-products"],
   "people": [],
   "companies": ["Anthropic"]

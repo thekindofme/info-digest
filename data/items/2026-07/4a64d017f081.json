@@ -17,6 +17,7 @@
     "Build a harness for jobs where you want to micromanage — where being prescriptive about how the job gets done is a feature"
   ],
   "whyItMatters": "A crisp rule for when to formalize a repeated Claude Code workflow into a harness/skill instead of re-explaining intent every prompt.",
+  "oneLiner": "Build a harness when a workflow repeats: encode intent once, then paste just the input each time.",
   "topics": ["skills-and-harnesses"],
   "people": ["Claire Vo"],
   "companies": [],

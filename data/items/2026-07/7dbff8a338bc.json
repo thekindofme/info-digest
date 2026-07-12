@@ -19,6 +19,7 @@
     "'It writes config, it does not hard-code behaviour' — downstream skills read settings rather than guessing"
   ],
   "whyItMatters": "A pattern for making a skill suite portable across repos via a setup skill — useful if you distribute your routing or digest skills.",
+  "oneLiner": "A bootstrap skill that writes per-repo config so downstream skills read settings instead of guessing.",
   "topics": [
     "skills-and-harnesses",
     "agentic-coding"

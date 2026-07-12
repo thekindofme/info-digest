@@ -12,6 +12,7 @@
   "status": "summarized",
   "digestDate": "2026-07-11",
   "fetchedAt": "2026-07-11T12:28:52.338Z",
+  "oneLiner": "Maintenance is the 2026 AI skill: any agent doing real work needs one named owner or it should be shut off.",
   "summary": "Jones' thesis in 46 seconds: prompting was the 2023 skill (learning to ask better questions), delegation the 2025 skill (handing over real work), and maintenance is the 2026 skill because \"useful agents become our responsibility.\" His decision rule: if a system reads important context, produces work you or your team act on, or touches a workflow other people depend on, it needs a named owner now — one person, even for team-owned agents. \"If nobody's willing to own it, it probably shouldn't be doing important work, and you should think about decommissioning it.\"",
   "keyPoints": [
     "Skill progression: prompting (2023) → delegation (2025) → maintenance (2026), because \"useful agents become our responsibility\"",
