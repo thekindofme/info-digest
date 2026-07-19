@@ -43,4 +43,5 @@ test('renderItem omits empty segments, uses type verb, urls escaped', () => {
   assert.ok(html.includes('id="i-abcdef12"'));
   assert.ok(html.includes('data-id="abcdef123456"'));
   assert.ok(html.includes('class="item unread"'));
+  assert.ok(html.includes('class="favorite-btn"'));
 });

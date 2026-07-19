@@ -50,18 +50,25 @@
     if (wrap) wrap.inert = !open; // collapsed bodies leave tab order + AX tree
   }
   let readIds = new Set();
+  let favoriteIds = new Set();
   let readFilter = 'all';
   function applyReadState() {
     $$('.item[data-id]').forEach((item) => {
       const read = readIds.has(item.dataset.id);
       item.classList.toggle('read', read);
       item.classList.toggle('unread', !read);
-      item.hidden = readFilter === 'read' ? !read : readFilter === 'unread' ? read : false;
+      const favorite = favoriteIds.has(item.dataset.id);
+      item.classList.toggle('favorite', favorite);
+      item.hidden = readFilter === 'read' ? !read : readFilter === 'unread' ? read : readFilter === 'favorite' ? !favorite : false;
+      const button = $('.favorite-btn', item);
+      if (button) { button.textContent = favorite ? '★' : '☆'; button.setAttribute('aria-pressed', String(favorite)); button.setAttribute('aria-label', favorite ? 'Remove from favorites' : 'Add to favorites'); button.title = button.getAttribute('aria-label'); }
     });
     $$('.result-row[data-id]').forEach((row) => {
       const read = readIds.has(row.dataset.id);
+      const favorite = favoriteIds.has(row.dataset.id);
       row.classList.toggle('read', read);
-      row.hidden = readFilter === 'read' ? !read : readFilter === 'unread' ? read : false;
+      row.classList.toggle('favorite', favorite);
+      row.hidden = readFilter === 'read' ? !read : readFilter === 'unread' ? read : readFilter === 'favorite' ? !favorite : false;
     });
   }
   function markRead(item) {
@@ -71,6 +78,8 @@
   }
   $$('.item-body-wrap').forEach((w) => { w.inert = true; });
   document.addEventListener('click', (e) => {
+    const favorite = e.target.closest('.favorite-btn');
+    if (favorite) { window.parent?.postMessage({ type: 'digest-item-favorite', id: favorite.closest('.item').dataset.id }, '*'); return; }
     const visited = e.target.closest('.item[data-id] a, .result-row[data-id]');
     if (visited) markRead(visited.closest('[data-id]'));
     const head = e.target.closest('.item-head');
@@ -220,7 +229,8 @@
     if (event.data?.type === 'digest-history') history[event.data.direction === 'forward' ? 'forward' : 'back']();
     if (event.data?.type === 'digest-read-state') {
       readIds = new Set(event.data.ids ?? []);
-      readFilter = ['all', 'unread', 'read'].includes(event.data.filter) ? event.data.filter : 'all';
+      favoriteIds = new Set(event.data.favorites ?? []);
+      readFilter = ['all', 'unread', 'read', 'favorite'].includes(event.data.filter) ? event.data.filter : 'all';
       applyReadState();
     }
   });

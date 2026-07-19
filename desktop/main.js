@@ -10,6 +10,7 @@ import { buildSite, buildDesigns } from '../web/src/build.js';
 import { loadRegistry } from '../web/src/registry.js';
 import { runDigest, upgradeGeneratedTakeaways } from './digest-runner.js';
 import { exportDailyPlaylist } from './media-export.js';
+import { loadUserState, toggleFavorite } from './user-state.js';
 
 const appRoot = join(dirname(fileURLToPath(import.meta.url)), '..');
 const webRoot = join(appRoot, 'web');
@@ -78,6 +79,8 @@ function scheduleDaily() {
 }
 
 ipcMain.handle('digest:status', () => ({ busy, lastResult, lastError, origin }));
+ipcMain.handle('digest:user-state', () => loadUserState(join(app.getPath('userData'), 'user-state.json')));
+ipcMain.handle('digest:toggle-favorite', (_e, id) => toggleFavorite(join(app.getPath('userData'), 'user-state.json'), String(id)));
 ipcMain.handle('digest:days', () => getDays());
 ipcMain.handle('digest:refresh', refresh);
 ipcMain.handle('digest:open-external', (_e, url) => /^https?:\/\//.test(url) && shell.openExternal(url));

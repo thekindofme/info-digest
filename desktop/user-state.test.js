@@ -1,0 +1,3 @@
+import test from 'node:test'; import assert from 'node:assert/strict'; import { mkdtempSync } from 'node:fs'; import { join } from 'node:path'; import { tmpdir } from 'node:os';
+import { loadUserState, toggleFavorite } from './user-state.js';
+test('favorites persist in backend state and toggle cleanly',()=>{const path=join(mkdtempSync(join(tmpdir(),'digest-state-')),'state.json');assert.deepEqual(loadUserState(path).favorites,[]);assert.deepEqual(toggleFavorite(path,'post-1').favorites,['post-1']);assert.deepEqual(loadUserState(path).favorites,['post-1']);assert.deepEqual(toggleFavorite(path,'post-1').favorites,[])});
