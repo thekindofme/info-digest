@@ -1,35 +1,37 @@
-import { existsSync, mkdtempSync, writeFileSync } from 'node:fs';
-import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { existsSync } from 'node:fs';
 import { spawn } from 'node:child_process';
 
-const PROMPT = `Read every item in the attached JSON and return ONLY a valid JSON array, without Markdown.
-For each item return: id; classification (substantive, thin, or promotional); oneLiner; summary; keyPoints; whyItMatters.
+const PROMPT = `Read every item in the input JSON below and return ONLY a valid JSON array, without Markdown. Do not call tools or create files; answer directly.
+Return exactly one object for every input id, even when two inputs are similar. For each item return: id; classification (substantive, thin, or promotional); oneLiner; summary; keyPoints; whyItMatters.
 The oneLiner must be one newly written sentence of at most 160 characters stating the whole item's bottom line—not an excerpt or teaser.
 The summary must be 2–4 newly written sentences explaining the central argument, its reasoning or evidence, and its most important qualification. Do not narrate the source's structure.
 keyPoints must contain 2–4 distinct synthesized claims, not copied adjacent sentences. whyItMatters must be one concrete sentence.
 Remove transcript filler and never copy source sentences verbatim. For thin or promotional items, plainly state what they ask or announce instead of inventing an argument.`;
 
-export async function summarizeItemsWithOpenCode(records, { model = process.env.INFO_DIGEST_OPENCODE_MODEL ?? 'opencode/big-pickle', batchSize = 6, run = runOpenCode, log = () => {} } = {}) {
+export async function summarizeItemsWithOpenCode(records, { model = process.env.INFO_DIGEST_OPENCODE_MODEL ?? 'opencode/big-pickle', batchSize = 1, concurrency = 3, run = runOpenCode, log = () => {} } = {}) {
   const results = new Map();
-  for (let index = 0; index < records.length; index += batchSize) {
-    const batch = records.slice(index, index + batchSize).map(({ item, text }) => ({ id: item.id, type: item.sourceType, title: item.title, sourceText: String(text).slice(0, 16_000) }));
-    try {
-      const value = await run(batch, { model });
-      for (const summary of validateResponse(value, batch)) results.set(summary.id, summary);
-    } catch (error) { log(`OpenCode summary batch failed: ${error.message}`); }
+  const batches = [];
+  for (let index = 0; index < records.length; index += batchSize) batches.push(records.slice(index, index + batchSize).map(({ item, text }) => ({ id: item.id, type: item.sourceType, title: item.title, sourceText: String(text).slice(0, 8_000) })));
+  let cursor = 0;
+  async function worker() {
+    while (cursor < batches.length) {
+      const batch = batches[cursor++];
+      try {
+        const value = await run(batch, { model });
+        for (const summary of validateResponse(value, batch)) results.set(summary.id, summary);
+      } catch (error) { log(`OpenCode summary batch failed: ${error.message}`); }
+    }
   }
+  await Promise.all(Array.from({ length: Math.min(concurrency, batches.length) }, worker));
   return results;
 }
 
 export async function runOpenCode(batch, { model }) {
-  const directory = mkdtempSync(join(tmpdir(), 'info-digest-opencode-'));
-  const input = join(directory, 'items.json');
-  writeFileSync(input, JSON.stringify(batch));
   const binary = ['/opt/homebrew/bin/opencode', '/usr/local/bin/opencode'].find(existsSync) ?? 'opencode';
+  const message = `${PROMPT}\n\nINPUT JSON:\n${JSON.stringify(batch)}`;
   let lastError;
   for (let attempt = 0; attempt < 2; attempt++) {
-    const output = await spawnOutput(binary, ['run', PROMPT, '--pure', '--model', model, '--format', 'json', `--file=${input}`]);
+    const output = await spawnOutput(binary, ['run', message, '--pure', '--model', model, '--format', 'json']);
     const text = output.split('\n').filter(Boolean).map((line) => JSON.parse(line)).filter((event) => event.type === 'text').map((event) => event.part?.text ?? '').join('').replace(/^```json\s*|\s*```$/g, '').trim();
     try { return JSON.parse(text); }
     catch (error) { lastError = new Error(`invalid OpenCode JSON: ${error.message}; text=${text.slice(-300)}; events=${output.slice(-500)}`); }
@@ -40,7 +42,9 @@ export async function runOpenCode(batch, { model }) {
 function validateResponse(value, batch) {
   if (!Array.isArray(value)) throw new Error('OpenCode returned non-array JSON');
   const ids = new Set(batch.map((item) => item.id));
-  return value.filter((item) => ids.has(item?.id) && item.oneLiner && item.summary && Array.isArray(item.keyPoints)).map((item) => ({
+  const valid = value.filter((item) => ids.has(item?.id) && item.oneLiner && item.summary && Array.isArray(item.keyPoints));
+  if (new Set(valid.map((item) => item.id)).size !== ids.size) throw new Error('OpenCode omitted one or more input ids');
+  return valid.map((item) => ({
     id: item.id,
     contentClass: ['substantive', 'thin', 'promotional'].includes(item.classification) ? item.classification : 'substantive',
     oneLiner: clip(item.oneLiner, 160), summary: clip(item.summary, 1400),
