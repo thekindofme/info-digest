@@ -1,0 +1,3 @@
+import test from 'node:test'; import assert from 'node:assert/strict'; import { decodeHtmlEntities, normalizeItemText, normalizeProse } from '../src/text.js';
+test('decodes named, numeric, and double-encoded HTML entities',()=>{assert.equal(decodeHtmlEntities('&mdash; &ndash; &hellip; &#x2019; &amp;mdash;'),'— – … ’ —')});
+test('normalizes prose markup in existing item fields',()=>{assert.equal(normalizeProse('&mdash; use `EXPLAIN` &amp; inspect'),'— use EXPLAIN & inspect');const item=normalizeItemText({title:'A &amp; B',summary:'Try `SQL`',keyPoints:['&bull; fast']});assert.equal(item.title,'A & B');assert.equal(item.summary,'Try SQL');assert.deepEqual(item.keyPoints,['• fast'])});

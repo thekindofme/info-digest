@@ -1,4 +1,5 @@
 import { XMLParser } from 'fast-xml-parser';
+import { decodeHtmlEntities } from './text.js';
 
 const parser = new XMLParser({
   ignoreAttributes: false,
@@ -16,12 +17,7 @@ const text = (x) => {
 
 /** Decode standard XML/HTML entities + numeric refs. Applied to every text/attr we read. */
 export function decodeEntities(s) {
-  return String(s)
-    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
-    .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
-    .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
-    .replace(/&apos;/g, "'").replace(/&nbsp;/g, ' ')
-    .replace(/&amp;/g, '&');
+  return decodeHtmlEntities(s);
 }
 
 /**
@@ -100,10 +96,9 @@ export function cleanTitle(s) {
 }
 
 export function stripHtml(s) {
-  return String(s)
+  return decodeHtmlEntities(String(s)
     .replace(/<[^>]*>/g, ' ')
-    .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
-    .replace(/&#39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&nbsp;/g, ' ')
+  )
     .replace(/\s+/g, ' ')
     .trim();
 }

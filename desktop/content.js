@@ -1,4 +1,5 @@
 import { fetchYouTubeTranscript } from '../web/src/transcript.js';
+import { decodeHtmlEntities } from '../web/src/text.js';
 
 const STOP = new Set('a an and are as at be been but by for from has have how in into is it its of on or that the their this to was were what when where which who why will with you your'.split(' '));
 
@@ -103,8 +104,8 @@ function takeawayClause(value) {
 }
 function clip(value, max) { const v = cleanText(value); if (v.length <= max) return v; return `${v.slice(0, max - 1).replace(/\s+\S*$/, '').trim()}…`; }
 function cleanText(value) {
-  return String(value).replace(/&nbsp;/gi, ' ').replace(/&amp;/gi, '&').replace(/&quot;/gi, '"').replace(/&#39;|&apos;/gi, "'")
-    .replace(/&lt;/gi, '<').replace(/&gt;/gi, '>').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+  return decodeHtmlEntities(value)
+    .replace(/`([^`\n]+)`/g, '$1')
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(Number.parseInt(n, 16)))
     .replace(/[ \t]+/g, ' ').replace(/\n\s+/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
 }

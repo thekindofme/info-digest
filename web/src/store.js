@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
+import { normalizeItemText } from './text.js';
 
 export const ITEM_STATUSES = ['pending', 'summarized', 'skipped'];
 
@@ -85,7 +86,7 @@ export class Store {
       let files;
       try { files = readdirSync(dir); } catch { continue; }
       for (const f of files.filter((f) => f.endsWith('.json'))) {
-        items.push(JSON.parse(readFileSync(join(dir, f), 'utf8')));
+        items.push(normalizeItemText(JSON.parse(readFileSync(join(dir, f), 'utf8'))));
       }
     }
     return items.sort(
