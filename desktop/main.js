@@ -8,7 +8,7 @@ import { existsSync, cpSync, mkdirSync, writeFileSync } from 'node:fs';
 import { Store } from '../web/src/store.js';
 import { buildSite, buildDesigns } from '../web/src/build.js';
 import { loadRegistry } from '../web/src/registry.js';
-import { runDigest } from './digest-runner.js';
+import { runDigest, upgradeGeneratedTakeaways } from './digest-runner.js';
 import { exportDailyPlaylist } from './media-export.js';
 
 const appRoot = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -56,6 +56,7 @@ function createTray() {
 async function ensureSite() {
   const registry = loadRegistry(join(contentRoot, 'data', 'sources.yaml'));
   const store = new Store(join(contentRoot, 'data'));
+  upgradeGeneratedTakeaways(store);
   buildSite(registry, store, join(contentRoot, 'site'));
   await buildDesigns(registry, store, join(contentRoot, 'site'));
 }

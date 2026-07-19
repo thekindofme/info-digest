@@ -4,7 +4,7 @@ import { loadRegistry } from '../web/src/registry.js';
 import { Store } from '../web/src/store.js';
 import { fetchAll } from '../web/src/fetch.js';
 import { buildSite, buildDesigns } from '../web/src/build.js';
-import { enrichPending } from './content.js';
+import { enrichPending, synthesizeTakeaway } from './content.js';
 import { generateDailyBrief } from './daily-brief.js';
 import { assignMissingTopics } from './topics.js';
 
@@ -13,7 +13,8 @@ export function summarizePending(store, date = new Date().toISOString().slice(0,
   for (const item of store.allItems()) {
     if (item.status !== 'pending') continue;
     const description = clean(item.description) || `${item.title} from ${item.sourceName}.`;
-    item.oneLiner = firstSentence(description);
+    item.oneLiner = feedTakeaway(item.title, description);
+    item.takeawayVersion = 2;
     item.summary = description;
     item.keyPoints = [description.slice(0, 300)];
     item.whyItMatters = item.contentError
@@ -40,10 +41,23 @@ export async function runDigest(root, { fetchFn = fetch, log = () => {} } = {}) 
   const content = await enrichPending(store, { fetchFn, log });
   const summarized = summarizePending(store);
   const topicsAssigned = assignMissingTopics(store, { date: new Date().toISOString().slice(0, 10) });
+  const takeawaysUpgraded = upgradeGeneratedTakeaways(store);
   ensureBrief(store, dataDir);
   const stats = buildSite(registry, store, siteDir);
   await buildDesigns(registry, store, siteDir, { log });
-  return { ...stats, fetched: report.newItems.length, enriched: content.enriched, fallbackSummaries: summarized, topicsAssigned, errors: report.errors };
+  return { ...stats, fetched: report.newItems.length, enriched: content.enriched, fallbackSummaries: summarized, topicsAssigned, takeawaysUpgraded, errors: report.errors };
+}
+
+export function upgradeGeneratedTakeaways(store) {
+  let count = 0;
+  for (const item of store.allItems()) {
+    if (!item.contentKind || item.takeawayVersion === 2 || !item.summary) continue;
+    item.oneLiner = feedTakeaway(item.title, item.summary);
+    item.takeawayVersion = 2;
+    store.writeItem(item);
+    count++;
+  }
+  return count;
 }
 
 function ensureBrief(store, dataDir) {
@@ -57,9 +71,7 @@ function ensureBrief(store, dataDir) {
 }
 
 function clean(value = '') { return String(value).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(); }
-function firstSentence(value) {
-  const sentence = value.match(/^.*?[.!?](?:\s|$)/)?.[0]?.trim() ?? value;
-  if (sentence.length <= 160) return sentence;
-  const clipped = sentence.slice(0, 157).replace(/\s+\S*$/, '').trim();
-  return `${clipped || sentence.slice(0, 157)}…`;
+function feedTakeaway(title, value) {
+  const sentences = value.match(/[^.!?]+(?:[.!?]+|$)/g)?.map((sentence, index) => ({ sentence: sentence.trim(), index, score: 0 })).filter(({ sentence }) => sentence.length) ?? [];
+  return synthesizeTakeaway(sentences, title);
 }

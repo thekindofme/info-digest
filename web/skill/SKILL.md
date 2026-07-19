@@ -45,7 +45,7 @@ For each pending item:
    - Podcast: if it's a YouTube-hosted episode use the transcript command; otherwise use the feed description/show notes.
 2. Update the item JSON file in place (path from the listing above), setting:
    - `status`: `"summarized"` — or `"skipped"` (with `"skipReason"`) for pure ads, shorts <2min, or re-uploads.
-   - `oneLiner`: ONE line, max ~110 characters — the crux of the whole thing, readable in a fast scroll. It answers "what's the single takeaway?" so Yasith can decide whether to even read the summary. Not a teaser, not the title rephrased, no source name, no "a video about". Example: "OpenAI folded Codex into ChatGPT as a mode — the standalone dev brand is gone."
+   - `oneLiner`: ONE line, max ~110 characters — the article-level alpha: its central claim plus the consequence that makes it matter. Write it after understanding the entire piece. It must answer “what should I now believe or know?” and stand alone for someone who reads nothing else. Synthesize; never copy the opening, closing, or a convenient sentence from the longer summary. Not a teaser, title rephrase, topic label, source name, or “a video about.” Example: “OpenAI folded Codex into ChatGPT as a mode — the standalone dev brand is gone.”
    - `summary`: 2–4 sentences, max ~500 characters total. Concrete and specific — what is actually said/shown, not what the title promises. No hype words.
    - `keyPoints`: 2–5 bullets, each a real takeaway someone could quote (one clause or sentence each).
    - `whyItMatters`: ONE short sentence, max ~150 characters, addressed to Yasith — an engineer building with Claude/agents (see `data/sources.yaml` for what he tracks).

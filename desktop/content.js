@@ -71,9 +71,10 @@ export function summarizeText(text, title = '') {
     return { sentence, index, score: overlap * 5 + (index < 8 ? 3 - index * .25 : 0) + (/\d/.test(sentence) ? 1 : 0) + substance - boilerplate };
   }).sort((a, b) => b.score - a.score || a.index - b.index);
   const selected = ranked.slice(0, Math.min(4, ranked.length)).sort((a, b) => a.index - b.index).map((x) => x.sentence);
-  const oneLiner = clip(ranked[0].sentence, 160);
+  const oneLiner = synthesizeTakeaway(ranked, title);
   return {
     oneLiner,
+    takeawayVersion: 2,
     summary: clip(selected.join(' '), 1400),
     keyPoints: ranked.slice(0, 3).map((x) => clip(x.sentence, 300)),
     whyItMatters: clip(`Worth tracking because it directly develops the central claim in “${title}”.`, 300),
@@ -82,7 +83,23 @@ export function summarizeText(text, title = '') {
 
 function fallback(text) {
   const clipped = clip(text, 1400);
-  return { oneLiner: clip(text, 160), summary: clipped, keyPoints: [clip(text, 300)], whyItMatters: 'New substantive content from a source you follow.' };
+  return { oneLiner: synthesizeTakeaway([{ sentence: text, score: 0, index: 0 }]), takeawayVersion: 2, summary: clipped, keyPoints: [clip(text, 300)], whyItMatters: 'New substantive content from a source you follow.' };
+}
+export function synthesizeTakeaway(ranked, title = '') {
+  const usable = ranked.filter(({ sentence }) => sentence && !/^(this (article|post|video)|in this|the author|the speaker)\b/i.test(sentence));
+  const claim = usable[0]?.sentence ?? title;
+  const support = usable.slice(1).find(({ sentence }) => /\b(because|means|result|but|however|cost|risk|improv|reduc|increas|benchmark|evidence|therefore|so that|while)\b/i.test(sentence))?.sentence
+    ?? usable[1]?.sentence;
+  const first = takeawayClause(claim);
+  if (!support) return clip(first || title, 160);
+  const second = takeawayClause(support);
+  if (!second || first.toLowerCase().includes(second.toLowerCase())) return clip(first || title, 160);
+  return clip(`${first} — ${second.charAt(0).toLowerCase()}${second.slice(1)}`, 160);
+}
+function takeawayClause(value) {
+  return cleanText(value)
+    .replace(/^(according to [^,]+,|the (article|post|video|author|speaker) (argues?|says?|shows?|explains?) (that )?)/i, '')
+    .replace(/[.!?]+$/, '').trim();
 }
 function clip(value, max) { const v = cleanText(value); if (v.length <= max) return v; return `${v.slice(0, max - 1).replace(/\s+\S*$/, '').trim()}…`; }
 function cleanText(value) {
