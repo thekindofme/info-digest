@@ -1,0 +1,2 @@
+import test from 'node:test'; import assert from 'node:assert/strict'; import { nextTheme, readTheme, THEME_STORAGE_KEY } from './theme-state.js';
+test('theme preference accepts only persistent light and dark choices',()=>{const storage={getItem:()=> 'dark'};assert.equal(readTheme(storage),'dark');assert.equal(readTheme({getItem:()=> 'system'}),null);assert.equal(nextTheme('dark'),'light');assert.equal(nextTheme('light'),'dark');assert.equal(THEME_STORAGE_KEY,'info-digest.theme')});
