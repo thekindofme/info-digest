@@ -7,6 +7,7 @@ import { buildSite, buildDesigns } from '../web/src/build.js';
 import { enrichPending, synthesizeTakeaway } from './content.js';
 import { generateDailyBrief } from './daily-brief.js';
 import { assignMissingTopics } from './topics.js';
+import { summarizeItemsWithOpenCode } from './semantic-summarizer.js';
 
 export function summarizePending(store, date = new Date().toISOString().slice(0, 10)) {
   let count = 0;
@@ -38,14 +39,14 @@ export async function runDigest(root, { fetchFn = fetch, log = () => {} } = {}) 
   const registry = loadRegistry(join(dataDir, 'sources.yaml'));
   const store = new Store(dataDir);
   const report = await fetchAll(registry, store, { fetchFn, log });
-  const content = await enrichPending(store, { fetchFn, log });
+  const content = await enrichPending(store, { fetchFn, semanticFn: (records) => summarizeItemsWithOpenCode(records, { log }), log });
   const summarized = summarizePending(store);
   const topicsAssigned = assignMissingTopics(store, { date: new Date().toISOString().slice(0, 10) });
   const takeawaysUpgraded = upgradeGeneratedTakeaways(store);
   ensureBrief(store, dataDir);
   const stats = buildSite(registry, store, siteDir);
   await buildDesigns(registry, store, siteDir, { log });
-  return { ...stats, fetched: report.newItems.length, enriched: content.enriched, fallbackSummaries: summarized, topicsAssigned, takeawaysUpgraded, errors: report.errors };
+  return { ...stats, fetched: report.newItems.length, enriched: content.enriched, semanticSummaries: content.semantic, fallbackSummaries: summarized, topicsAssigned, takeawaysUpgraded, errors: report.errors };
 }
 
 export function upgradeGeneratedTakeaways(store) {

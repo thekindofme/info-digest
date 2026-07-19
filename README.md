@@ -17,6 +17,8 @@ The root `package.json` is intentionally only an orchestrator for both applicati
 
 The desktop app adds native macOS navigation, digest history and search, daily background refresh, in-app reading, richer summaries and topic classification, and export of videos and narrated articles to an iTunes/Music-compatible daily playlist.
 
+New article, podcast, and video content is summarized semantically through the locally authenticated OpenCode CLI. The default model is `opencode/big-pickle`; set `INFO_DIGEST_OPENCODE_MODEL=provider/model` to override it. OpenCode runs in pure, non-interactive mode with batched source text and validated JSON output. If it is unavailable, refresh continues with a deterministic fallback and reports the missing semantic summaries.
+
 ```bash
 npm install
 npm run desktop             # run locally

@@ -3,9 +3,9 @@ import { decodeHtmlEntities } from '../web/src/text.js';
 
 const STOP = new Set('a an and are as at be been but by for from has have how in into is it its of on or that the their this to was were what when where which who why will with you your'.split(' '));
 
-export async function enrichPending(store, { fetchFn = fetch, transcriptFn = fetchYouTubeTranscript, log = () => {}, concurrency = 3 } = {}) {
+export async function enrichPending(store, { fetchFn = fetch, transcriptFn = fetchYouTubeTranscript, semanticFn, log = () => {}, concurrency = 3 } = {}) {
   const items = store.pendingItems();
-  let enriched = 0;
+  const extracted = [];
   let cursor = 0;
   async function worker() {
     while (cursor < items.length) {
@@ -15,12 +15,7 @@ export async function enrichPending(store, { fetchFn = fetch, transcriptFn = fet
           ? (await transcriptFn(item.url)).text
           : await fetchArticleText(item.url, { fetchFn });
         if (!text || text.length < 180) throw new Error('source text unavailable');
-        Object.assign(item, summarizeText(text, item.title), {
-          status: 'summarized', contentFetchedAt: new Date().toISOString(),
-          contentKind: item.sourceType === 'youtube' ? 'transcript' : 'article',
-        });
-        item.topics ??= []; item.people ??= []; item.companies ??= [];
-        store.writeItem(item); enriched++;
+        extracted.push({ item, text });
       } catch (error) {
         item.contentError = error.message;
         store.writeItem(item);
@@ -29,7 +24,16 @@ export async function enrichPending(store, { fetchFn = fetch, transcriptFn = fet
     }
   }
   await Promise.all(Array.from({ length: Math.min(concurrency, items.length) }, worker));
-  return { attempted: items.length, enriched };
+  const semantic = semanticFn ? await semanticFn(extracted) : new Map();
+  for (const record of extracted) {
+    Object.assign(record.item, semantic.get(record.item.id) ?? summarizeText(record.text, record.item.title), {
+      status: 'summarized', contentFetchedAt: new Date().toISOString(),
+      contentKind: record.item.sourceType === 'youtube' ? 'transcript' : 'article',
+    });
+    record.item.topics ??= []; record.item.people ??= []; record.item.companies ??= [];
+    store.writeItem(record.item);
+  }
+  return { attempted: items.length, enriched: extracted.length, semantic: semantic.size };
 }
 
 export async function fetchArticleText(url, { fetchFn = fetch, timeoutMs = 25_000 } = {}) {

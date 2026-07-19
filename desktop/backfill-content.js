@@ -5,6 +5,7 @@ import { buildSite, buildDesigns } from '../web/src/build.js';
 import { enrichPending } from './content.js';
 import { summarizePending } from './digest-runner.js';
 import { join } from 'node:path';
+import { summarizeItemsWithOpenCode } from './semantic-summarizer.js';
 
 const [root, date] = process.argv.slice(2);
 if (!root || !date) throw new Error('usage: node desktop/backfill-content.js <content-root> <YYYY-MM-DD>');
@@ -12,7 +13,7 @@ const store = new Store(join(root, 'data'));
 const targets = store.allItems().filter((item) => item.digestDate === date && item.status === 'summarized' && !item.contentKind);
 for (const item of targets) { item.status = 'pending'; store.writeItem(item); }
 console.log(`Backfilling source content for ${targets.length} items…`);
-const result = await enrichPending(store, { concurrency: 3, log: console.error });
+const result = await enrichPending(store, { concurrency: 3, semanticFn: (records) => summarizeItemsWithOpenCode(records, { log: console.error }), log: console.error });
 const fallback = summarizePending(store, date);
 const registry = loadRegistry(join(root, 'data', 'sources.yaml'));
 const stats = buildSite(registry, store, join(root, 'site'));
