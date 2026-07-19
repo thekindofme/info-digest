@@ -20,6 +20,8 @@
     "test": "node --test web/test/*.test.js",
     "serve": "npx -y serve web/site",
     "test:desktop": "node --test desktop/*.test.js",
+    "eval:summaries:prepare": "node evals/summaries/prepare-eval-set.js",
+    "eval:summaries": "node evals/summaries/run-eval.js",
     "deploy": "npx -y wrangler pages deploy web/site --project-name info-digest"
   },
   "dependencies": {

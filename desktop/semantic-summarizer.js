@@ -29,6 +29,10 @@ export async function summarizeItemsWithOpenCode(records, { model = process.env.
 export async function runOpenCode(batch, { model }) {
   const binary = ['/opt/homebrew/bin/opencode', '/usr/local/bin/opencode'].find(existsSync) ?? 'opencode';
   const message = `${PROMPT}\n\nINPUT JSON:\n${JSON.stringify(batch)}`;
+  return runOpenCodeJson(message, { model, binary });
+}
+
+export async function runOpenCodeJson(message, { model = process.env.INFO_DIGEST_OPENCODE_MODEL ?? 'opencode/big-pickle', binary = ['/opt/homebrew/bin/opencode', '/usr/local/bin/opencode'].find(existsSync) ?? 'opencode' } = {}) {
   let lastError;
   for (let attempt = 0; attempt < 2; attempt++) {
     const output = await spawnOutput(binary, ['run', message, '--pure', '--model', model, '--format', 'json']);
