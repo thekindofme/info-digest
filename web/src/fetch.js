@@ -2,6 +2,7 @@ import { join } from 'node:path';
 import { parseFeed } from './feedparse.js';
 import { resolveFeedUrl, loadFeedCache, saveFeedCache } from './feeds.js';
 import { itemId, canonicalUrl } from './store.js';
+import { localDate } from './date.js';
 
 const UA = 'info-digest/0.1 (+personal feed reader)';
 
@@ -12,7 +13,7 @@ const UA = 'info-digest/0.1 (+personal feed reader)';
  */
 export async function fetchAll(registry, store, {
   fetchFn = fetch,
-  today = new Date().toISOString().slice(0, 10),
+  today = localDate(),
   maxAgeDays = 7,
   log = () => {},
 } = {}) {

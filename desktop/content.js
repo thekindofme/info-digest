@@ -6,6 +6,7 @@ const STOP = new Set('a an and are as at be been but by for from has have how in
 export async function enrichPending(store, { fetchFn = fetch, transcriptFn = fetchYouTubeTranscript, semanticFn, log = () => {}, concurrency = 3 } = {}) {
   const items = store.pendingItems();
   const extracted = [];
+  const feedFallbacks = [];
   let cursor = 0;
   async function worker() {
     while (cursor < items.length) {
@@ -15,20 +16,28 @@ export async function enrichPending(store, { fetchFn = fetch, transcriptFn = fet
           ? (await transcriptFn(item.url)).text
           : await fetchArticleText(item.url, { fetchFn });
         if (!text || text.length < 180) throw new Error('source text unavailable');
-        extracted.push({ item, text });
+        extracted.push({ item, text, contentKind: item.sourceType === 'youtube' ? 'transcript' : 'article' });
       } catch (error) {
         item.contentError = error.message;
         store.writeItem(item);
+        feedFallbacks.push({
+          item,
+          text: `Publisher feed metadata only. Title: ${item.title}. Description: ${cleanText(item.description) || 'No description was provided.'}`,
+          contentKind: 'feed-fallback',
+        });
         log(`${item.sourceId}: content extraction failed: ${error.message}`);
       }
     }
   }
   await Promise.all(Array.from({ length: Math.min(concurrency, items.length) }, worker));
-  const semantic = semanticFn ? await semanticFn(extracted) : new Map();
-  for (const record of extracted) {
-    Object.assign(record.item, semantic.get(record.item.id) ?? summarizeText(record.text, record.item.title), {
+  const records = [...extracted, ...feedFallbacks];
+  const semantic = semanticFn ? await semanticFn(records) : new Map();
+  for (const record of records) {
+    const generated = semantic.get(record.item.id);
+    if (!generated && record.contentKind === 'feed-fallback') continue;
+    Object.assign(record.item, generated ?? summarizeText(record.text, record.item.title), {
       status: 'summarized', contentFetchedAt: new Date().toISOString(),
-      contentKind: record.item.sourceType === 'youtube' ? 'transcript' : 'article',
+      contentKind: record.contentKind,
     });
     record.item.topics ??= []; record.item.people ??= []; record.item.companies ??= [];
     store.writeItem(record.item);

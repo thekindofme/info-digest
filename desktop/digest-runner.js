@@ -8,8 +8,9 @@ import { enrichPending, synthesizeTakeaway } from './content.js';
 import { generateDailyBrief } from './daily-brief.js';
 import { assignMissingTopics } from './topics.js';
 import { summarizeItemsWithOpenCode } from './semantic-summarizer.js';
+import { localDate } from '../web/src/date.js';
 
-export function summarizePending(store, date = new Date().toISOString().slice(0, 10)) {
+export function summarizePending(store, date = localDate()) {
   let count = 0;
   for (const item of store.allItems()) {
     if (item.status !== 'pending') continue;
@@ -38,12 +39,13 @@ export async function runDigest(root, { fetchFn = fetch, log = () => {} } = {}) 
   const siteDir = join(root, 'site');
   const registry = loadRegistry(join(dataDir, 'sources.yaml'));
   const store = new Store(dataDir);
-  const report = await fetchAll(registry, store, { fetchFn, log });
+  const date = localDate();
+  const report = await fetchAll(registry, store, { fetchFn, log, today: date });
   const content = await enrichPending(store, { fetchFn, semanticFn: (records) => summarizeItemsWithOpenCode(records, { log }), log });
-  const summarized = summarizePending(store);
-  const topicsAssigned = assignMissingTopics(store, { date: new Date().toISOString().slice(0, 10) });
+  const summarized = summarizePending(store, date);
+  const topicsAssigned = assignMissingTopics(store, { date });
   const takeawaysUpgraded = upgradeGeneratedTakeaways(store);
-  ensureBrief(store, dataDir);
+  ensureBrief(store, dataDir, date);
   const stats = buildSite(registry, store, siteDir);
   await buildDesigns(registry, store, siteDir, { log });
   return { ...stats, fetched: report.newItems.length, enriched: content.enriched, semanticSummaries: content.semantic, fallbackSummaries: summarized, topicsAssigned, takeawaysUpgraded, errors: report.errors };
@@ -61,8 +63,7 @@ export function upgradeGeneratedTakeaways(store) {
   return count;
 }
 
-function ensureBrief(store, dataDir) {
-  const date = new Date().toISOString().slice(0, 10);
+function ensureBrief(store, dataDir, date = localDate()) {
   const items = store.allItems().filter((i) => i.status === 'summarized' && i.digestDate === date);
   if (!items.length) return;
   const text = generateDailyBrief(items);
