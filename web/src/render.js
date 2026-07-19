@@ -126,7 +126,7 @@ export function renderItem(item, { showDate = false } = {}) {
   const avatar = avatarFile
     ? `<img class="avatar" src="/assets/avatars/${esc(avatarFile)}" alt="" width="28" height="28" loading="lazy">`
     : `<span class="avatar avatar-fallback" data-type="${esc(item.sourceType)}" aria-hidden="true">${esc(initial)}</span>`;
-  return `<article class="item" id="${anchor}" data-type="${esc(item.sourceType)}">
+  return `<article class="item unread" id="${anchor}" data-id="${esc(item.id)}" data-type="${esc(item.sourceType)}">
 <button class="item-head" aria-expanded="false" aria-controls="${anchor}-body">
   ${avatar}
   <div class="item-head-main">

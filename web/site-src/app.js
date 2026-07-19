@@ -49,11 +49,34 @@
     const wrap = $('.item-body-wrap', item);
     if (wrap) wrap.inert = !open; // collapsed bodies leave tab order + AX tree
   }
+  let readIds = new Set();
+  let readFilter = 'all';
+  function applyReadState() {
+    $$('.item[data-id]').forEach((item) => {
+      const read = readIds.has(item.dataset.id);
+      item.classList.toggle('read', read);
+      item.classList.toggle('unread', !read);
+      item.hidden = readFilter === 'read' ? !read : readFilter === 'unread' ? read : false;
+    });
+    $$('.result-row[data-id]').forEach((row) => {
+      const read = readIds.has(row.dataset.id);
+      row.classList.toggle('read', read);
+      row.hidden = readFilter === 'read' ? !read : readFilter === 'unread' ? read : false;
+    });
+  }
+  function markRead(item) {
+    if (!item?.dataset.id || readIds.has(item.dataset.id)) return;
+    readIds.add(item.dataset.id); applyReadState();
+    window.parent?.postMessage({ type: 'digest-item-read', id: item.dataset.id }, '*');
+  }
   $$('.item-body-wrap').forEach((w) => { w.inert = true; });
   document.addEventListener('click', (e) => {
+    const visited = e.target.closest('.item[data-id] a, .result-row[data-id]');
+    if (visited) markRead(visited.closest('[data-id]'));
     const head = e.target.closest('.item-head');
     if (head && !e.target.closest('a')) {
       const item = head.closest('.item');
+      markRead(item);
       setOpen(item, !item.classList.contains('open'));
       return;
     }
@@ -73,6 +96,7 @@
   if (location.hash.startsWith('#i-')) {
     const item = $(location.hash.replace(/[^#\w-]/g, ''));
     if (item?.classList.contains('item')) {
+      markRead(item);
       setOpen(item, true);
       requestAnimationFrame(() => item.scrollIntoView());
     }
@@ -162,10 +186,11 @@
       if (it.date !== lastDate) { html += `<div class="result-date">${escHtml(fmtDate(it.date))}</div>`; lastDate = it.date; }
       const href = `/d/${it.date}/#i-${it.id}`;
       results.push(href);
-      html += `<a class="result-row" href="${href}"><span class="badge badge-${escHtml(it.type)}"></span><div class="result-main"><div class="result-title">${escHtml(it.title)}</div><div class="result-src">${escHtml(it.source)}</div></div></a>`;
+      html += `<a class="result-row" data-id="${escHtml(it.id)}" href="${href}"><span class="badge badge-${escHtml(it.type)}"></span><div class="result-main"><div class="result-title">${escHtml(it.title)}</div><div class="result-src">${escHtml(it.source)}</div></div></a>`;
     }
     if (!html) html = `<div class="result-empty">No matches for "${escHtml(q)}"</div>`;
     resultsEl.innerHTML = html;
+    applyReadState();
     selected = 0;
     updateSelection();
   }
@@ -193,6 +218,11 @@
   window.addEventListener('message', (event) => {
     if (event.data?.type === 'digest-search') openSearch({ preserve: event.data.preserve });
     if (event.data?.type === 'digest-history') history[event.data.direction === 'forward' ? 'forward' : 'back']();
+    if (event.data?.type === 'digest-read-state') {
+      readIds = new Set(event.data.ids ?? []);
+      readFilter = ['all', 'unread', 'read'].includes(event.data.filter) ? event.data.filter : 'all';
+      applyReadState();
+    }
   });
 
   const pageDate = document.querySelector('.day-kicker[data-date]')?.dataset.date ?? null;

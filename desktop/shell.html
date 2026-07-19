@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Info Digest</title><link rel="stylesheet" href="shell.css"></head>
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Info Digest</title><link rel="stylesheet" href="shell.css"><link rel="stylesheet" href="read-state.css"></head>
 <body><aside class="sidebar" aria-label="Digest navigation">
   <div class="brand-row"><span class="brand-mark">D</span><strong>Info Digest</strong></div>
   <nav class="primary-nav">
@@ -13,7 +13,7 @@
 <section class="app"><header class="toolbar">
   <div class="toolbar-group"><button id="sidebar-toggle" aria-label="Toggle sidebar" title="Toggle Sidebar (⌥⌘S)">☰</button><button id="back" aria-label="Back" title="Back (⌘[)">‹</button><button id="forward" aria-label="Forward" title="Forward (⌘])">›</button></div>
   <div class="day-controls"><button id="older" aria-label="Previous digest" title="Previous Digest">‹</button><button id="issue" aria-haspopup="dialog"><strong id="issue-title">Today</strong><span id="issue-subtitle"></span></button><button id="newer" aria-label="Next digest" title="Next Digest">›</button><button id="latest" hidden>Today</button></div>
-  <div class="toolbar-right"><span id="status" role="status" aria-live="polite">Ready</span><button id="toolbar-search" aria-label="Find articles" title="Find Articles (⌘F)">⌕</button></div>
+  <div class="toolbar-right"><label class="read-filter-label" title="Filter entries by reading status"><span class="sr-only">Show entries</span><select id="read-filter" aria-label="Filter entries by reading status"><option value="all">All</option><option value="unread">Unread</option><option value="read">Read</option></select></label><span id="status" role="status" aria-live="polite">Ready</span><button id="toolbar-search" aria-label="Find articles" title="Find Articles (⌘F)">⌕</button></div>
 </header>
 <div id="issue-popover" class="issue-popover" hidden><div class="popover-title">Choose a Digest</div><div id="issue-list"></div></div>
-<iframe id="digest" title="Daily digest"></iframe><div id="toast" role="status" aria-live="polite"></div></section><script src="shell.js"></script></body></html>
+<iframe id="digest" title="Daily digest"></iframe><div id="toast" role="status" aria-live="polite"></div></section><script type="module" src="shell.js"></script></body></html>

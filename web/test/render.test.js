@@ -41,4 +41,6 @@ test('renderItem omits empty segments, uses type verb, urls escaped', () => {
   assert.ok(!html.includes('key-points'), 'empty keypoints omitted');
   assert.ok(!html.includes('class="chips"'), 'empty chips omitted');
   assert.ok(html.includes('id="i-abcdef12"'));
+  assert.ok(html.includes('data-id="abcdef123456"'));
+  assert.ok(html.includes('class="item unread"'));
 });

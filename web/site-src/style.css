@@ -209,6 +209,11 @@ html:not(.js) .player { display: none; }
   width: 100%; text-align: left; padding: 1.25rem 0;
 }
 .item-head-main { flex: 1; min-width: 0; }
+.item.unread .item-head-main::before { content: ''; float: left; width: 7px; height: 7px; margin: 7px 9px 0 -16px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 12%, transparent); }
+.item.read .item-title, .item.read .item-preview, .item.read .meta { opacity: .58; }
+.item.read:hover .item-title, .item.read.open .item-title { opacity: .82; }
+.item[hidden] { display: none !important; }
+.result-row.read { opacity: .55; }
 .avatar {
   width: 28px; height: 28px; border-radius: 50%; flex-shrink: 0; object-fit: cover;
   margin-top: 1px; /* optically align with the meta row */
