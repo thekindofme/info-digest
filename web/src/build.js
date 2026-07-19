@@ -9,7 +9,11 @@ import {
 import { pathToFileURL } from 'node:url';
 import { readFileSync } from 'node:fs';
 
-const SITE_SRC = join(dirname(fileURLToPath(import.meta.url)), '..', 'site-src');
+const SITE_SRC = unpacked(join(dirname(fileURLToPath(import.meta.url)), '..', 'site-src'));
+
+function unpacked(path) {
+  return path.includes('app.asar') ? path.replace('app.asar', 'app.asar.unpacked') : path;
+}
 
 /**
  * Generate the full static site into siteDir from the item store.
@@ -177,7 +181,7 @@ export async function buildDesigns(registry, store, siteDir, {
       mkdirSync(outDir, { recursive: true });
       const mod = await import(pathToFileURL(join(design.dir, 'generate.js')).href);
       await mod.generate(data, outDir, { base: `/ui/${design.id}/`, designs: switcher });
-      const assets = join(design.dir, 'assets');
+      const assets = unpacked(join(design.dir, 'assets'));
       if (existsSync(assets)) cpSync(assets, join(outDir, 'assets'), { recursive: true });
       results.push({ id: design.id, ok: true });
       log(`design ${design.id}: ok`);

@@ -13,6 +13,8 @@
     { "id": "engineering-practice", "label": "Engineering practice", "aliases": ["software-engineering", "engineering-culture", "developer-productivity"] },
     { "id": "ai-research", "label": "AI research", "aliases": ["research-papers", "scaling-laws", "interpretability"] },
     { "id": "typescript", "label": "TypeScript", "aliases": ["javascript", "web-dev"] },
-    { "id": "ai-policy", "label": "AI policy & society", "aliases": ["regulation", "ai-safety-policy", "societal-impact"] }
+    { "id": "ai-policy", "label": "AI policy & society", "aliases": ["regulation", "ai-safety-policy", "societal-impact"] },
+    { "id": "science", "label": "Science", "aliases": ["physics", "astronomy", "scientific-discovery"] },
+    { "id": "geopolitics", "label": "Geopolitics & history", "aliases": ["world-order", "geopolitics-history", "international-relations"] }
   ]
 }

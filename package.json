@@ -3,23 +3,40 @@
   "version": "0.1.0",
   "description": "Personal daily information digest — deterministic pipeline + Claude skill",
   "type": "module",
+  "main": "desktop/main.js",
   "private": true,
-  "bin": { "digest": "./bin/cli.js" },
+  "bin": { "digest": "./web/bin/cli.js" },
   "scripts": {
-    "fetch": "node bin/cli.js fetch",
-    "build": "node bin/cli.js build",
-    "validate": "node bin/cli.js validate",
-    "sync-vault": "node bin/cli.js sync-vault",
-    "resolve-feeds": "node bin/cli.js resolve-feeds",
-    "transcript": "node bin/cli.js transcript",
-    "tts": "bash scripts/tts.sh",
-    "test": "node --test test/*.test.js",
-    "serve": "npx -y serve site",
-    "deploy": "npx -y wrangler pages deploy site --project-name info-digest"
+    "desktop": "electron desktop/main.js",
+    "desktop:dev": "electron desktop/main.js --dev --remote-debugging-port=9229",
+    "desktop:package": "electron-builder --mac dir",
+    "fetch": "node web/bin/cli.js fetch",
+    "build": "node web/bin/cli.js build",
+    "validate": "node web/bin/cli.js validate",
+    "sync-vault": "node web/bin/cli.js sync-vault",
+    "resolve-feeds": "node web/bin/cli.js resolve-feeds",
+    "transcript": "node web/bin/cli.js transcript",
+    "tts": "bash web/scripts/tts.sh",
+    "test": "node --test web/test/*.test.js",
+    "serve": "npx -y serve web/site",
+    "test:desktop": "node --test desktop/*.test.js",
+    "deploy": "npx -y wrangler pages deploy web/site --project-name info-digest"
   },
   "dependencies": {
     "fast-xml-parser": "^4.5.0",
     "yaml": "^2.6.0"
+  },
+  "devDependencies": {
+    "electron": "37.10.3",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.yasith.infodigest",
+    "productName": "Info Digest",
+    "files": ["desktop/**/*", "web/src/**/*", "web/site-src/**/*", "web/bin/**/*", "package.json"],
+    "extraResources": [{ "from": "web/data", "to": "seed-data" }],
+    "asarUnpack": ["web/site-src/**/*", "web/src/designs/**/assets/**/*"],
+    "mac": { "category": "public.app-category.news", "target": "dir", "icon": "desktop/assets/app-icon.png" }
   },
   "engines": { "node": ">=20" }
 }

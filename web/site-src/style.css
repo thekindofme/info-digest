@@ -415,3 +415,5 @@ html:not(.js) .sort-toggle { display: none; }
 .ui-switch { display: block; margin-top: 0.375rem; }
 .ui-switch a { text-decoration: underline; text-underline-offset: 2px; }
 .ui-switch strong { color: var(--text-secondary); }
+.desktop-embed .site-header { display: none; }
+.desktop-embed main { padding-top: 0.5rem; }

@@ -1,5 +1,7 @@
 node_modules/
-site/
+web/site/
+/dist/
+/outputs/
 .venv/
 scripts/models/
 *.log

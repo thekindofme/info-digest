@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Info Digest</title><link rel="stylesheet" href="shell.css"></head>
+<body><aside class="sidebar" aria-label="Digest navigation">
+  <div class="brand-row"><span class="brand-mark">D</span><strong>Info Digest</strong></div>
+  <nav class="primary-nav">
+    <button id="today-nav" class="nav-row selected" aria-label="Today"><span class="nav-icon">⌂</span><span>Today</span></button>
+    <button id="search-nav" class="nav-row" aria-label="Find articles"><span class="nav-icon">⌕</span><span>Find Articles</span><kbd>⌘F</kbd></button>
+    <button id="archive-nav" class="nav-row" aria-label="All digests"><span class="nav-icon">▤</span><span>All Digests</span></button>
+  </nav>
+  <div class="section-label">Recent Digests</div><nav id="recent-days" class="recent-days" aria-label="Recent digests"></nav>
+  <span class="spacer"></span>
+  <div class="utility-row"><button id="refresh" title="Refresh sources" aria-label="Refresh sources">↻</button><button id="export" title="Export today to Music" aria-label="Export today to Music">♫</button><button id="theme" title="Change appearance" aria-label="Change appearance">◐</button></div>
+</aside>
+<section class="app"><header class="toolbar">
+  <div class="toolbar-group"><button id="sidebar-toggle" aria-label="Toggle sidebar" title="Toggle Sidebar (⌥⌘S)">☰</button><button id="back" aria-label="Back" title="Back (⌘[)">‹</button><button id="forward" aria-label="Forward" title="Forward (⌘])">›</button></div>
+  <div class="day-controls"><button id="older" aria-label="Previous digest" title="Previous Digest">‹</button><button id="issue" aria-haspopup="dialog"><strong id="issue-title">Today</strong><span id="issue-subtitle"></span></button><button id="newer" aria-label="Next digest" title="Next Digest">›</button><button id="latest" hidden>Today</button></div>
+  <div class="toolbar-right"><span id="status" role="status" aria-live="polite">Ready</span><button id="toolbar-search" aria-label="Find articles" title="Find Articles (⌘F)">⌕</button></div>
+</header>
+<div id="issue-popover" class="issue-popover" hidden><div class="popover-title">Choose a Digest</div><div id="issue-list"></div></div>
+<iframe id="digest" title="Daily digest"></iframe><div id="toast" role="status" aria-live="polite"></div></section><script src="shell.js"></script></body></html>

@@ -3,6 +3,7 @@
   'use strict';
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  if (window !== window.top) document.documentElement.classList.add('desktop-embed');
 
   /* ---------- Theme: system → light → dark → system ---------- */
   const mql = matchMedia('(prefers-color-scheme: dark)');
@@ -84,13 +85,13 @@
   let index = null, indexPromise = null, selected = 0, results = [];
 
   const pageChrome = ['.site-header', 'main', '.site-footer'].map((s) => $(s)).filter(Boolean);
-  function openSearch() {
+  function openSearch({ preserve = false } = {}) {
     overlay.hidden = false;
-    input.value = '';
+    input.value = preserve ? sessionStorage.getItem('digest.search') ?? '' : '';
     resultsEl.innerHTML = '';
     input.focus();
     pageChrome.forEach((el) => { el.inert = true; }); // modal: page behind is inert
-    loadIndex();
+    loadIndex()?.then?.(() => { if (input.value) render(input.value); });
   }
   function closeSearch() {
     overlay.hidden = true;
@@ -173,6 +174,7 @@
   }
   let debounce;
   input?.addEventListener('input', () => {
+    sessionStorage.setItem('digest.search', input.value);
     clearTimeout(debounce);
     debounce = setTimeout(() => render(input.value), 120);
   });
@@ -187,6 +189,17 @@
   // ?q= pre-filter (from entity pages' "older items" link)
   const q = new URLSearchParams(location.search).get('q');
   if (q) { openSearch(); loadIndex().then?.(() => { input.value = q; render(q); }); }
+
+  window.addEventListener('message', (event) => {
+    if (event.data?.type === 'digest-search') openSearch({ preserve: event.data.preserve });
+    if (event.data?.type === 'digest-history') history[event.data.direction === 'forward' ? 'forward' : 'back']();
+  });
+
+  const pageDate = document.querySelector('.day-kicker[data-date]')?.dataset.date ?? null;
+  window.parent?.postMessage({ type: 'digest-location', path: location.pathname, date: pageDate, title: document.title }, '*');
+  const scrollKey = `digest.scroll.${location.pathname}`;
+  requestAnimationFrame(() => scrollTo(0, Number(sessionStorage.getItem(scrollKey)) || 0));
+  addEventListener('pagehide', () => sessionStorage.setItem(scrollKey, String(scrollY)));
 
   /* ---------- Audio player ---------- */
   $$('.player').forEach((player) => {
@@ -345,3 +358,8 @@
     }
   });
 })();
+window.addEventListener('message', (event) => {
+  if (event.data?.type !== 'digest-theme') return;
+  document.documentElement.dataset.theme = event.data.theme;
+  localStorage.setItem('theme', event.data.theme);
+});
