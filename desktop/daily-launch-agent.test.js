@@ -1,0 +1,9 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { existsSync, mkdtempSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { dailyLaunchAgentPlist, ensureDailyLaunchAgent, DAILY_REFRESH_LABEL } from './daily-launch-agent.js';
+
+test('daily launch agent runs the packaged app headlessly on a local calendar schedule',()=>{const plist=dailyLaunchAgentPlist({executablePath:'/Applications/Info & Digest.app/Contents/MacOS/Info Digest',logPath:'/Users/me/Library/Logs/Info Digest/daily.log'});assert.match(plist,new RegExp(DAILY_REFRESH_LABEL));assert.match(plist,/--background-refresh/);assert.match(plist,/<integer>6<\/integer>/);assert.match(plist,/<integer>12<\/integer>/);assert.match(plist,/Info &amp; Digest/);assert.match(plist,/\/opt\/homebrew\/bin/)});
+test('installer retires the legacy job and bootstraps only when configuration changes',()=>{const homeDir=mkdtempSync(join(tmpdir(),'digest-launch-agent-'));const agents=join(homeDir,'Library','LaunchAgents');mkdirSync(agents,{recursive:true});const legacy=join(agents,'com.yasith.daily-digest.plist');writeFileSync(legacy,'old');const calls=[];const run=(command,args)=>{calls.push([command,args]);return {status:0,stderr:''}};const options={executablePath:'/Applications/Info Digest.app/Contents/MacOS/Info Digest',homeDir,uid:501,run};const first=ensureDailyLaunchAgent(options);const second=ensureDailyLaunchAgent(options);assert.equal(first.changed,true);assert.equal(first.retiredLegacy,true);assert.equal(second.changed,false);assert.equal(calls.length,3);assert.equal(existsSync(legacy),false);assert.equal(existsSync(`${legacy}.disabled`),true);assert.match(readFileSync(first.plistPath,'utf8'),/--background-refresh/)});

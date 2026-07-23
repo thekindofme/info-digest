@@ -73,7 +73,7 @@ node web/evals/run.js     # grade skill eval outputs
 
 The `daily-digest` skill does the full loop: fetch → entity sweep → summarize → topic curation → brief + TTS → build → validate → commit → deploy. Trigger manually ("run the digest") or let the installed schedule run it.
 
-**Installed schedule:** launchd job `com.yasith.daily-digest` runs `web/scripts/run-daily.sh` (headless `claude -p`) daily at 06:12 local; logs to `web/data/logs/`. Disable: `launchctl bootout gui/$UID ~/Library/LaunchAgents/com.yasith.daily-digest.plist`.
+**Installed schedule:** the packaged app maintains launchd job `com.yasith.infodigest.daily-refresh`. At 06:12 local it launches `/Applications/Info Digest.app` with `--background-refresh`, refreshes the desktop data and OpenCode summaries without opening a window, then exits. Logs are written to `~/Library/Logs/Info Digest/daily-refresh.log`. Opening a newer packaged app automatically repairs the job's executable path and configuration.
 
 ## Setup on a new machine
 

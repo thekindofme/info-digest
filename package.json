@@ -1,6 +1,6 @@
 {
   "name": "info-digest",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Personal daily information digest — deterministic pipeline + Claude skill",
   "type": "module",
   "main": "desktop/main.js",

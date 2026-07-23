@@ -11,6 +11,7 @@ import { loadRegistry } from '../web/src/registry.js';
 import { runDigest, upgradeGeneratedTakeaways } from './digest-runner.js';
 import { exportDailyPlaylist } from './media-export.js';
 import { loadUserState, toggleFavorite } from './user-state.js';
+import { ensureDailyLaunchAgent } from './daily-launch-agent.js';
 
 const appRoot = join(dirname(fileURLToPath(import.meta.url)), '..');
 const webRoot = join(appRoot, 'web');
@@ -19,6 +20,21 @@ let win, tray, server, origin, busy = false, lastResult = null, refreshPromise =
 
 app.whenReady().then(async () => {
   contentRoot = prepareContentRoot();
+  if (app.isPackaged) {
+    try { ensureDailyLaunchAgent({ executablePath: process.execPath, homeDir: homedir() }); }
+    catch (error) { console.error(`Daily refresh setup failed: ${error.message}`); }
+  }
+  if (process.argv.includes('--background-refresh')) {
+    try {
+      console.log(`Info Digest background refresh started at ${new Date().toISOString()}`);
+      const result = await runDigest(contentRoot, { log: console.log });
+      console.log(`Info Digest background refresh completed: ${JSON.stringify(result)}`);
+    } catch (error) {
+      process.exitCode = 1;
+      console.error(`Info Digest background refresh failed: ${error.stack ?? error.message}`);
+    } finally { app.quit(); }
+    return;
+  }
   await ensureSite();
   origin = await serve(join(contentRoot, 'site'));
   createWindow();
@@ -73,6 +89,7 @@ async function refresh() {
 }
 function emit() { win?.webContents.send('digest:status-changed', { busy, lastResult, lastError }); }
 function scheduleDaily() {
+  if (app.isPackaged) return; // launchd owns the packaged app's daily schedule.
   setInterval(refresh, 24 * 60 * 60 * 1000).unref();
   const state = new Store(join(contentRoot, 'data')).loadState();
   if (!state.lastRun || Date.now() - new Date(state.lastRun).getTime() > 20 * 60 * 60 * 1000) refresh();

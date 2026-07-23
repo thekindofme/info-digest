@@ -12,7 +12,7 @@ export async function summarizeItemsWithOpenCode(records, { model = process.env.
   const results = new Map();
   const batches = [];
   for (let index = 0; index < records.length; index += batchSize) batches.push(records.slice(index, index + batchSize).map(({ item, text }) => ({ id: item.id, type: item.sourceType, title: item.title, sourceText: String(text).slice(0, 8_000) })));
-  let cursor = 0;
+  let cursor = 0, completed = 0;
   async function worker() {
     while (cursor < batches.length) {
       const batch = batches[cursor++];
@@ -20,6 +20,8 @@ export async function summarizeItemsWithOpenCode(records, { model = process.env.
         const value = await run(batch, { model });
         for (const summary of validateResponse(value, batch)) results.set(summary.id, summary);
       } catch (error) { log(`OpenCode summary batch failed: ${error.message}`); }
+      completed++;
+      if (completed === batches.length || completed % 5 === 0) log(`OpenCode summaries: ${completed}/${batches.length} completed`);
     }
   }
   await Promise.all(Array.from({ length: Math.min(concurrency, batches.length) }, worker));
