@@ -17,7 +17,7 @@ const targets = store.allItems().filter((item) => item.digestDate === date && (
 ));
 for (const item of targets) { item.status = 'pending'; store.writeItem(item); }
 console.log(`Backfilling source content for ${targets.length} items…`);
-const result = await enrichPending(store, { concurrency: 3, semanticFn: (records) => summarizeItemsWithOpenCode(records, { log: console.error }), log: console.error });
+const result = await enrichPending(store, { concurrency: 3, semanticFn: (records, options) => summarizeItemsWithOpenCode(records, { ...options, log: console.error }), log: console.error });
 const fallback = summarizePending(store, date);
 const registry = loadRegistry(join(root, 'data', 'sources.yaml'));
 const stats = buildSite(registry, store, join(root, 'site'));

@@ -23,8 +23,13 @@ New article, podcast, and video content is summarized semantically through the l
 npm install
 npm run desktop             # run locally
 npm run test:desktop        # desktop tests
-npm run desktop:package     # build dist/mac-arm64/Info Digest.app
+npm run desktop:package     # create a ZIP without leaving a loose indexed app
+npm run desktop:install     # replace the single copy in /Applications
 ```
+
+The packaged app installs a launchd calendar job for the daily refresh. Refreshes
+use a cross-process lock, checkpoint each completed semantic summary, and time
+out hung OpenCode children so manual and scheduled runs cannot corrupt one another.
 
 ## Interfaces
 

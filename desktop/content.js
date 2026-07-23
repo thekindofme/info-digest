@@ -31,16 +31,35 @@ export async function enrichPending(store, { fetchFn = fetch, transcriptFn = fet
   }
   await Promise.all(Array.from({ length: Math.min(concurrency, items.length) }, worker));
   const records = [...extracted, ...feedFallbacks];
-  const semantic = semanticFn ? await semanticFn(records) : new Map();
-  for (const record of records) {
-    const generated = semantic.get(record.item.id);
-    if (!generated && record.contentKind === 'feed-fallback') continue;
-    Object.assign(record.item, generated ?? summarizeText(record.text, record.item.title), {
+  const recordsById = new Map(records.map((record) => [record.item.id, record]));
+  const persisted = new Set();
+  function persistSemantic(summary) {
+    const record = recordsById.get(summary?.id);
+    if (!record) throw new Error(`semantic summary returned unknown item id: ${summary?.id}`);
+    Object.assign(record.item, summary, {
       status: 'summarized', contentFetchedAt: new Date().toISOString(),
       contentKind: record.contentKind,
     });
+    delete record.item.semanticRetryPending;
     record.item.topics ??= []; record.item.people ??= []; record.item.companies ??= [];
     store.writeItem(record.item);
+    persisted.add(record.item.id);
+  }
+  const semantic = semanticFn ? await semanticFn(records, { onSummary: persistSemantic }) : new Map();
+  for (const record of records) {
+    if (persisted.has(record.item.id)) continue;
+    const generated = semantic.get(record.item.id);
+    if (!generated && record.contentKind === 'feed-fallback') continue;
+    if (generated) persistSemantic({ id: record.item.id, ...generated });
+    else {
+      Object.assign(record.item, summarizeText(record.text, record.item.title), {
+        status: 'summarized', contentFetchedAt: new Date().toISOString(),
+        contentKind: record.contentKind, summaryMethod: 'deterministic-fallback',
+        semanticRetryPending: true,
+      });
+      record.item.topics ??= []; record.item.people ??= []; record.item.companies ??= [];
+      store.writeItem(record.item);
+    }
   }
   return { attempted: items.length, enriched: extracted.length, semantic: semantic.size };
 }

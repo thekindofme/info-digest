@@ -9,7 +9,8 @@
   "scripts": {
     "desktop": "electron desktop/main.js",
     "desktop:dev": "electron desktop/main.js --dev --remote-debugging-port=9229",
-    "desktop:package": "electron-builder --mac dir",
+    "desktop:package": "node desktop/package-app.js",
+    "desktop:install": "node desktop/package-app.js --install",
     "fetch": "node web/bin/cli.js fetch",
     "build": "node web/bin/cli.js build",
     "validate": "node web/bin/cli.js validate",

@@ -28,6 +28,9 @@ app.whenReady().then(async () => {
     try {
       console.log(`Info Digest background refresh started at ${new Date().toISOString()}`);
       const result = await runDigest(contentRoot, { log: console.log });
+      if (result.semanticRetriesRemaining > 0) {
+        throw new Error(`refresh incomplete: ${result.semanticRetriesRemaining} item(s) are queued for semantic summary retry`);
+      }
       console.log(`Info Digest background refresh completed: ${JSON.stringify(result)}`);
     } catch (error) {
       process.exitCode = 1;

@@ -9,6 +9,7 @@ import { generateDailyBrief } from './daily-brief.js';
 import { assignMissingTopics } from './topics.js';
 import { summarizeItemsWithOpenCode } from './semantic-summarizer.js';
 import { localDate } from '../web/src/date.js';
+import { withRefreshLock } from './refresh-lock.js';
 
 export function summarizePending(store, date = localDate()) {
   let count = 0;
@@ -23,10 +24,12 @@ export function summarizePending(store, date = localDate()) {
       ? 'Full source content could not be retrieved; this summary uses publisher feed metadata only.'
       : 'New from a source you follow.';
     item.contentKind = 'feed-fallback';
+    item.summaryMethod = 'deterministic-fallback';
+    item.semanticRetryPending = true;
     item.topics = item.topics ?? [];
     item.people = item.people ?? [];
     item.companies = item.companies ?? [];
-    item.digestDate = date;
+    item.digestDate ??= date;
     item.status = 'summarized';
     store.writeItem(item);
     count++;
@@ -35,20 +38,37 @@ export function summarizePending(store, date = localDate()) {
 }
 
 export async function runDigest(root, { fetchFn = fetch, log = () => {} } = {}) {
+  return withRefreshLock(root, () => runDigestUnlocked(root, { fetchFn, log }));
+}
+
+async function runDigestUnlocked(root, { fetchFn, log }) {
   const dataDir = join(root, 'data');
   const siteDir = join(root, 'site');
   const registry = loadRegistry(join(dataDir, 'sources.yaml'));
   const store = new Store(dataDir);
   const date = localDate();
   const report = await fetchAll(registry, store, { fetchFn, log, today: date });
-  const content = await enrichPending(store, { fetchFn, semanticFn: (records) => summarizeItemsWithOpenCode(records, { log }), log });
+  const semanticRetries = queueSemanticRetries(store);
+  const content = await enrichPending(store, { fetchFn, semanticFn: (records, options) => summarizeItemsWithOpenCode(records, { ...options, log }), log });
   const summarized = summarizePending(store, date);
   const topicsAssigned = assignMissingTopics(store, { date });
   const takeawaysUpgraded = upgradeGeneratedTakeaways(store);
   ensureBrief(store, dataDir, date);
   const stats = buildSite(registry, store, siteDir);
   await buildDesigns(registry, store, siteDir, { log });
-  return { ...stats, fetched: report.newItems.length, enriched: content.enriched, semanticSummaries: content.semantic, fallbackSummaries: summarized, topicsAssigned, takeawaysUpgraded, errors: report.errors };
+  const semanticRetriesRemaining = store.allItems().filter((item) => item.semanticRetryPending).length;
+  return { ...stats, fetched: report.newItems.length, enriched: content.enriched, semanticRetries, semanticRetriesRemaining, semanticSummaries: content.semantic, fallbackSummaries: summarized, topicsAssigned, takeawaysUpgraded, errors: report.errors };
+}
+
+export function queueSemanticRetries(store) {
+  let count = 0;
+  for (const item of store.allItems()) {
+    if (!item.semanticRetryPending || item.status === 'pending') continue;
+    item.status = 'pending';
+    store.writeItem(item);
+    count++;
+  }
+  return count;
 }
 
 export function upgradeGeneratedTakeaways(store) {

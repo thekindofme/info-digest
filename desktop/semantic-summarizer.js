@@ -8,7 +8,7 @@ The summary must be 2–4 newly written sentences explaining the central argumen
 keyPoints must contain 2–4 distinct synthesized claims, not copied adjacent sentences. whyItMatters must be one concrete sentence.
 Remove transcript filler and never copy source sentences verbatim. For thin or promotional items, plainly state what they ask or announce instead of inventing an argument.`;
 
-export async function summarizeItemsWithOpenCode(records, { model = process.env.INFO_DIGEST_OPENCODE_MODEL ?? 'opencode/big-pickle', batchSize = 1, concurrency = 3, run = runOpenCode, log = () => {} } = {}) {
+export async function summarizeItemsWithOpenCode(records, { model = process.env.INFO_DIGEST_OPENCODE_MODEL ?? 'opencode/big-pickle', batchSize = 1, concurrency = 3, run = runOpenCode, log = () => {}, onSummary } = {}) {
   const results = new Map();
   const batches = [];
   for (let index = 0; index < records.length; index += batchSize) batches.push(records.slice(index, index + batchSize).map(({ item, text }) => ({ id: item.id, type: item.sourceType, title: item.title, sourceText: String(text).slice(0, 8_000) })));
@@ -16,10 +16,15 @@ export async function summarizeItemsWithOpenCode(records, { model = process.env.
   async function worker() {
     while (cursor < batches.length) {
       const batch = batches[cursor++];
+      let summaries;
       try {
         const value = await run(batch, { model });
-        for (const summary of validateResponse(value, batch)) results.set(summary.id, summary);
+        summaries = validateResponse(value, batch);
       } catch (error) { log(`OpenCode summary batch failed: ${error.message}`); }
+      for (const summary of summaries ?? []) {
+        results.set(summary.id, summary);
+        await onSummary?.(summary);
+      }
       completed++;
       if (completed === batches.length || completed % 5 === 0) log(`OpenCode summaries: ${completed}/${batches.length} completed`);
     }
@@ -34,10 +39,10 @@ export async function runOpenCode(batch, { model }) {
   return runOpenCodeJson(message, { model, binary });
 }
 
-export async function runOpenCodeJson(message, { model = process.env.INFO_DIGEST_OPENCODE_MODEL ?? 'opencode/big-pickle', binary = ['/opt/homebrew/bin/opencode', '/usr/local/bin/opencode'].find(existsSync) ?? 'opencode' } = {}) {
+export async function runOpenCodeJson(message, { model = process.env.INFO_DIGEST_OPENCODE_MODEL ?? 'opencode/big-pickle', binary = ['/opt/homebrew/bin/opencode', '/usr/local/bin/opencode'].find(existsSync) ?? 'opencode', timeoutMs = Number(process.env.INFO_DIGEST_OPENCODE_TIMEOUT_MS ?? 120_000) } = {}) {
   let lastError;
   for (let attempt = 0; attempt < 2; attempt++) {
-    const output = await spawnOutput(binary, ['run', message, '--pure', '--model', model, '--format', 'json']);
+    const output = await spawnOutput(binary, ['run', message, '--pure', '--model', model, '--format', 'json'], { timeoutMs });
     const text = output.split('\n').filter(Boolean).map((line) => JSON.parse(line)).filter((event) => event.type === 'text').map((event) => event.part?.text ?? '').join('').replace(/^```json\s*|\s*```$/g, '').trim();
     try { return JSON.parse(text); }
     catch (error) { lastError = new Error(`invalid OpenCode JSON: ${error.message}; text=${text.slice(-300)}; events=${output.slice(-500)}`); }
@@ -60,13 +65,28 @@ function validateResponse(value, batch) {
   }));
 }
 
-function spawnOutput(binary, args) {
+export function spawnOutput(binary, args, { timeoutMs = 120_000 } = {}) {
   return new Promise((resolve, reject) => {
-    const child = spawn(binary, args, { stdio: ['ignore', 'pipe', 'pipe'], env: { ...process.env, PATH: `/opt/homebrew/bin:/usr/local/bin:${process.env.PATH ?? ''}` } });
+    const child = spawn(binary, args, { detached: process.platform !== 'win32', stdio: ['ignore', 'pipe', 'pipe'], env: { ...process.env, PATH: `/opt/homebrew/bin:/usr/local/bin:${process.env.PATH ?? ''}` } });
     let stdout = '', stderr = '';
+    let settled = false;
+    const finish = (callback, value) => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timeout);
+      callback(value);
+    };
+    const timeout = setTimeout(() => {
+      try {
+        if (process.platform === 'win32') child.kill('SIGKILL');
+        else process.kill(-child.pid, 'SIGKILL');
+      } catch { child.kill('SIGKILL'); }
+      finish(reject, new Error(`OpenCode timed out after ${timeoutMs}ms`));
+    }, timeoutMs);
+    timeout.unref();
     child.stdout.on('data', (data) => { stdout += data; }); child.stderr.on('data', (data) => { stderr += data; });
-    child.on('error', reject);
-    child.on('close', (code) => code === 0 ? resolve(stdout) : reject(new Error(`opencode exited ${code}: ${stderr.slice(-500)}`)));
+    child.on('error', (error) => finish(reject, error));
+    child.on('close', (code) => code === 0 ? finish(resolve, stdout) : finish(reject, new Error(`opencode exited ${code}: ${stderr.slice(-500)}`)));
   });
 }
 function clip(value, max) { const text = String(value).replace(/\s+/g, ' ').trim(); return text.length <= max ? text : `${text.slice(0, max - 1).replace(/\s+\S*$/, '').trim()}…`; }
