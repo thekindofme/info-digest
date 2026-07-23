@@ -19,6 +19,7 @@ export function packageApp({ install = false, root = projectRoot, run = spawnSyn
       rmSync(staging, { recursive: true, force: true });
       execute(run, '/usr/bin/ditto', [builtApp, staging]);
       execute(run, '/usr/bin/osascript', ['-e', 'tell application "Info Digest" to quit'], { allowFailure: true });
+      waitForAppExit(run);
       rmSync(destination, { recursive: true, force: true });
       renameSync(staging, destination);
       execute(run, '/usr/bin/open', ['-a', destination]);
@@ -41,6 +42,15 @@ export function removeLegacyLooseBundles(root) {
     const path = join(root, 'dist', directory);
     if (existsSync(join(path, 'Info Digest.app'))) rmSync(path, { recursive: true, force: true });
   }
+}
+
+export function waitForAppExit(run = spawnSync, { attempts = 50, pause = (milliseconds) => Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, milliseconds) } = {}) {
+  for (let attempt = 0; attempt < attempts; attempt++) {
+    const result = run('/usr/bin/pgrep', ['-x', 'Info Digest'], { stdio: 'ignore' });
+    if (result.status !== 0) return;
+    pause(100);
+  }
+  throw new Error('Info Digest did not quit; installation was not changed');
 }
 
 function findBuiltApp(outputDir) {
