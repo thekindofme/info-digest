@@ -90,3 +90,7 @@ npx wrangler login               # once, for deploys (optional)
 ```
 
 Requires: Node ≥ 20, `yt-dlp`, `ffmpeg` (optional, wav fallback without), `uv`.
+
+## License
+
+Code is MIT (see `LICENSE`). Bundled fonts are open-licence Google Fonts (SIL OFL). The sample data in `web/data/` holds short summaries that link to the original posts and videos, which remain their creators' work.
